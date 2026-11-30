@@ -19,6 +19,24 @@
       "verified_open_date": "2026-11-27"
     },
     {
+      "announced_close_date": "2026-12-03",
+      "announced_open_date": "2026-12-01",
+      "company_name": "A J Packaging Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 38.88,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 180.0,
+      "min_price": 175.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "AJPACK",
+      "verified_close_date": "2026-12-03",
+      "verified_open_date": "2026-12-01"
+    },
+    {
       "announced_close_date": "2026-11-20",
       "announced_open_date": "2026-11-18",
       "company_name": "Crystal Crop Protection Limited",
@@ -73,6 +91,24 @@
       "verified_open_date": "2026-11-19"
     },
     {
+      "announced_close_date": "2026-12-03",
+      "announced_open_date": "2026-12-01",
+      "company_name": "Matangi Rubber Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 172.0,
+      "min_price": 163.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "MATANGI",
+      "verified_close_date": "2026-12-03",
+      "verified_open_date": "2026-12-01"
+    },
+    {
       "announced_close_date": "2026-11-27",
       "announced_open_date": "2026-11-25",
       "company_name": "Shree Siddhivinayak Greentech Industries Limited",
@@ -110,5 +146,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-30T17:23:36.994234+00:00"
+  "updated_at": "2026-11-30T23:43:15.500360+00:00"
 }

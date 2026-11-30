@@ -72,7 +72,12 @@ class HealthMonitor:
             and settings.smtp_password
             and settings.email_to
         )
-        notification_status = "CONFIGURED" if (whatsapp_ready or email_ready) else "DISABLED"
+        telegram_ready = bool(
+            settings.enable_telegram
+            and settings.telegram_bot_token
+            and settings.telegram_chat_id
+        )
+        notification_status = "CONFIGURED" if (whatsapp_ready or email_ready or telegram_ready) else "DISABLED"
         youtube_status = "CONFIGURED" if settings.youtube_api_key else "OPTIONAL_DISABLED"
 
         system_status = "DEGRADED" if discovery_status == "DEGRADED" else ("SAFE_MODE" if analysis_safe_mode else "HEALTHY")

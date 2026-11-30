@@ -4,24 +4,6 @@
       "command": "results",
       "detail": "symbols_checked=5; new_filings=0; notifications_accepted=0; notification_failures=0; notification_skipped=0; documents_unavailable=0; errors=0",
       "status": "SUCCESS",
-      "timestamp": "2026-11-09T21:59:37.041938+00:00"
-    },
-    {
-      "command": "digest",
-      "detail": "records=0; channel=EMAIL",
-      "status": "ACCEPTED",
-      "timestamp": "2026-11-09T21:59:41.921911+00:00"
-    },
-    {
-      "command": "discover",
-      "detail": "restored=0; discovered=0; registry_total=0; source_coverage=PARTIAL",
-      "status": "PARTIAL",
-      "timestamp": "2026-11-10T10:51:35.476611+00:00"
-    },
-    {
-      "command": "results",
-      "detail": "symbols_checked=5; new_filings=0; notifications_accepted=0; notification_failures=0; notification_skipped=0; documents_unavailable=0; errors=0",
-      "status": "SUCCESS",
       "timestamp": "2026-11-10T10:51:41.744598+00:00"
     },
     {
@@ -1199,6 +1181,24 @@
       "detail": "records=2; channel=TELEGRAM+EMAIL",
       "status": "ACCEPTED",
       "timestamp": "2026-11-30T11:39:33.416700+00:00"
+    },
+    {
+      "command": "discover",
+      "detail": "restored=6; discovered=2; registry_total=6; source_coverage=SUCCESS",
+      "status": "SUCCESS",
+      "timestamp": "2026-11-30T17:23:36.997938+00:00"
+    },
+    {
+      "command": "results",
+      "detail": "symbols_checked=5; new_filings=0; notifications_accepted=0; notification_failures=0; notification_skipped=0; documents_unavailable=0; errors=0",
+      "status": "SUCCESS",
+      "timestamp": "2026-11-30T17:23:48.050110+00:00"
+    },
+    {
+      "command": "digest",
+      "detail": "records=2; channel=NONE",
+      "status": "REPORT_ONLY",
+      "timestamp": "2026-11-30T17:23:54.148996+00:00"
     }
   ],
   "schema_version": 1

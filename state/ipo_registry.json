@@ -97,7 +97,7 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 87.61,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 172.0,
@@ -107,6 +107,24 @@
       "symbol": "MATANGI",
       "verified_close_date": "2026-12-03",
       "verified_open_date": "2026-12-01"
+    },
+    {
+      "announced_close_date": "2026-12-04",
+      "announced_open_date": "2026-12-02",
+      "company_name": "Monomark Engineering (India) Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 65.0,
+      "min_price": 60.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "MONOMARK",
+      "verified_close_date": "2026-12-04",
+      "verified_open_date": "2026-12-02"
     },
     {
       "announced_close_date": "2026-11-27",
@@ -125,6 +143,24 @@
       "symbol": "SHREESIDHI",
       "verified_close_date": "2026-11-27",
       "verified_open_date": "2026-11-25"
+    },
+    {
+      "announced_close_date": "2026-12-04",
+      "announced_open_date": "2026-12-02",
+      "company_name": "Swara Baby Products Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 111.0,
+      "min_price": 105.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "SWARA",
+      "verified_close_date": "2026-12-04",
+      "verified_open_date": "2026-12-02"
     },
     {
       "announced_close_date": "2026-11-23",
@@ -146,5 +182,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-30T23:43:15.500360+00:00"
+  "updated_at": "2026-12-01T19:21:22.210578+00:00"
 }

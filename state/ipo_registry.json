@@ -115,7 +115,7 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 122.91,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 65.0,
@@ -151,7 +151,7 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 592.54,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 111.0,
@@ -182,5 +182,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:21:22.210578+00:00"
+  "updated_at": "2026-12-02T08:16:40.093229+00:00"
 }

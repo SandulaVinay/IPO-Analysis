@@ -61,7 +61,7 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 2085.83,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 657.0,
@@ -89,6 +89,32 @@
       "symbol": "FOODLINK",
       "verified_close_date": "2026-11-30",
       "verified_open_date": "2026-11-26"
+    },
+    {
+      "announced_close_date": "2026-12-08",
+      "announced_open_date": "2026-12-04",
+      "company_name": "Integris Medtech Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-04T19:28:10.060144+00:00",
+          "gmp_value": 16.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 473.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": 617.01,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 473.0,
+      "min_price": 450.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "INTEGRIS",
+      "verified_close_date": "2026-12-08",
+      "verified_open_date": "2026-12-04"
     },
     {
       "announced_close_date": "2026-11-23",
@@ -145,6 +171,24 @@
       "verified_open_date": "2026-12-02"
     },
     {
+      "announced_close_date": "2026-12-08",
+      "announced_open_date": "2026-12-04",
+      "company_name": "Shree Balajee Tapes and Packaging Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 16.54,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 114.0,
+      "min_price": 114.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "SBTAPES",
+      "verified_close_date": "2026-12-08",
+      "verified_open_date": "2026-12-04"
+    },
+    {
       "announced_close_date": "2026-11-27",
       "announced_open_date": "2026-11-25",
       "company_name": "Shree Siddhivinayak Greentech Industries Limited",
@@ -181,6 +225,50 @@
       "verified_open_date": "2026-12-02"
     },
     {
+      "announced_close_date": "2026-12-08",
+      "announced_open_date": "2026-12-04",
+      "company_name": "TMC Transformers (India) Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 319.03,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 642.0,
+      "min_price": 611.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "TMCINDIA",
+      "verified_close_date": "2026-12-08",
+      "verified_open_date": "2026-12-04"
+    },
+    {
+      "announced_close_date": "2026-12-08",
+      "announced_open_date": "2026-12-04",
+      "company_name": "Travelstack Tech Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-04T19:28:10.276136+00:00",
+          "gmp_value": 3.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 175.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": 364.46,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 175.0,
+      "min_price": 166.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "TRAVELPLUS",
+      "verified_close_date": "2026-12-08",
+      "verified_open_date": "2026-12-04"
+    },
+    {
       "announced_close_date": "2026-11-23",
       "announced_open_date": "2026-11-19",
       "company_name": "Watrana Rentals Limited",
@@ -200,5 +288,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:32:50.291722+00:00"
+  "updated_at": "2026-12-04T19:28:10.545069+00:00"
 }

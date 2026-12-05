@@ -61,10 +61,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-04T19:28:09.009221+00:00",
-          "gmp_value": 227.0,
+          "captured_at": "2026-12-05T10:44:23.960268+00:00",
+          "gmp_value": 225.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "FALLING",
           "upper_price": 657.0
         }
       ],
@@ -105,10 +105,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-04T19:28:10.060144+00:00",
-          "gmp_value": 16.0,
+          "captured_at": "2026-12-05T10:44:25.290959+00:00",
+          "gmp_value": 15.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "FALLING",
           "upper_price": 473.0
         }
       ],
@@ -296,5 +296,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:44:27.466734+00:00"
+  "updated_at": "2026-12-05T18:58:32.036593+00:00"
 }

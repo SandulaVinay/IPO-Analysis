@@ -59,7 +59,15 @@
       "announced_open_date": "2026-12-03",
       "company_name": "Encube Ethicals Limited",
       "fresh_issue_cr": null,
-      "gmp_snapshots": [],
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-04T19:28:09.009221+00:00",
+          "gmp_value": 227.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 657.0
+        }
+      ],
       "industry": null,
       "issue_size_cr": 2085.83,
       "issue_type": "MAINBOARD",
@@ -288,5 +296,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:28:10.545069+00:00"
+  "updated_at": "2026-12-05T10:44:27.466734+00:00"
 }

@@ -99,6 +99,32 @@
       "verified_open_date": "2026-11-26"
     },
     {
+      "announced_close_date": "2026-12-09",
+      "announced_open_date": "2026-12-07",
+      "company_name": "Gujarat Victory Forgings Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-06T18:53:02.815595+00:00",
+          "gmp_value": 16.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 152.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 152.0,
+      "min_price": 142.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "GUJVICTORY",
+      "verified_close_date": "2026-12-09",
+      "verified_open_date": "2026-12-07"
+    },
+    {
       "announced_close_date": "2026-12-08",
       "announced_open_date": "2026-12-04",
       "company_name": "Integris Medtech Limited",
@@ -197,6 +223,32 @@
       "verified_open_date": "2026-12-04"
     },
     {
+      "announced_close_date": "2026-12-09",
+      "announced_open_date": "2026-12-07",
+      "company_name": "Shreyas Fabtech Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-06T18:53:02.996961+00:00",
+          "gmp_value": 2.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 70.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": 28.94,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 70.0,
+      "min_price": 66.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "SFABTECH",
+      "verified_close_date": "2026-12-09",
+      "verified_open_date": "2026-12-07"
+    },
+    {
       "announced_close_date": "2026-11-27",
       "announced_open_date": "2026-11-25",
       "company_name": "Shree Siddhivinayak Greentech Industries Limited",
@@ -293,8 +345,34 @@
       "symbol": "WATRANA",
       "verified_close_date": "2026-11-23",
       "verified_open_date": "2026-11-19"
+    },
+    {
+      "announced_close_date": "2026-12-09",
+      "announced_open_date": "2026-12-07",
+      "company_name": "Yogiraj Powertech Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-06T18:53:03.121544+00:00",
+          "gmp_value": 4.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 81.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": 52.73,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 81.0,
+      "min_price": 81.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "YOGIRAJ",
+      "verified_close_date": "2026-12-09",
+      "verified_open_date": "2026-12-07"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:25:45.524036+00:00"
+  "updated_at": "2026-12-06T18:53:03.301454+00:00"
 }

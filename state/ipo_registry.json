@@ -113,7 +113,7 @@
         }
       ],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 196.84,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 152.0,
@@ -374,5 +374,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-06T18:53:03.301454+00:00"
+  "updated_at": "2026-12-07T11:36:45.538837+00:00"
 }

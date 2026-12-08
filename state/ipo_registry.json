@@ -61,10 +61,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-05T10:44:23.960268+00:00",
-          "gmp_value": 225.0,
+          "captured_at": "2026-12-07T11:36:37.870926+00:00",
+          "gmp_value": 230.0,
           "source": "IPOWATCH",
-          "trend": "FALLING",
+          "trend": "RISING",
           "upper_price": 657.0
         }
       ],
@@ -105,10 +105,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-06T18:53:02.815595+00:00",
-          "gmp_value": 16.0,
+          "captured_at": "2026-12-07T11:36:42.920338+00:00",
+          "gmp_value": 13.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "FALLING",
           "upper_price": 152.0
         }
       ],
@@ -131,8 +131,8 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-05T10:44:25.290959+00:00",
-          "gmp_value": 15.0,
+          "captured_at": "2026-12-07T11:36:39.394718+00:00",
+          "gmp_value": 10.0,
           "source": "IPOWATCH",
           "trend": "FALLING",
           "upper_price": 473.0
@@ -187,6 +187,50 @@
       "verified_open_date": "2026-12-01"
     },
     {
+      "announced_close_date": "2026-12-10",
+      "announced_open_date": "2026-12-08",
+      "company_name": "Mehta Hitech Industries Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 240.0,
+      "min_price": 225.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "MEHTAHITEC",
+      "verified_close_date": "2026-12-10",
+      "verified_open_date": "2026-12-08"
+    },
+    {
+      "announced_close_date": "2026-12-10",
+      "announced_open_date": "2026-12-08",
+      "company_name": "Milestone Gears Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-08T00:03:54.629695+00:00",
+          "gmp_value": 4.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 222.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 222.0,
+      "min_price": 211.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "MILEGEARS",
+      "verified_close_date": "2026-12-10",
+      "verified_open_date": "2026-12-08"
+    },
+    {
       "announced_close_date": "2026-12-04",
       "announced_open_date": "2026-12-02",
       "company_name": "Monomark Engineering (India) Limited",
@@ -229,10 +273,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-06T18:53:02.996961+00:00",
-          "gmp_value": 2.0,
+          "captured_at": "2026-12-07T11:36:43.936504+00:00",
+          "gmp_value": 3.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "RISING",
           "upper_price": 70.0
         }
       ],
@@ -353,10 +397,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-06T18:53:03.121544+00:00",
-          "gmp_value": 4.0,
+          "captured_at": "2026-12-07T11:36:44.952004+00:00",
+          "gmp_value": 8.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "RISING",
           "upper_price": 81.0
         }
       ],
@@ -374,5 +418,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-07T11:36:45.538837+00:00"
+  "updated_at": "2026-12-08T00:03:55.120429+00:00"
 }

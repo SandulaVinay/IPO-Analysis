@@ -131,10 +131,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-07T11:36:39.394718+00:00",
-          "gmp_value": 10.0,
+          "captured_at": "2026-12-08T00:03:49.087245+00:00",
+          "gmp_value": 12.0,
           "source": "IPOWATCH",
-          "trend": "FALLING",
+          "trend": "RISING",
           "upper_price": 473.0
         }
       ],
@@ -193,7 +193,7 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 108.32,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 240.0,
@@ -219,7 +219,7 @@
         }
       ],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 718.08,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 222.0,
@@ -273,10 +273,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-07T11:36:43.936504+00:00",
-          "gmp_value": 3.0,
+          "captured_at": "2026-12-08T00:03:53.280164+00:00",
+          "gmp_value": 2.0,
           "source": "IPOWATCH",
-          "trend": "RISING",
+          "trend": "FALLING",
           "upper_price": 70.0
         }
       ],
@@ -353,10 +353,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-04T19:28:10.276136+00:00",
-          "gmp_value": 3.0,
+          "captured_at": "2026-12-08T00:03:51.160095+00:00",
+          "gmp_value": 2.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "FALLING",
           "upper_price": 175.0
         }
       ],
@@ -397,10 +397,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-07T11:36:44.952004+00:00",
-          "gmp_value": 8.0,
+          "captured_at": "2026-12-08T00:03:54.054096+00:00",
+          "gmp_value": 6.0,
           "source": "IPOWATCH",
-          "trend": "RISING",
+          "trend": "FALLING",
           "upper_price": 81.0
         }
       ],
@@ -418,5 +418,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:03:55.120429+00:00"
+  "updated_at": "2026-12-08T13:16:22.050317+00:00"
 }

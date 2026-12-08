@@ -1,6 +1,42 @@
 {
   "ipos": [
     {
+      "announced_close_date": "2026-12-11",
+      "announced_open_date": "2026-12-09",
+      "company_name": "Aditya Creative Ornaments Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 48.81,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 106.0,
+      "min_price": 101.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "ACOL",
+      "verified_close_date": "2026-12-11",
+      "verified_open_date": "2026-12-09"
+    },
+    {
+      "announced_close_date": "2026-12-22",
+      "announced_open_date": "2026-12-09",
+      "company_name": "Adani Enterprises Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 500.0,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 1000.0,
+      "min_price": 1000.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "AELNCD4",
+      "verified_close_date": "2026-12-22",
+      "verified_open_date": "2026-12-09"
+    },
+    {
       "announced_close_date": "2026-12-01",
       "announced_open_date": "2026-11-27",
       "company_name": "Airpro Technology India Limited",
@@ -105,8 +141,8 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-07T11:36:42.920338+00:00",
-          "gmp_value": 13.0,
+          "captured_at": "2026-12-08T13:16:17.484681+00:00",
+          "gmp_value": 7.0,
           "source": "IPOWATCH",
           "trend": "FALLING",
           "upper_price": 152.0
@@ -125,16 +161,42 @@
       "verified_open_date": "2026-12-07"
     },
     {
+      "announced_close_date": "2026-12-11",
+      "announced_open_date": "2026-12-09",
+      "company_name": "InCred Holdings Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-08T22:06:10.353328+00:00",
+          "gmp_value": 2.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 130.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 130.0,
+      "min_price": 123.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "INCRDFIN",
+      "verified_close_date": "2026-12-11",
+      "verified_open_date": "2026-12-09"
+    },
+    {
       "announced_close_date": "2026-12-08",
       "announced_open_date": "2026-12-04",
       "company_name": "Integris Medtech Limited",
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-08T00:03:49.087245+00:00",
-          "gmp_value": 12.0,
+          "captured_at": "2026-12-08T13:16:13.406866+00:00",
+          "gmp_value": 6.0,
           "source": "IPOWATCH",
-          "trend": "RISING",
+          "trend": "FALLING",
           "upper_price": 473.0
         }
       ],
@@ -211,10 +273,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-08T00:03:54.629695+00:00",
-          "gmp_value": 4.0,
+          "captured_at": "2026-12-08T13:16:21.468085+00:00",
+          "gmp_value": 5.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "RISING",
           "upper_price": 222.0
         }
       ],
@@ -273,10 +335,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-08T00:03:53.280164+00:00",
-          "gmp_value": 2.0,
+          "captured_at": "2026-12-08T13:16:18.494048+00:00",
+          "gmp_value": 3.0,
           "source": "IPOWATCH",
-          "trend": "FALLING",
+          "trend": "RISING",
           "upper_price": 70.0
         }
       ],
@@ -373,6 +435,32 @@
       "verified_open_date": "2026-12-04"
     },
     {
+      "announced_close_date": "2026-12-11",
+      "announced_open_date": "2026-12-09",
+      "company_name": "Veritas Finance Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-08T22:06:10.951669+00:00",
+          "gmp_value": 5.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 351.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 351.0,
+      "min_price": 333.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "VERITASFIN",
+      "verified_close_date": "2026-12-11",
+      "verified_open_date": "2026-12-09"
+    },
+    {
       "announced_close_date": "2026-11-23",
       "announced_open_date": "2026-11-19",
       "company_name": "Watrana Rentals Limited",
@@ -397,10 +485,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-08T00:03:54.054096+00:00",
-          "gmp_value": 6.0,
+          "captured_at": "2026-12-08T13:16:19.507431+00:00",
+          "gmp_value": 15.0,
           "source": "IPOWATCH",
-          "trend": "FALLING",
+          "trend": "RISING",
           "upper_price": 81.0
         }
       ],
@@ -418,5 +506,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-08T13:16:22.050317+00:00"
+  "updated_at": "2026-12-08T22:06:11.953617+00:00"
 }

@@ -577,8 +577,18 @@
       "status": "ACCEPTED",
       "symbol": "ALL",
       "updated_at": "2026-12-08T13:17:11.194274+00:00"
+    },
+    {
+      "channel": "TELEGRAM",
+      "event_date": "2026-12-09",
+      "event_key": "IPO_DAILY_DIGEST_2026-12-09_POST_CLOSE",
+      "event_type": "DAILY_IPO_DIGEST",
+      "processing_status": null,
+      "status": "ACCEPTED",
+      "symbol": "ALL",
+      "updated_at": "2026-12-08T22:07:19.438652+00:00"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-08T13:17:11.194281+00:00"
+  "updated_at": "2026-12-08T22:07:19.438660+00:00"
 }

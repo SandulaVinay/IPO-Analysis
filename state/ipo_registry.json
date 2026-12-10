@@ -19,7 +19,7 @@
       "verified_open_date": "2026-12-09"
     },
     {
-      "announced_close_date": "2026-12-22",
+      "announced_close_date": "2026-12-11",
       "announced_open_date": "2026-12-09",
       "company_name": "Adani Enterprises Limited",
       "fresh_issue_cr": null,
@@ -33,7 +33,7 @@
       "ofs_cr": null,
       "status": "IPO_DISCOVERED",
       "symbol": "AELNCD4",
-      "verified_close_date": "2026-12-22",
+      "verified_close_date": "2026-12-11",
       "verified_open_date": "2026-12-09"
     },
     {
@@ -131,7 +131,7 @@
         }
       ],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 1011.79,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 179.0,
@@ -253,7 +253,7 @@
         }
       ],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 714.13,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 422.0,
@@ -558,5 +558,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-10T01:07:46.524045+00:00"
+  "updated_at": "2026-12-10T16:53:59.762973+00:00"
 }

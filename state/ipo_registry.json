@@ -117,6 +117,32 @@
       "verified_open_date": "2026-12-03"
     },
     {
+      "announced_close_date": "2026-12-14",
+      "announced_open_date": "2026-12-10",
+      "company_name": "Social Worth Technologies Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-10T01:07:46.020574+00:00",
+          "gmp_value": 7.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 179.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 179.0,
+      "min_price": 170.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "FIBE",
+      "verified_close_date": "2026-12-14",
+      "verified_open_date": "2026-12-10"
+    },
+    {
       "announced_close_date": "2026-11-30",
       "announced_open_date": "2026-11-26",
       "company_name": "Foodlink F&B Holdings (India) Limited",
@@ -141,8 +167,8 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-08T13:16:17.484681+00:00",
-          "gmp_value": 7.0,
+          "captured_at": "2026-12-09T14:55:36.456944+00:00",
+          "gmp_value": 5.0,
           "source": "IPOWATCH",
           "trend": "FALLING",
           "upper_price": 152.0
@@ -211,6 +237,32 @@
       "symbol": "INTEGRIS",
       "verified_close_date": "2026-12-08",
       "verified_open_date": "2026-12-04"
+    },
+    {
+      "announced_close_date": "2026-12-14",
+      "announced_open_date": "2026-12-10",
+      "company_name": "Lalbaba Engineering Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-10T01:07:46.162904+00:00",
+          "gmp_value": 51.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 422.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 422.0,
+      "min_price": 400.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "LALBABA",
+      "verified_close_date": "2026-12-14",
+      "verified_open_date": "2026-12-10"
     },
     {
       "announced_close_date": "2026-11-23",
@@ -441,10 +493,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-08T22:06:10.951669+00:00",
-          "gmp_value": 5.0,
+          "captured_at": "2026-12-09T14:55:45.155509+00:00",
+          "gmp_value": 4.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "FALLING",
           "upper_price": 351.0
         }
       ],
@@ -485,10 +537,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-08T13:16:19.507431+00:00",
-          "gmp_value": 15.0,
+          "captured_at": "2026-12-09T14:55:39.858194+00:00",
+          "gmp_value": 12.0,
           "source": "IPOWATCH",
-          "trend": "RISING",
+          "trend": "FALLING",
           "upper_price": 81.0
         }
       ],
@@ -506,5 +558,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-09T14:55:48.117341+00:00"
+  "updated_at": "2026-12-10T01:07:46.524045+00:00"
 }

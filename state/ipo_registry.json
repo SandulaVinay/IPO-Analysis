@@ -95,7 +95,7 @@
         }
       ],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 733.25,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 127.0,
@@ -157,8 +157,8 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-10T16:53:59.065936+00:00",
-          "gmp_value": 3.0,
+          "captured_at": "2026-12-11T03:53:09.243906+00:00",
+          "gmp_value": 2.0,
           "source": "IPOWATCH",
           "trend": "FALLING",
           "upper_price": 179.0
@@ -227,10 +227,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-08T22:06:10.353328+00:00",
-          "gmp_value": 2.0,
+          "captured_at": "2026-12-11T03:53:07.441730+00:00",
+          "gmp_value": 1.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "FALLING",
           "upper_price": 130.0
         }
       ],
@@ -279,8 +279,8 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-10T16:53:59.515902+00:00",
-          "gmp_value": 72.0,
+          "captured_at": "2026-12-11T03:53:09.601122+00:00",
+          "gmp_value": 83.0,
           "source": "IPOWATCH",
           "trend": "RISING",
           "upper_price": 422.0
@@ -411,7 +411,7 @@
         }
       ],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 1996.63,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 13.0,
@@ -618,5 +618,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-11T03:53:10.173320+00:00"
+  "updated_at": "2026-12-11T18:14:16.720321+00:00"
 }

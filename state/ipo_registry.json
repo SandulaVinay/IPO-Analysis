@@ -5,7 +5,15 @@
       "announced_open_date": "2026-12-09",
       "company_name": "Aditya Creative Ornaments Limited",
       "fresh_issue_cr": null,
-      "gmp_snapshots": [],
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-10T16:53:58.185710+00:00",
+          "gmp_value": 2.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 106.0
+        }
+      ],
       "industry": null,
       "issue_size_cr": 48.81,
       "issue_type": "SME",
@@ -73,6 +81,32 @@
       "verified_open_date": "2026-12-01"
     },
     {
+      "announced_close_date": "2026-12-15",
+      "announced_open_date": "2026-12-11",
+      "company_name": "Atomberg Technologies Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-11T03:53:09.794023+00:00",
+          "gmp_value": 40.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 127.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 127.0,
+      "min_price": 120.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "ATOMBERG",
+      "verified_close_date": "2026-12-15",
+      "verified_open_date": "2026-12-11"
+    },
+    {
       "announced_close_date": "2026-11-20",
       "announced_open_date": "2026-11-18",
       "company_name": "Crystal Crop Protection Limited",
@@ -123,10 +157,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-10T01:07:46.020574+00:00",
-          "gmp_value": 7.0,
+          "captured_at": "2026-12-10T16:53:59.065936+00:00",
+          "gmp_value": 3.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "FALLING",
           "upper_price": 179.0
         }
       ],
@@ -245,10 +279,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-10T01:07:46.162904+00:00",
-          "gmp_value": 51.0,
+          "captured_at": "2026-12-10T16:53:59.515902+00:00",
+          "gmp_value": 72.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "RISING",
           "upper_price": 422.0
         }
       ],
@@ -325,10 +359,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-08T13:16:21.468085+00:00",
-          "gmp_value": 5.0,
+          "captured_at": "2026-12-10T16:53:56.838702+00:00",
+          "gmp_value": 2.0,
           "source": "IPOWATCH",
-          "trend": "RISING",
+          "trend": "FALLING",
           "upper_price": 222.0
         }
       ],
@@ -361,6 +395,32 @@
       "symbol": "MONOMARK",
       "verified_close_date": "2026-12-04",
       "verified_open_date": "2026-12-02"
+    },
+    {
+      "announced_close_date": "2026-12-15",
+      "announced_open_date": "2026-12-11",
+      "company_name": "Oravel Stays Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-11T03:53:09.966391+00:00",
+          "gmp_value": 1.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 13.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 13.0,
+      "min_price": 12.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "PRISMOYO",
+      "verified_close_date": "2026-12-15",
+      "verified_open_date": "2026-12-11"
     },
     {
       "announced_close_date": "2026-12-08",
@@ -493,8 +553,8 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-09T14:55:45.155509+00:00",
-          "gmp_value": 4.0,
+          "captured_at": "2026-12-10T16:53:57.758049+00:00",
+          "gmp_value": 3.0,
           "source": "IPOWATCH",
           "trend": "FALLING",
           "upper_price": 351.0
@@ -558,5 +618,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-10T16:53:59.762973+00:00"
+  "updated_at": "2026-12-11T03:53:10.173320+00:00"
 }

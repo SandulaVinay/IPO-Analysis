@@ -87,10 +87,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-11T03:53:09.794023+00:00",
-          "gmp_value": 40.0,
+          "captured_at": "2026-12-11T18:14:15.499966+00:00",
+          "gmp_value": 41.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "RISING",
           "upper_price": 127.0
         }
       ],
@@ -227,10 +227,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-11T03:53:07.441730+00:00",
-          "gmp_value": 1.0,
+          "captured_at": "2026-12-11T18:14:12.584523+00:00",
+          "gmp_value": 2.0,
           "source": "IPOWATCH",
-          "trend": "FALLING",
+          "trend": "RISING",
           "upper_price": 130.0
         }
       ],
@@ -279,10 +279,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-11T03:53:09.601122+00:00",
-          "gmp_value": 83.0,
+          "captured_at": "2026-12-11T18:14:14.968515+00:00",
+          "gmp_value": 81.0,
           "source": "IPOWATCH",
-          "trend": "RISING",
+          "trend": "FALLING",
           "upper_price": 422.0
         }
       ],
@@ -553,8 +553,8 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-10T16:53:57.758049+00:00",
-          "gmp_value": 3.0,
+          "captured_at": "2026-12-11T18:14:13.646222+00:00",
+          "gmp_value": 2.0,
           "source": "IPOWATCH",
           "trend": "FALLING",
           "upper_price": 351.0
@@ -618,5 +618,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-11T18:14:16.720321+00:00"
+  "updated_at": "2026-12-12T03:45:37.433126+00:00"
 }

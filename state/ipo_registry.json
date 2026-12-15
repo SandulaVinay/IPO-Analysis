@@ -27,6 +27,24 @@
       "verified_open_date": "2026-12-09"
     },
     {
+      "announced_close_date": "2026-12-17",
+      "announced_open_date": "2026-12-15",
+      "company_name": "Alps Digital Devices Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 40.65,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 118.0,
+      "min_price": 112.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "ADD",
+      "verified_close_date": "2026-12-17",
+      "verified_open_date": "2026-12-15"
+    },
+    {
       "announced_close_date": "2026-12-11",
       "announced_open_date": "2026-12-09",
       "company_name": "Adani Enterprises Limited",
@@ -87,10 +105,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-12T16:56:30.777877+00:00",
-          "gmp_value": 45.0,
+          "captured_at": "2026-12-14T17:29:40.548810+00:00",
+          "gmp_value": 62.0,
           "source": "IPOWATCH",
-          "trend": "FALLING",
+          "trend": "RISING",
           "upper_price": 127.0
         }
       ],
@@ -125,6 +143,32 @@
       "verified_open_date": "2026-11-18"
     },
     {
+      "announced_close_date": "2026-12-17",
+      "announced_open_date": "2026-12-15",
+      "company_name": "Dasra Healthcare Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-15T07:58:41.782312+00:00",
+          "gmp_value": 25.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 194.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": 72.75,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 194.0,
+      "min_price": 184.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "DASRA",
+      "verified_close_date": "2026-12-17",
+      "verified_open_date": "2026-12-15"
+    },
+    {
       "announced_close_date": "2026-12-07",
       "announced_open_date": "2026-12-03",
       "company_name": "Encube Ethicals Limited",
@@ -157,10 +201,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-12T16:56:29.209167+00:00",
-          "gmp_value": 3.0,
+          "captured_at": "2026-12-14T17:29:37.498053+00:00",
+          "gmp_value": 5.0,
           "source": "IPOWATCH",
-          "trend": "FALLING",
+          "trend": "RISING",
           "upper_price": 179.0
         }
       ],
@@ -618,5 +662,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-14T17:29:42.246232+00:00"
+  "updated_at": "2026-12-15T07:58:42.145538+00:00"
 }

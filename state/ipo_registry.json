@@ -105,10 +105,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-14T17:29:40.548810+00:00",
-          "gmp_value": 62.0,
+          "captured_at": "2026-12-15T07:58:40.020419+00:00",
+          "gmp_value": 52.0,
           "source": "IPOWATCH",
-          "trend": "RISING",
+          "trend": "FALLING",
           "upper_price": 127.0
         }
       ],
@@ -529,6 +529,58 @@
       "verified_open_date": "2026-11-25"
     },
     {
+      "announced_close_date": "2026-12-18",
+      "announced_open_date": "2026-12-16",
+      "company_name": "Sillverton Industries Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-15T21:43:23.542462+00:00",
+          "gmp_value": 7.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 72.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 72.0,
+      "min_price": 68.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "SILLVERTON",
+      "verified_close_date": "2026-12-18",
+      "verified_open_date": "2026-12-16"
+    },
+    {
+      "announced_close_date": "2026-12-18",
+      "announced_open_date": "2026-12-16",
+      "company_name": "Svatantra Microfin Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-15T21:43:23.693641+00:00",
+          "gmp_value": 5.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 110.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 110.0,
+      "min_price": 104.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "SVATANTRA",
+      "verified_close_date": "2026-12-18",
+      "verified_open_date": "2026-12-16"
+    },
+    {
       "announced_close_date": "2026-12-04",
       "announced_open_date": "2026-12-02",
       "company_name": "Swara Baby Products Limited",
@@ -662,5 +714,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-15T07:58:42.145538+00:00"
+  "updated_at": "2026-12-15T21:43:23.853297+00:00"
 }

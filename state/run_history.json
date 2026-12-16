@@ -1,24 +1,6 @@
 {
   "runs": [
     {
-      "command": "discover",
-      "detail": "restored=3; discovered=3; registry_total=3; source_coverage=SUCCESS",
-      "status": "SUCCESS",
-      "timestamp": "2026-11-20T11:00:55.866639+00:00"
-    },
-    {
-      "command": "results",
-      "detail": "symbols_checked=5; new_filings=0; notifications_accepted=0; notification_failures=0; notification_skipped=0; documents_unavailable=0; errors=0",
-      "status": "SUCCESS",
-      "timestamp": "2026-11-20T11:01:09.486121+00:00"
-    },
-    {
-      "command": "discover",
-      "detail": "restored=3; discovered=3; registry_total=3; source_coverage=SUCCESS",
-      "status": "SUCCESS",
-      "timestamp": "2026-11-20T14:55:48.663470+00:00"
-    },
-    {
       "command": "results",
       "detail": "symbols_checked=5; new_filings=0; notifications_accepted=0; notification_failures=0; notification_skipped=0; documents_unavailable=0; errors=0",
       "status": "SUCCESS",
@@ -1199,6 +1181,24 @@
       "detail": "symbols_checked=5; new_filings=0; notifications_accepted=0; notification_failures=0; notification_skipped=0; documents_unavailable=0; errors=0",
       "status": "SUCCESS",
       "timestamp": "2026-12-16T13:30:11.503623+00:00"
+    },
+    {
+      "command": "discover",
+      "detail": "restored=32; discovered=9; registry_total=37; source_coverage=SUCCESS",
+      "status": "SUCCESS",
+      "timestamp": "2026-12-16T20:03:05.406904+00:00"
+    },
+    {
+      "command": "results",
+      "detail": "symbols_checked=5; new_filings=0; notifications_accepted=0; notification_failures=0; notification_skipped=0; documents_unavailable=0; errors=0",
+      "status": "SUCCESS",
+      "timestamp": "2026-12-16T20:03:19.223568+00:00"
+    },
+    {
+      "command": "digest",
+      "detail": "records=9; channel=TELEGRAM",
+      "status": "ACCEPTED",
+      "timestamp": "2026-12-16T20:04:23.893794+00:00"
     }
   ],
   "schema_version": 1

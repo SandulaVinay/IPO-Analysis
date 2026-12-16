@@ -99,6 +99,32 @@
       "verified_open_date": "2026-12-01"
     },
     {
+      "announced_close_date": "2026-12-21",
+      "announced_open_date": "2026-12-17",
+      "company_name": "APPL Containers Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-16T20:03:04.062569+00:00",
+          "gmp_value": 24.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 819.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 819.0,
+      "min_price": 774.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "APPLCONTNR",
+      "verified_close_date": "2026-12-21",
+      "verified_open_date": "2026-12-17"
+    },
+    {
       "announced_close_date": "2026-12-15",
       "announced_open_date": "2026-12-11",
       "company_name": "Atomberg Technologies Limited",
@@ -123,6 +149,32 @@
       "symbol": "ATOMBERG",
       "verified_close_date": "2026-12-15",
       "verified_open_date": "2026-12-11"
+    },
+    {
+      "announced_close_date": "2026-12-21",
+      "announced_open_date": "2026-12-17",
+      "company_name": "Carlsberg India Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-16T20:03:04.439366+00:00",
+          "gmp_value": 101.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 425.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 425.0,
+      "min_price": 404.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "CARLINDIA",
+      "verified_close_date": "2026-12-21",
+      "verified_open_date": "2026-12-17"
     },
     {
       "announced_close_date": "2026-11-20",
@@ -263,6 +315,42 @@
       "symbol": "GUJVICTORY",
       "verified_close_date": "2026-12-09",
       "verified_open_date": "2026-12-07"
+    },
+    {
+      "announced_close_date": "2026-12-21",
+      "announced_open_date": "2026-12-17",
+      "company_name": "Harit Industries Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 73.67,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 120.0,
+      "min_price": 114.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "HARITIND",
+      "verified_close_date": "2026-12-21",
+      "verified_open_date": "2026-12-17"
+    },
+    {
+      "announced_close_date": "2026-12-21",
+      "announced_open_date": "2026-12-17",
+      "company_name": "Hotel Polo Towers Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 268.0,
+      "min_price": 255.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "HOTELPOLO",
+      "verified_close_date": "2026-12-21",
+      "verified_open_date": "2026-12-17"
     },
     {
       "announced_close_date": "2026-12-11",
@@ -643,6 +731,32 @@
       "verified_open_date": "2026-12-04"
     },
     {
+      "announced_close_date": "2026-12-21",
+      "announced_open_date": "2026-12-17",
+      "company_name": "Ujin Pharma Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-16T20:03:04.884618+00:00",
+          "gmp_value": 5.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 153.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 153.0,
+      "min_price": 145.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "UJINPHARMA",
+      "verified_close_date": "2026-12-21",
+      "verified_open_date": "2026-12-17"
+    },
+    {
       "announced_close_date": "2026-12-11",
       "announced_open_date": "2026-12-09",
       "company_name": "Veritas Finance Limited",
@@ -714,5 +828,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:30:00.569011+00:00"
+  "updated_at": "2026-12-16T20:03:05.404162+00:00"
 }

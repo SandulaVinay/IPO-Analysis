@@ -113,7 +113,7 @@
         }
       ],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 214.7,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 819.0,
@@ -165,7 +165,7 @@
         }
       ],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 2570.96,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 425.0,
@@ -341,7 +341,7 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 298.95,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 268.0,
@@ -745,7 +745,7 @@
         }
       ],
       "industry": null,
-      "issue_size_cr": null,
+      "issue_size_cr": 205.11,
       "issue_type": "MAINBOARD",
       "lot_size": null,
       "max_price": 153.0,
@@ -828,5 +828,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:03:05.404162+00:00"
+  "updated_at": "2026-12-17T08:29:34.689854+00:00"
 }

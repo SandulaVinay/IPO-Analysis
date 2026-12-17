@@ -105,10 +105,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-16T20:03:04.062569+00:00",
-          "gmp_value": 24.0,
+          "captured_at": "2026-12-17T08:29:32.619769+00:00",
+          "gmp_value": 26.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "RISING",
           "upper_price": 819.0
         }
       ],
@@ -157,10 +157,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-16T20:03:04.439366+00:00",
-          "gmp_value": 101.0,
+          "captured_at": "2026-12-17T08:29:33.132417+00:00",
+          "gmp_value": 90.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "FALLING",
           "upper_price": 425.0
         }
       ],
@@ -201,10 +201,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-15T07:58:41.782312+00:00",
-          "gmp_value": 25.0,
+          "captured_at": "2026-12-17T08:29:31.020472+00:00",
+          "gmp_value": 35.0,
           "source": "IPOWATCH",
-          "trend": "UNKNOWN",
+          "trend": "RISING",
           "upper_price": 194.0
         }
       ],
@@ -623,10 +623,10 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-16T04:53:04.252157+00:00",
-          "gmp_value": 10.0,
+          "captured_at": "2026-12-17T08:29:31.592676+00:00",
+          "gmp_value": 6.0,
           "source": "IPOWATCH",
-          "trend": "RISING",
+          "trend": "FALLING",
           "upper_price": 72.0
         }
       ],
@@ -649,8 +649,8 @@
       "fresh_issue_cr": null,
       "gmp_snapshots": [
         {
-          "captured_at": "2026-12-16T04:53:05.197163+00:00",
-          "gmp_value": 2.0,
+          "captured_at": "2026-12-17T08:29:32.082276+00:00",
+          "gmp_value": 1.0,
           "source": "IPOWATCH",
           "trend": "FALLING",
           "upper_price": 110.0
@@ -828,5 +828,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:29:34.689854+00:00"
+  "updated_at": "2026-12-17T16:57:41.926396+00:00"
 }

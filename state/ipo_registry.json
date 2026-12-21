@@ -449,6 +449,24 @@
       "verified_open_date": "2026-12-04"
     },
     {
+      "announced_close_date": "2026-12-24",
+      "announced_open_date": "2026-12-22",
+      "company_name": "Krishna Buildspace Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 136.0,
+      "min_price": 129.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "KBUILD",
+      "verified_close_date": "2026-12-24",
+      "verified_open_date": "2026-12-22"
+    },
+    {
       "announced_close_date": "2026-12-14",
       "announced_open_date": "2026-12-10",
       "company_name": "Lalbaba Engineering Limited",
@@ -635,6 +653,32 @@
       "verified_open_date": "2026-12-04"
     },
     {
+      "announced_close_date": "2026-12-24",
+      "announced_open_date": "2026-12-22",
+      "company_name": "Sagar Defence Engineering Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [
+        {
+          "captured_at": "2026-12-21T19:57:50.430988+00:00",
+          "gmp_value": 27.0,
+          "source": "IPOWATCH",
+          "trend": "UNKNOWN",
+          "upper_price": 98.0
+        }
+      ],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 98.0,
+      "min_price": 93.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "SDE",
+      "verified_close_date": "2026-12-24",
+      "verified_open_date": "2026-12-22"
+    },
+    {
       "announced_close_date": "2026-12-09",
       "announced_open_date": "2026-12-07",
       "company_name": "Shreyas Fabtech Limited",
@@ -703,6 +747,24 @@
       "symbol": "SILLVERTON",
       "verified_close_date": "2026-12-18",
       "verified_open_date": "2026-12-16"
+    },
+    {
+      "announced_close_date": "2026-12-24",
+      "announced_open_date": "2026-12-22",
+      "company_name": "Supreet Chemicals Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 142.0,
+      "min_price": 134.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "SUPREET",
+      "verified_close_date": "2026-12-24",
+      "verified_open_date": "2026-12-22"
     },
     {
       "announced_close_date": "2026-12-18",
@@ -890,5 +952,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:57:28.463129+00:00"
+  "updated_at": "2026-12-21T19:57:50.683119+00:00"
 }

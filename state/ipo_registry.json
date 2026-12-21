@@ -247,6 +247,24 @@
       "verified_open_date": "2026-12-15"
     },
     {
+      "announced_close_date": "2026-12-23",
+      "announced_open_date": "2026-12-21",
+      "company_name": "Eco Fuel Systems (India) Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 64.83,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 108.0,
+      "min_price": 102.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "ECOFUEL",
+      "verified_close_date": "2026-12-23",
+      "verified_open_date": "2026-12-21"
+    },
+    {
       "announced_close_date": "2026-12-07",
       "announced_open_date": "2026-12-03",
       "company_name": "Encube Ethicals Limited",
@@ -872,5 +890,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:13:57.133421+00:00"
+  "updated_at": "2026-12-21T08:57:28.463129+00:00"
 }

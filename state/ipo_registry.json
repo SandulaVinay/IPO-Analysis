@@ -177,6 +177,24 @@
       "verified_open_date": "2026-12-11"
     },
     {
+      "announced_close_date": null,
+      "announced_open_date": null,
+      "company_name": "Bids",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": null,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": null,
+      "min_price": null,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "BIDS",
+      "verified_close_date": null,
+      "verified_open_date": null
+    },
+    {
       "announced_close_date": "2026-12-21",
       "announced_open_date": "2026-12-17",
       "company_name": "Carlsberg India Limited",
@@ -952,5 +970,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-24T17:27:44.784260+00:00"
+  "updated_at": "2026-12-25T09:02:40.494290+00:00"
 }

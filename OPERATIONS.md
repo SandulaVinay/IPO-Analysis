@@ -72,6 +72,13 @@ jobs:
 
 ---
 
+## Website and Watchlist
+
+- **Page:** `index.html` and `site/`, served by GitHub Pages from `main`. It has no server and holds no token.
+- **Data:** `python -m src.cli.website build` writes `state/site.json` and `state/symbols.json`. `website.yml` runs it every 2 hours from 08:53 to 20:53 IST, after each scheduler run, and on a watchlist request. It never sends Telegram, email or WhatsApp messages.
+- **Watchlist edits:** "Save on GitHub" on the page opens an issue titled `watchlist: +INFY -TCS`. The workflow applies it only when the repository owner wrote it, then replies and closes it. You can also open such an issue by hand. Search covers NSE symbols. A company that trades on NSE but files only with BSE (MCX, for example) is matched by ISIN and watched on BSE. Companies not on NSE at all are added by editing `state/watchlist.json` on the `state` branch.
+- **If a source fails:** the page keeps the last good copy for that company and lists what was not refreshed at the bottom.
+
 ## 3. How to Replace Notification Providers
 
 All notification channels implement the `NotificationProvider` interface (`src/notifications/provider.py`).

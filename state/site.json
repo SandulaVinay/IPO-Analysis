@@ -1,0 +1,2020 @@
+{
+  "generated_at": "2026-12-28T19:21:27+00:00",
+  "ipos": [
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-30",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": null,
+      "name": "Transline Technologies Limited",
+      "opens": "2026-12-28",
+      "phase": "open",
+      "price_high": 265.0,
+      "price_low": 252.0,
+      "price_now": null,
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids so far cover 1.30x of the shares.",
+      "size_cr": 300.35,
+      "subscription": 1.3,
+      "symbol": "TRANSLINE",
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-30",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": null,
+      "name": "Shriram Food Industry Limited",
+      "opens": "2026-12-28",
+      "phase": "open",
+      "price_high": 57.0,
+      "price_low": 52.0,
+      "price_now": null,
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids so far cover 2.35x of the shares.",
+      "size_cr": 150.48,
+      "subscription": 2.35,
+      "symbol": "SFIL",
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-30",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": null,
+      "name": "Oswal Cables Limited",
+      "opens": "2026-12-28",
+      "phase": "open",
+      "price_high": 106.0,
+      "price_low": 100.0,
+      "price_now": null,
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids so far cover 0.24x of the shares.",
+      "size_cr": 314.67,
+      "subscription": 0.24,
+      "symbol": "OSWALCABLE",
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-30",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "SME",
+      "listed_on": null,
+      "name": "Conceptia Technologies Limited",
+      "opens": "2026-12-28",
+      "phase": "open",
+      "price_high": 81.0,
+      "price_low": 77.0,
+      "price_now": null,
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids so far cover 34.46x of the shares.",
+      "size_cr": 15.11,
+      "subscription": 34.46,
+      "symbol": "CONCEPTIA",
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-24",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": null,
+      "name": "Supreet Chemicals Limited",
+      "opens": "2026-12-22",
+      "phase": "closed",
+      "price_high": 142.0,
+      "price_low": 134.0,
+      "price_now": null,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 296.72,
+      "subscription": 28.58,
+      "symbol": "SUPREET",
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-24",
+      "expected_gain_pct": 27.6,
+      "gmp": 27.0,
+      "kind": "Main board",
+      "listed_on": null,
+      "name": "Sagar Defence Engineering Limited",
+      "opens": "2026-12-22",
+      "phase": "closed",
+      "price_high": 98.0,
+      "price_low": 93.0,
+      "price_now": null,
+      "reason": "Bids cover 1.3x of the shares (needs 10x).",
+      "size_cr": 2003.7,
+      "subscription": 1.3,
+      "symbol": "SDE",
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-24",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": null,
+      "name": "Krishna Buildspace Limited",
+      "opens": "2026-12-22",
+      "phase": "closed",
+      "price_high": 136.0,
+      "price_low": 129.0,
+      "price_now": null,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 94.25,
+      "subscription": 4.15,
+      "symbol": "KBUILD",
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-23",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "SME",
+      "listed_on": null,
+      "name": "Eco Fuel Systems (India) Limited",
+      "opens": "2026-12-21",
+      "phase": "closed",
+      "price_high": 108.0,
+      "price_low": 102.0,
+      "price_now": null,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 64.83,
+      "subscription": 3.75,
+      "symbol": "ECOFUEL",
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-22",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "InvIT",
+      "listed_on": null,
+      "name": "NDR InvIT Trust",
+      "opens": "2026-12-18",
+      "phase": "closed",
+      "price_high": 145.0,
+      "price_low": 144.0,
+      "price_now": null,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 415.36,
+      "subscription": 0.55,
+      "symbol": "NDRINVIT",
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
+    },
+    {
+      "call": "APPLY",
+      "closes": "2026-12-22",
+      "expected_gain_pct": 56.2,
+      "gmp": 303.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-28",
+      "name": "Anjali Labtech Limited",
+      "opens": "2026-12-18",
+      "phase": "listed",
+      "price_high": 539.0,
+      "price_low": 512.0,
+      "price_now": 837.35,
+      "reason": "The grey market pointed to a 56.2% listing gain and bids covered 61.9x of the shares.",
+      "size_cr": 810.61,
+      "subscription": 61.91,
+      "symbol": "ANJALILAB",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ANJALILAB",
+      "vs_issue_pct": 55.4
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-21",
+      "expected_gain_pct": 3.3,
+      "gmp": 5.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-24",
+      "name": "Ujin Pharma Limited",
+      "opens": "2026-12-17",
+      "phase": "listed",
+      "price_high": 153.0,
+      "price_low": 145.0,
+      "price_now": 164.29,
+      "reason": "Expected gain is 3.3% (needs 10%) and bids cover 2.6x of the shares (needs 10x).",
+      "size_cr": 205.11,
+      "subscription": 2.6,
+      "symbol": "UJINPHARMA",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=UJINPHARMA",
+      "vs_issue_pct": 7.4
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-21",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": "2026-12-24",
+      "name": "Hotel Polo Towers Limited",
+      "opens": "2026-12-17",
+      "phase": "listed",
+      "price_high": 268.0,
+      "price_low": 255.0,
+      "price_now": 221.7,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 298.95,
+      "subscription": 0.53,
+      "symbol": "HOTELPOLO",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=HOTELPOLO",
+      "vs_issue_pct": -17.3
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-21",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "SME",
+      "listed_on": "2026-12-24",
+      "name": "Harit Industries Limited",
+      "opens": "2026-12-17",
+      "phase": "listed",
+      "price_high": 120.0,
+      "price_low": 114.0,
+      "price_now": 104.05,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 73.67,
+      "subscription": 2.93,
+      "symbol": "HARITIND",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=HARITIND",
+      "vs_issue_pct": -13.3
+    },
+    {
+      "call": "APPLY",
+      "closes": "2026-12-21",
+      "expected_gain_pct": 21.2,
+      "gmp": 90.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-24",
+      "name": "Carlsberg India Limited",
+      "opens": "2026-12-17",
+      "phase": "listed",
+      "price_high": 425.0,
+      "price_low": 404.0,
+      "price_now": 503.95,
+      "reason": "The grey market pointed to a 21.2% listing gain and bids covered 13.4x of the shares.",
+      "size_cr": 2570.96,
+      "subscription": 13.39,
+      "symbol": "CARLINDIA",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=CARLINDIA",
+      "vs_issue_pct": 18.6
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-21",
+      "expected_gain_pct": 3.2,
+      "gmp": 26.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-24",
+      "name": "APPL Containers Limited",
+      "opens": "2026-12-17",
+      "phase": "listed",
+      "price_high": 819.0,
+      "price_low": 774.0,
+      "price_now": 881.55,
+      "reason": "Expected gain is 3.2% (needs 10%) and bids cover 3.1x of the shares (needs 10x).",
+      "size_cr": 214.7,
+      "subscription": 3.1,
+      "symbol": "APPLCONTNR",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=APPLCONTNR",
+      "vs_issue_pct": 7.6
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-18",
+      "expected_gain_pct": 0.9,
+      "gmp": 1.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-23",
+      "name": "Svatantra Microfin Limited",
+      "opens": "2026-12-16",
+      "phase": "listed",
+      "price_high": 110.0,
+      "price_low": 104.0,
+      "price_now": 111.36,
+      "reason": "Expected gain is 0.9% (needs 10%) and bids cover 1.0x of the shares (needs 10x).",
+      "size_cr": 1571.11,
+      "subscription": 1.0,
+      "symbol": "SVATANTRA",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SVATANTRA",
+      "vs_issue_pct": 1.2
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-18",
+      "expected_gain_pct": 8.3,
+      "gmp": 6.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-23",
+      "name": "Sillverton Industries Limited",
+      "opens": "2026-12-16",
+      "phase": "listed",
+      "price_high": 72.0,
+      "price_low": 68.0,
+      "price_now": 70.02,
+      "reason": "Expected gain is 8.3% (needs 10%) and bids cover 5.3x of the shares (needs 10x).",
+      "size_cr": 305.05,
+      "subscription": 5.32,
+      "symbol": "SILLVERTON",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SILLVERTON",
+      "vs_issue_pct": -2.8
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-17",
+      "expected_gain_pct": 18.0,
+      "gmp": 35.0,
+      "kind": "SME",
+      "listed_on": "2026-12-22",
+      "name": "Dasra Healthcare Limited",
+      "opens": "2026-12-15",
+      "phase": "listed",
+      "price_high": 194.0,
+      "price_low": 184.0,
+      "price_now": 146.65,
+      "reason": "Bids cover 2.1x of the shares (needs 10x).",
+      "size_cr": 72.75,
+      "subscription": 2.08,
+      "symbol": "DASRA",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=DASRA",
+      "vs_issue_pct": -24.4
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-17",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "SME",
+      "listed_on": "2026-12-22",
+      "name": "Alps Digital Devices Limited",
+      "opens": "2026-12-15",
+      "phase": "listed",
+      "price_high": 118.0,
+      "price_low": 112.0,
+      "price_now": 129.85,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 40.65,
+      "subscription": 20.44,
+      "symbol": "ADD",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ADD",
+      "vs_issue_pct": 10.0
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-15",
+      "expected_gain_pct": 7.7,
+      "gmp": 1.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-18",
+      "name": "Oravel Stays Limited",
+      "opens": "2026-12-11",
+      "phase": "listed",
+      "price_high": 13.0,
+      "price_low": 12.0,
+      "price_now": 16.84,
+      "reason": "Expected gain is 7.7% (needs 10%) and bids cover 1.0x of the shares (needs 10x).",
+      "size_cr": 1996.63,
+      "subscription": 0.98,
+      "symbol": "PRISMOYO",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=PRISMOYO",
+      "vs_issue_pct": 29.5
+    },
+    {
+      "call": "APPLY",
+      "closes": "2026-12-15",
+      "expected_gain_pct": 40.9,
+      "gmp": 52.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-18",
+      "name": "Atomberg Technologies Limited",
+      "opens": "2026-12-11",
+      "phase": "listed",
+      "price_high": 127.0,
+      "price_low": 120.0,
+      "price_now": 179.9,
+      "reason": "The grey market pointed to a 40.9% listing gain and bids covered 26.2x of the shares.",
+      "size_cr": 733.25,
+      "subscription": 26.16,
+      "symbol": "ATOMBERG",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ATOMBERG",
+      "vs_issue_pct": 41.7
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-14",
+      "expected_gain_pct": 2.8,
+      "gmp": 5.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-17",
+      "name": "Social Worth Technologies Limited",
+      "opens": "2026-12-10",
+      "phase": "listed",
+      "price_high": 179.0,
+      "price_low": 170.0,
+      "price_now": 201.72,
+      "reason": "Expected gain is 2.8% (needs 10%) and bids cover 1.7x of the shares (needs 10x).",
+      "size_cr": 1011.79,
+      "subscription": 1.7,
+      "symbol": "FIBE",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=FIBE",
+      "vs_issue_pct": 12.7
+    },
+    {
+      "call": "APPLY",
+      "closes": "2026-12-14",
+      "expected_gain_pct": 19.4,
+      "gmp": 82.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-17",
+      "name": "Lalbaba Engineering Limited",
+      "opens": "2026-12-10",
+      "phase": "listed",
+      "price_high": 422.0,
+      "price_low": 400.0,
+      "price_now": 586.55,
+      "reason": "The grey market pointed to a 19.4% listing gain and bids covered 38.7x of the shares.",
+      "size_cr": 714.13,
+      "subscription": 38.66,
+      "symbol": "LALBABA",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=LALBABA",
+      "vs_issue_pct": 39.0
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-11",
+      "expected_gain_pct": 0.6,
+      "gmp": 2.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-16",
+      "name": "Veritas Finance Limited",
+      "opens": "2026-12-09",
+      "phase": "listed",
+      "price_high": 351.0,
+      "price_low": 333.0,
+      "price_now": 290.3,
+      "reason": "Expected gain is 0.6% (needs 10%) and bids cover 0.6x of the shares (needs 10x).",
+      "size_cr": 857.96,
+      "subscription": 0.56,
+      "symbol": "VERITASFIN",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=VERITASFIN",
+      "vs_issue_pct": -17.3
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-11",
+      "expected_gain_pct": 1.5,
+      "gmp": 2.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-16",
+      "name": "InCred Holdings Limited",
+      "opens": "2026-12-09",
+      "phase": "listed",
+      "price_high": 130.0,
+      "price_low": 123.0,
+      "price_now": 146.69,
+      "reason": "Expected gain is 1.5% (needs 10%) and bids cover 1.9x of the shares (needs 10x).",
+      "size_cr": 1067.32,
+      "subscription": 1.91,
+      "symbol": "INCRDFIN",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=INCRDFIN",
+      "vs_issue_pct": 12.8
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-11",
+      "expected_gain_pct": 1.9,
+      "gmp": 2.0,
+      "kind": "SME",
+      "listed_on": "2026-12-16",
+      "name": "Aditya Creative Ornaments Limited",
+      "opens": "2026-12-09",
+      "phase": "listed",
+      "price_high": 106.0,
+      "price_low": 101.0,
+      "price_now": 103.95,
+      "reason": "Expected gain is 1.9% (needs 10%) and bids cover 1.4x of the shares (needs 10x).",
+      "size_cr": 48.81,
+      "subscription": 1.4,
+      "symbol": "ACOL",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ACOL",
+      "vs_issue_pct": -1.9
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-10",
+      "expected_gain_pct": 0.9,
+      "gmp": 2.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-15",
+      "name": "Milestone Gears Limited",
+      "opens": "2026-12-08",
+      "phase": "listed",
+      "price_high": 222.0,
+      "price_low": 211.0,
+      "price_now": 257.48,
+      "reason": "Expected gain is 0.9% (needs 10%) and bids cover 0.5x of the shares (needs 10x).",
+      "size_cr": 718.08,
+      "subscription": 0.45,
+      "symbol": "MILEGEARS",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MILEGEARS",
+      "vs_issue_pct": 16.0
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-10",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": "2026-12-15",
+      "name": "Mehta Hitech Industries Limited",
+      "opens": "2026-12-08",
+      "phase": "listed",
+      "price_high": 240.0,
+      "price_low": 225.0,
+      "price_now": 237.78,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 108.32,
+      "subscription": 51.3,
+      "symbol": "MEHTAHITEC",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MEHTAHITEC",
+      "vs_issue_pct": -0.9
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-09",
+      "expected_gain_pct": 14.8,
+      "gmp": 12.0,
+      "kind": "SME",
+      "listed_on": "2026-12-14",
+      "name": "Yogiraj Powertech Limited",
+      "opens": "2026-12-07",
+      "phase": "listed",
+      "price_high": 81.0,
+      "price_low": 81.0,
+      "price_now": 48.7,
+      "reason": "Bids cover 1.7x of the shares (needs 10x).",
+      "size_cr": 52.73,
+      "subscription": 1.71,
+      "symbol": "YOGIRAJ",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=YOGIRAJ",
+      "vs_issue_pct": -39.9
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-09",
+      "expected_gain_pct": 4.3,
+      "gmp": 3.0,
+      "kind": "SME",
+      "listed_on": "2026-12-14",
+      "name": "Shreyas Fabtech Limited",
+      "opens": "2026-12-07",
+      "phase": "listed",
+      "price_high": 70.0,
+      "price_low": 66.0,
+      "price_now": 79.75,
+      "reason": "Expected gain is 4.3% (needs 10%) and bids cover 7.2x of the shares (needs 10x).",
+      "size_cr": 28.94,
+      "subscription": 7.22,
+      "symbol": "SFABTECH",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SFABTECH",
+      "vs_issue_pct": 13.9
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-09",
+      "expected_gain_pct": 3.3,
+      "gmp": 5.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-14",
+      "name": "Gujarat Victory Forgings Limited",
+      "opens": "2026-12-07",
+      "phase": "listed",
+      "price_high": 152.0,
+      "price_low": 142.0,
+      "price_now": 166.97,
+      "reason": "Expected gain is 3.3% (needs 10%) and bids cover 1.8x of the shares (needs 10x).",
+      "size_cr": 196.84,
+      "subscription": 1.79,
+      "symbol": "GUJVICTORY",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=GUJVICTORY",
+      "vs_issue_pct": 9.8
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-08",
+      "expected_gain_pct": 1.1,
+      "gmp": 2.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-11",
+      "name": "Travelstack Tech Limited",
+      "opens": "2026-12-04",
+      "phase": "listed",
+      "price_high": 175.0,
+      "price_low": 166.0,
+      "price_now": 146.59,
+      "reason": "Expected gain is 1.1% (needs 10%) and bids cover 0.6x of the shares (needs 10x).",
+      "size_cr": 364.46,
+      "subscription": 0.6,
+      "symbol": "TRAVELPLUS",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=TRAVELPLUS",
+      "vs_issue_pct": -16.2
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-08",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": "2026-12-11",
+      "name": "TMC Transformers (India) Limited",
+      "opens": "2026-12-04",
+      "phase": "listed",
+      "price_high": 642.0,
+      "price_low": 611.0,
+      "price_now": 755.5,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 319.03,
+      "subscription": 1.85,
+      "symbol": "TMCINDIA",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=TMCINDIA",
+      "vs_issue_pct": 17.7
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-08",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "SME",
+      "listed_on": "2026-12-11",
+      "name": "Shree Balajee Tapes and Packaging Limited",
+      "opens": "2026-12-04",
+      "phase": "listed",
+      "price_high": 114.0,
+      "price_low": 114.0,
+      "price_now": 136.0,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 16.54,
+      "subscription": 2.54,
+      "symbol": "SBTAPES",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SBTAPES",
+      "vs_issue_pct": 19.3
+    },
+    {
+      "call": "NEUTRAL",
+      "closes": "2026-12-08",
+      "expected_gain_pct": 1.3,
+      "gmp": 6.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-11",
+      "name": "Integris Medtech Limited",
+      "opens": "2026-12-04",
+      "phase": "listed",
+      "price_high": 473.0,
+      "price_low": 450.0,
+      "price_now": 579.5,
+      "reason": "Expected gain is 1.3% (needs 10%) and bids cover 1.4x of the shares (needs 10x).",
+      "size_cr": 617.01,
+      "subscription": 1.43,
+      "symbol": "INTEGRIS",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=INTEGRIS",
+      "vs_issue_pct": 22.5
+    },
+    {
+      "call": "APPLY",
+      "closes": "2026-12-07",
+      "expected_gain_pct": 35.0,
+      "gmp": 230.0,
+      "kind": "Main board",
+      "listed_on": "2026-12-10",
+      "name": "Encube Ethicals Limited",
+      "opens": "2026-12-03",
+      "phase": "listed",
+      "price_high": 657.0,
+      "price_low": 625.0,
+      "price_now": 1096.0,
+      "reason": "The grey market pointed to a 35.0% listing gain and bids covered 49.6x of the shares.",
+      "size_cr": 2085.83,
+      "subscription": 49.56,
+      "symbol": "ENCUBE",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ENCUBE",
+      "vs_issue_pct": 66.8
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-04",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": "2026-12-09",
+      "name": "Swara Baby Products Limited",
+      "opens": "2026-12-02",
+      "phase": "listed",
+      "price_high": 111.0,
+      "price_low": 105.0,
+      "price_now": 108.24,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 592.54,
+      "subscription": 0.15,
+      "symbol": "SWARA",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SWARA",
+      "vs_issue_pct": -2.5
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-04",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": "2026-12-09",
+      "name": "Monomark Engineering (India) Limited",
+      "opens": "2026-12-02",
+      "phase": "listed",
+      "price_high": 65.0,
+      "price_low": 60.0,
+      "price_now": 97.57,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 122.91,
+      "subscription": 4.59,
+      "symbol": "MONOMARK",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MONOMARK",
+      "vs_issue_pct": 50.1
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-03",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": "2026-12-08",
+      "name": "Matangi Rubber Limited",
+      "opens": "2026-12-01",
+      "phase": "listed",
+      "price_high": 172.0,
+      "price_low": 163.0,
+      "price_now": 145.9,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 87.61,
+      "subscription": 17.97,
+      "symbol": "MATANGI",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MATANGI",
+      "vs_issue_pct": -15.2
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-03",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "SME",
+      "listed_on": "2026-12-08",
+      "name": "A J Packaging Limited",
+      "opens": "2026-12-01",
+      "phase": "listed",
+      "price_high": 180.0,
+      "price_low": 175.0,
+      "price_now": 206.35,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 38.88,
+      "subscription": 7.79,
+      "symbol": "AJPACK",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=AJPACK",
+      "vs_issue_pct": 14.6
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-12-01",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "SME",
+      "listed_on": "2026-12-04",
+      "name": "Airpro Technology India Limited",
+      "opens": "2026-11-27",
+      "phase": "listed",
+      "price_high": 99.0,
+      "price_low": 99.0,
+      "price_now": 62.15,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 35.64,
+      "subscription": 1.03,
+      "symbol": "AIRPRO",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=AIRPRO",
+      "vs_issue_pct": -37.2
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-11-30",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": "2026-12-03",
+      "name": "Foodlink F&B Holdings (India) Limited",
+      "opens": "2026-11-26",
+      "phase": "listed",
+      "price_high": 191.0,
+      "price_low": 181.0,
+      "price_now": 161.67,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 200.05,
+      "subscription": 2.01,
+      "symbol": "FOODLINK",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=FOODLINK",
+      "vs_issue_pct": -15.4
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-11-27",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "SME",
+      "listed_on": "2026-12-02",
+      "name": "Shree Siddhivinayak Greentech Industries Limited",
+      "opens": "2026-11-25",
+      "phase": "listed",
+      "price_high": 142.0,
+      "price_low": 130.0,
+      "price_now": 47.9,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 93.66,
+      "subscription": 1.65,
+      "symbol": "SHREESIDHI",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SHREESIDHI",
+      "vs_issue_pct": -66.3
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-11-23",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "SME",
+      "listed_on": "2026-11-27",
+      "name": "Watrana Rentals Limited",
+      "opens": "2026-11-19",
+      "phase": "listed",
+      "price_high": 245.0,
+      "price_low": 232.0,
+      "price_now": 215.05,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 86.14,
+      "subscription": 139.76,
+      "symbol": "WATRANA",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=WATRANA",
+      "vs_issue_pct": -12.2
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-11-23",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": "2026-11-27",
+      "name": "Mahanadi Coalfields Limited",
+      "opens": "2026-11-19",
+      "phase": "listed",
+      "price_high": 136.0,
+      "price_low": 129.0,
+      "price_now": 129.66,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 6705.73,
+      "subscription": 0.63,
+      "symbol": "MAHACOAL",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MAHACOAL",
+      "vs_issue_pct": -4.7
+    },
+    {
+      "call": "UNABLE_TO_ASSESS",
+      "closes": "2026-11-20",
+      "expected_gain_pct": null,
+      "gmp": null,
+      "kind": "Main board",
+      "listed_on": "2026-11-26",
+      "name": "Crystal Crop Protection Limited",
+      "opens": "2026-11-18",
+      "phase": "listed",
+      "price_high": 272.0,
+      "price_low": 259.0,
+      "price_now": 202.94,
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
+      "size_cr": 331.03,
+      "subscription": null,
+      "symbol": "CRYSTALCP",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=CRYSTALCP",
+      "vs_issue_pct": -25.4
+    }
+  ],
+  "price_date": "2026-12-28",
+  "problems": [],
+  "rules": {
+    "apply_min_gain_pct": 10.0,
+    "apply_min_subscription_times": 10.0,
+    "strong_profit_yoy_pct": 15.0,
+    "strong_revenue_yoy_pct": 10.0,
+    "weak_profit_yoy_pct": -10.0
+  },
+  "schema_version": 1,
+  "track_record": {
+    "APPLY": {
+      "above_issue": 5,
+      "average_pct": 44.3,
+      "count": 5
+    },
+    "NEUTRAL": {
+      "above_issue": 10,
+      "average_pct": 1.9,
+      "count": 16
+    },
+    "UNABLE_TO_ASSESS": {
+      "above_issue": 5,
+      "average_pct": -6.2,
+      "count": 16
+    }
+  },
+  "watchlist": [
+    {
+      "change_pct": 0.1,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-23T20:40:47+05:30",
+          "detail": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company",
+          "flag": null,
+          "title": "General Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/kavinavora_23122026203937_SE_23122026.pdf"
+        },
+        {
+          "at": "2026-12-22T21:35:01+05:30",
+          "detail": "",
+          "flag": null,
+          "title": "Credit Rating",
+          "url": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf"
+        },
+        {
+          "at": "2026-12-18T23:15:05+05:30",
+          "detail": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate…",
+          "flag": null,
+          "title": "Other Restructuring",
+          "url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf"
+        },
+        {
+          "at": "2026-12-17T08:20:44+05:30",
+          "detail": "Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project",
+          "flag": null,
+          "title": "Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf"
+        },
+        {
+          "at": "2026-12-11T12:09:25+05:30",
+          "detail": "Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate",
+          "flag": null,
+          "title": "Press Release",
+          "url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf"
+        },
+        {
+          "at": "2026-12-11T11:57:20+05:30",
+          "detail": "Update to disclosure dated March 4, 2025 on the KG D6 Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)",
+          "flag": null,
+          "title": "General Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026115709_SE_11122026Reg30_signed.pdf"
+        }
+      ],
+      "name": "Reliance Industries",
+      "news": [
+        {
+          "at": "2026-12-28T04:55:28+00:00",
+          "flag": null,
+          "source": "Moneycontrol.com",
+          "title": "Reliance Jio Defence plans 400-acre Bharat Propulsion Complex in Andhra Pradesh",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUJWb0JRQ3BsVlpPMTB3cnFILTc5X04yLUR1TU1yQWI4MGlWLU1LQVJRSThpd2RZZWdDVGxyTS1INVpHYmtyUk5LVHdtcUdEakVyNzVSRncyYlI0T01QNENjR2RTTjFhZ1hiQTkzWnM2ZHJPZm15ZV95MGR5SVNRTFB4d0FpbG45OEl0Z2c0bmJIanY5S1hkQkVyNVlrNDdaaktRbnM2WUhJY3AxcF9DNGVETDBLQmhVbWRGSlM3RmNMQVhfbUloWldsRGNRbWVzSHfSAdcBQVVfeXFMTUMzaFV5ZUpkaWF3Q0pxcEZ4QkU3X3VLU2RSNlpLTmcxZUkyTlQyUW93TE42aDM3M1Zpa21ZUEIzQUp4VFZaMTFpbDFtVXFZN1d4dmYyOGRZS1V6eUNzdnlTN3JBU09yTmM3Y2VoX3FRME9CZ29UM1haYl9TV0xaVERubTF1bExpY252Wl9VekVNM3lsbmw5ZG9NTkJtT25uWkJoNzdmdWtxU0s2akEyNDhTNE05UkE5dUxtNFlTNkg3X1ZabGs4QlFPeXpnMVpNNHpoSFdFZTA?oc=5"
+        },
+        {
+          "at": "2026-12-27T01:00:55+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Reliance, Anchor or Lodha: The one thing that's settling India's biggest corporate and family business dis",
+          "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPM3g1OGhnZjFTOWFuZ284cXEwSUtrNmk0cksyZ0EyaTJ5Z2hTWW1JLXBPbTFGNmNtcUNqZ1gtNl9xVGVFVnNKYnlRM2ZuVDZkLW1hR3lDZTBTWXNzTjhpbFlGUkNfQ1JMOHYzMU5WY1VfMklCN1VPN3U3TVBRZmpMc1lIOE4wVzhEMElvMzZYM1k0NW1wLVRQZWtMdXRMOEhEaHF2X01UTHN4NjhxR1Rva3J3WHJ6Q2ZUZlRCSUZMQkZONXNXczVFcFBtMi15NENwdHhTVXc0d1RBZXFYeHJLbS1vdzZzN0FIRGlLZTN4NVRRM1owR3RoQ2t4eXlPR3dMU0lISjB1akRsdVhoOHFEUGZMYlBrYU9CeUsyZGtfR1RLa3NpQ0xVbGJtZ2s4VDZkSW40Qlk3N3BINmRzcDRUeEhWbmEwQjJzMkxqY2tyY0phZF9fY2lxOS1vQmRKXy1xVVRrR9IB6gJBVV95cUxNV2hNTTBjTmhaZ0FlUndjU29vVjc4azFodEJWeE94R1dsRk1qT2R5WWxCakIxbkpCakJ1R0J2WFU0b043cDhfeW43TWhPdXdySDg1ZndjOVpEdm9qS2dfWXBrSE5VRGFQUktpVjlZdjVNd0dRNlp3QVRLLUZKZklQMmNhUjd0cTdET00zdDJ2MDc4a0JQMi15bk1rV3NHZnk3VjU3M2lvN2s4ZHJnUWlwZFRfYzMxcWdrSnZyNDJNOXI3R1o5cF9yOFN6QlZMRlRMSHh0VVRnTFdVbHYwWG4wZEV0SmxWZDNmcGRLY3M1aXRDNHZxZlpXNzhIbU9GbFdJcUZ5Q1pITWJIdElaSGlTRllwYnBLR3p2Z3lub2ZaSklxUHVsUmZWX2FCSGp6TENVdHZGNTRraF8tOGxpMk4wNVp5dlFpUXo5UGFWWHZSNFRicF93dXNvT3EtTUdwNDJnUlh5SmZUcGhudw?oc=5"
+        },
+        {
+          "at": "2026-12-26T11:21:48+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZVJwVE9qajRxRWlfTkxkV0lFaFNXb3E4cExCQU1uN0tudnQ2dm9KMWNHOGEtdGlPNmQ1d2NWMWZhUDZDWjBlUWlaSFJBUl9Hc3B2RHVOeVhRZmlpWUtZWUxCQkU4bnh1OWRvYzlESVZIQkZmTkdnTndpMi1rVjFEQ1RFWHRVSDk3OVY4TE44MzBsTEdaSENjOUJWN1lLUHl6TDJMWVpFUFU5NlNrVEJtdVRQWUR3aEtxazByUHhLNENPTGRIakVHVktNYUlaUzNsd3VvZXpsVGRtZ0JHTWFETUNJX1l2SmNaWVlNbDU4SWJKX1JPMG51VVJhTFgzUFl4TElYMVMtTDdvNVRNSU5N0gGUAkFVX3lxTE1OZExvRjhfQ2loUng4cDBaeXVTMy0zU1Y3c0M5Sy15cUxZQW1GUFc0MG9sSzdfdGFkZFFrSUl2b1lzOGxYbTBxc3d0M3JxRlhhUUwzMllaRE95TVQydlpHVXg4VUZiR0x3V2l1aEp6Wm12VkZWaDJ3OEJsOVl5QnBGdlptRWdHT2NHSzFhUnN1cUpGNF9LVUtiNWdkWURKQlIzSFREQTRpQ1NNNnA3U1RTbkcyUnZBWU9DekIzcTdIUkdtejREalJYNHRpYjc5N3BUQ015SlZ3Sk9oOENhZHFMQmkzMVB4ZXZXMjBoUWlNU3NnQjVTT2paUFNVMnpfUVdsMlJSbU1ZMkVTT2lUYUNVdFVqVA?oc=5"
+        },
+        {
+          "at": "2026-12-25T16:46:51+00:00",
+          "flag": null,
+          "source": "CNBC TV18",
+          "title": "LCC Projects bags ₹46.97 crore order from Reliance Industries",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHhNWktpekcyMVZXcENUSWtCVTREOVlUQzYzR05aZ0xIYTg3Y3VxODF4aGdXekZFZXY4TXNrcDVWSUFMSlJxSWRLYXBxRTNLbXlYdnZXaVpYa3BmcEhSZmZvZHlpM3pPTm85U3dpUFFvWjFOOVcwSHBldkM1aVd3cVozdC1zdEJoSHlRUk9FVWI4eDdmTEN5MkJOVVVUSUlVSmVTY2FNajdiOXEzcTFfX0Ntb29QZmluUnRobW12X3TSAcYBQVVfeXFMUDBUVUVwcjNJRGw2bE9OQ2Z5dmRvV2hiaGEtOHRTQjVLZktQdkhjTUhkcFR5b3RNVHlEaTdTMHpmS01hSExqZ2w4d3RVMWd1LUQ4b0w4QWc2Nzhhd0JsNUxQQ3h4VUhMaHRJVVRfZmFzbGI2RktDWmJfeWVjMG8wdHU0bXpWb0hfZlNWQS1GQTEwMENzc3Z3ZklEb3JKcVpIaVdmb0RoeVNhaGI2Y3N0NEdDNFJDU0ltN2ZCVnlidVh0eVlkSmVn?oc=5"
+        },
+        {
+          "at": "2026-12-25T10:16:10+00:00",
+          "flag": null,
+          "source": "NDTV Profit",
+          "title": "Supreme Court withdraws its order on Reliance Industries arbitration case",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYVFwMloybnFiOE9zdVphQXhhVHZZNlJ3TXZZX0JEMnN1UVM1cmNkSlJBZG9IUGs2ZnlmWUhkOXhVbjZfSTljbW4zc01TZWlseVhVNjBmaWYyLXNXc0xYbmxMUGwzbUp5THNFamFXdWVBYkM1dTJNekp4V1lRb25mdk1VUUpadWxIV0xjVVByX3NLTDByRHFxcWV0dWpKX0dOV2FmZWlaOFRtakQ1NzAycGdMV00zeXdLbk10TU9sc0hBcDA?oc=5"
+        },
+        {
+          "at": "2026-12-24T08:48:32+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Former bureaucrat seeks disclosure of Reliance Industries' Rs 16,371 crore gas pact",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZzQ1ZThGc1BJYktmbUV5OWJOQ2pSUHZOX1BQZEtHa3ZaWkNKVjczclBWaF91Nm1CU1dYVzg4Zk05Z3JuMzBCdHN2STktREF2bzJOYm5HYWV0UzdfMTNyZjFWN3BPX3RVWF9VT2JLMXVBY3VvNTNoZzlneGlpZzhRYnpsdTZhZUprcDJNX01nb0RXRjVQVUZnVGs5Ym5QazVHdHRNc1ZwN1BQSS02MGlSa3BudHItRjdkZ1lZanhFQWU0TXlycVB3ZkxsSmlvN3JNU0t4bENhajllQ2YwZUs5aFNONnVnYjRlM2ZBNGtnQTk3X19HUTJTRNIB_gFBVV95cUxQYkV4SzI4cWVQbldPUG9yeVJ2NGduV0FfRXpkOU1wV3F5bGFiTEJrUXVFd2FFSjBfcDhJTW1GaTN0UF9VaTh5RjduY2l5WkI0T1AxU2RtZzUtV2VlLVBobFFMRGZNQTcxS2ZjQzVwRjBjdU55djBqUWE4S0c3UUtodVBXQjlYQkVKMGlNZkRHVTk5VFBkTFNjWUdkdnEzSk00NDlYUjRpRUMyNTlKWEQwbktRd3JBaFBpUjg3ZDdLN3hhYWNmakFFLVdQb2VYYnFpUWpGUzJWeGdXYkNiYzlib1kwQ2ZnXy1Hd3RDOUdTM21kMkhXcnFqRUpRR3o1UQ?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 1230.4,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-10-30T21:32:55+05:30",
+        "profit_cr": 29550.0,
+        "profit_yoy_pct": 33.8,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 28.6% and profit up 33.8% against the same quarter last year.",
+        "revenue_cr": 332861.0,
+        "revenue_yoy_pct": 28.6,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_207709_30102026213255_iXBRL_WEB.html",
+        "view": "STRONG"
+      },
+      "symbol": "RELIANCE",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=RELIANCE"
+    },
+    {
+      "change_pct": 0.7,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-23T16:49:52+05:30",
+          "detail": "Record date for the purpose of third interim Dividend is 16-Jan-2027",
+          "flag": {
+            "label": "Dividend or bonus",
+            "tone": "good"
+          },
+          "title": "Record Date",
+          "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122026164217_PriorIntimation_december2026.pdf"
+        },
+        {
+          "at": "2026-12-18T13:02:01+05:30",
+          "detail": "Press Release - MHADA and TCS to shape Maharashtra s rental housing future with AI and digital technology",
+          "flag": null,
+          "title": "Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_18122026130150_PR_18Dec26_Signed.pdf"
+        },
+        {
+          "at": "2026-12-16T11:30:48+05:30",
+          "detail": "Press Release - TCS study finds 86% of manufacturers using AI in production see margin gains",
+          "flag": null,
+          "title": "Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_16122026112447_PR_16Dec26_Signed.pdf"
+        },
+        {
+          "at": "2026-12-14T18:13:50+05:30",
+          "detail": "Enterprise Cyber Resilience TCS PoV",
+          "flag": null,
+          "title": "Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14122026181337_SEInt14122026.pdf"
+        },
+        {
+          "at": "2026-12-10T12:00:22+05:30",
+          "detail": "Press release - TCS selected by Agfa to support the AI-led transformation of its global IT operations",
+          "flag": null,
+          "title": "Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_10122026115122_PR_10Dec26_Signed.pdf"
+        },
+        {
+          "at": "2026-12-09T11:30:48+05:30",
+          "detail": "Press release - TCS to reimagine Bureau of Indian Standards Manakonline as an AI-powered digital platform",
+          "flag": null,
+          "title": "Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_09122026112958_PR_09Dec26_Signed.pdf"
+        }
+      ],
+      "name": "Tata Consultancy Services",
+      "news": [
+        {
+          "at": "2026-12-28T14:01:00+00:00",
+          "flag": null,
+          "source": "The Times of India",
+          "title": "TCS and Infosys see sharpest drop in H-1B visa registrations amid US curbs: 2026 vs 2027 numbers compared",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQeGRYbEFCUWMxUGV4aC1kbDZQZEtVODUydWlrNHdzYlp0eWk3TDBFS0ZPSkY1b01oVldORHZBcnRZeVdmcjZfZTFNaFZtcGotRzFzUm5wWElwOFJOOERQNklyTVFLbnRrMUJJdUVJcmJ4ZTBNLWRRVnY1T1h6M2tONThBWVphZk9BblVBOHlSUU1PMmVYOWFNVWpiM2FUMkg5WFotZDRXNUtkd0oyTGJMWGJMRTdrOWFOTVlqN3gtRF9jUHFSSTlQeXVTaGIwS2lOdkFwMXl6REprTXBfemRRckttQ0x5eWlDdWIyTkRBT09vRVExSkJDQnAzdGk1TVozVUwxRVBtTFhMa1lCZ3MwS3F6MzdvUdIBmwJBVV95cUxQdExFWDVzT3RYSkJGd3lCcGpEVGRjRksyQUc4VTZTb1V6c3c4OW1yOWtCaWE5YkFGYy1wVHNBaTctZ04xOHJMZmdzbkd4WS1nUGMxYUp1RzcxT2ZhMUJrZTEyN1Z3OUNqTTZoSEl6dkxmaGVDbThPQlNCSzdDcUdOenZkZ0ROYXpIMEpfaHpVekJDQ0RiUEhGNXV3bXVPU0hHc0ZGRVhlOEQxdUlBMVEwUnMzS3V5VGNnb0k4RmhTYUV5THE5WUVrVEZaXzN2WGZoN3FlV0NZQl9pNG9jZWJqdW10emJNLUJiUmtCbGJwNVBmTmgyU2loS085bVd1RFM1UnZoZEJULUh1Q1dQTHhxLVZDcW43VHFyR1dv?oc=5"
+        },
+        {
+          "at": "2026-12-27T16:00:27+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRmRZYmpqVzVBYkxWaGhwMllhVlBiYnNTNElLT1JzN3c0MHpueG1QZURSdmNmeEJHenctbUZsVjhuQUR6U2hHdEFXZjhCbHpDdFNSMTcwNnB4UGJnVHlhcU1vMldUTTMxQk81SlNKeW01dm80LVRLRF9jeDlMcVNTS0NMRzl0UnU0TVY1WWY5Vmh2cDE0c0FodDFQQl9XSlg3SXdDZWpDeGJQZEczY01XMDJSeGVBNVp5OUxOaDdfMzk0bmNXdk41ZWpsZkpHc0ZzenpPNEJ0b1pvR1pzZ1NQUHVMXzYzZE1oclc2bTNaWFIzb0JJSTNz0gH8AUFVX3lxTE9nRno1NFdTdV9zLXNJVUJiVnVYOTNCcmNVXzctcXUxRTdXRmpMSmo1NEZ4aENIUnUxektOM1k4WUJjc3c0djgyMHhmVFAtMF8tSzViVG15X3UzSFZZTmtuQWF3eEtubjgwMjd6Zk5qVVVSUjd0dExBdzJ4V1pWMU5yNjMwbG9zcThNT1ZNR1Fxa3lWbFVfQXhHSDE2QXhCaHcxamxJYzg5STBlNWNZSU90X1ZraU8xazVDczVwV0tJbUJwZ0kyRUhMTkUwVS1hbkcxc0lWcGJSX1lfSzMxNmZrX3RRakwwem1iSkt3SUgxTjNvZ1I5am5YMl91Rw?oc=5"
+        },
+        {
+          "at": "2026-12-27T03:00:06+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRnFaSG5FdlFZTE5kaElwbGozb01FdU80LUFWbDhGcEpoV0pfaTZTdWIwV2tjeDhHaExrQWtiQVFabTRqTXNGaG9jSENXblk4YldxNmc0aGpQSWdTVUdOT2d0b0llaE9DYXNQNF9HckYyX2VnXzR1Q0llcWl2Qk5lYlhnMlMxdVhlQ0h6VzZ6TlhDeW1DTTZ0QU5uc1d0WFBDX3hGSjhJSzhkaFVOWUhneFhQOXNGT3RlS3VyV1RQc3VXeE4xOERFd3k3N0VPSGhWZlZpQ3c5UDNpczlHNnB6SURtQ19ieDlld3J2SDQ3RWFtRV9xQ2ZYdS0wNC1rcjM5bXpr0gGIAkFVX3lxTE5rTVkzQWVhaEZvSXk5QU5PWlpVX1ZfNXdIREhENDhIcHJHVU0xdXdnR091eW1xZ0djbmZMQWVCMHZDMDJnV19mTWw5R1FXS3J6Yzl3SV9zM29XV3ZTSDRMS29GV0NmaE40TVFJdXhYTDB0T255OC1uVDFfWWlGR1Q3LUZ0ZXNZeXBrZUtObzQtV1gzZEtjNmdIV2w5VUpHc1VaanRiTm9jeEVYc3Y0cWZWbWM5UnEzWlJXWGV3MDdFNkJVcGUtaWl3SHdfZHNublVFckdPVk1mdHFma2laSHB3OEYxOHVmSWQ3YVV5MDhaVjNZd2ZZQWVQc3ZQRmNpeW5wZ1ZzVHMteQ?oc=5"
+        },
+        {
+          "at": "2026-12-26T11:02:43+00:00",
+          "flag": null,
+          "source": "The Financial Express",
+          "title": "H-1B approvals jump 702% for Infosys, 84% for TCS in FY26: Why it may not mean more hiring",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV1pBd0lpMWpUZHRmZFpFQmhrZUVXNTdodVU0X29jWTgtbnFqbGhfdE5ZcV9xSmZMNEF4M256aVptS0plVHR0dVdRZjhmcjRWUlVZUUZyaUNMaGZpdFowQzZYY0I3OUJpVVBCdnZIYXUwZ1BSVDRPWC1TUFZUNElUTDF2d1RsT3BnSHE3bFFWZHpMNGdxcWNRZHFRMHRjTjlPLTJJTWNzbmZyQzV5UGpVNmFwV2NSRUtKVVUyZDRWWmZCRlptaUZjRG55cE5xNk50NFdicjlCNXBzd9IB4AFBVV95cUxQY1lud1NNanZsWDBlSGlnRTBMby1yWnJ0VVhjTUFvVHlndGVKWXN5aFdwb0Z1eFY2Qmg4M29tbzJsaHcwRDVGMV9nbVZFaTUxZ1ZyQzk5QndtdlRDaHJsWndvNURGd1g4UDYyOF92N0xFUXk1clQ0dGNDVFRWWUZlOUdPU3dIbFNHeUxLVG84NDEwQlcyM1I4aFhvSHlycGk4V0VobGxYN3ZrcFZfUXoyMGdlS2llWWxOQWRfY1drT000T1JCSUJhdlkzRUhUN29zbURMMHBoU2tib2RDVXlfeg?oc=5"
+        },
+        {
+          "at": "2026-12-26T09:42:53+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "She could not even clear TCS aptitude round but today works in NVIDIA after facing years and years of reje",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNemdvbjF3M3o2TjZWMzlDd2tWMVhMdW55RlhXb29SY1ZPZ194UnJWOHJvT2RyUzFZU0lwSG4xQXlUOF9yMDY2WXlEMFJmQ3VMOWtkMTEtU2NQdW13ZU1iSFNlVTlBQ2RlN1ZtNEdYcm5VcVBkNC1NRTdkSHY5YXVVZEs1a2EyNUkybk1TUGZUVFQ1OFRXcXFHUkMxRTlPNHYwT28xSVFObXhySzY0c2F6cjd2cDRzbHBzb19CWGRDZnMxYUM2UG5pNHJGRGNXQVNiaGo1WlNxN1JEWU9iendlUF90dFRFamJtWWJ1UDdKNDZlR3FaS096Qk5PV0xyWGtnMXAwT3dJcEoxSVYxNURWUTVERS1DaFQ5RFHSAZ8CQVVfeXFMTmhhQXJ5am9mcm9kVFBwaGx1YmtwUERXZUdGQ24wQzFBa1RtdDRjRUw1QzJfRUlFT3l1RTZhZEpKbHMwbDJJY2M4Ny1lSzlkTFliM3h4d000NDBoM0RNeGZUMUFWblhHRUppQW10TjdzTWJDc1p5dUNuOEU1VEhveTY4bVJBZERXVXNJMGxxZFBrU0lrNExIUE1ocERHQXJyUzZjckFIY3dGT0pBSzd4am9XNnJhYnAyRGltUEV4NGRiSUhQMzNCQWVLUGpPTl9zMGNqUGxncnBNVkNDQi1MUlc1dFVXMTluSzZQWVBfX3pNUl9hQTk5WnlBZGRMQmlkT3QzSklYdEUyLVV1aGRSNEJLUEtFMXE1bzFvRV9XVkk?oc=5"
+        },
+        {
+          "at": "2026-12-26T09:29:17+00:00",
+          "flag": null,
+          "source": "NDTV Profit",
+          "title": "Infosys, TCS H-1B Approvals Soar, But There's A Catch: Fresh Applications Have Collapsed Over 90%",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNm01MVYwUkhNSTF4ZWhnb2RsUjRTY1dEeWFvcmJmTWZpeE5fZ1dPMUxCRnNZZEpsZVQ3Y0tsVGxjWlY3RE53TWlRdktTR1JnMmFOVnlCV1l0STFHRTd0M2EyVEMySC1rLUtReEk5SWlEbnd3UmZ5MDNnemtlZTBkQTJwWERXODM3R2ZKdmxHcnBSSE5yTGJqRkRranZKUjV1eUZQTk14VjRKdkhTWVlwb3o1RGVhMDR1Tnp3YXBxT2Z4dFNoQU9QTC14VXprWVRT?oc=5"
+        }
+      ],
+      "next_event": {
+        "on": "2027-01-12",
+        "purpose": "Financial Results/Dividend"
+      },
+      "price": 2492.4,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-10-08T22:07:33+05:30",
+        "profit_cr": 13934.0,
+        "profit_yoy_pct": 14.9,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 11.2% and profit up 14.9% against the same quarter last year.",
+        "revenue_cr": 73188.0,
+        "revenue_yoy_pct": 11.2,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_200121_08102026220810_iXBRL_WEB.html",
+        "view": "MIXED"
+      },
+      "symbol": "TCS",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=TCS"
+    },
+    {
+      "change_pct": null,
+      "exchange": "BSE",
+      "filings": [],
+      "name": "RNIT AI Solutions",
+      "news": [],
+      "next_event": null,
+      "price": null,
+      "results": {
+        "basis": null,
+        "filed_at": "2026-10-29T17:20:11+05:30",
+        "profit_cr": 4.24,
+        "profit_yoy_pct": null,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 109.0% and profit up 233.9% against the previous quarter. BSE's summary has no year-ago quarter to compare with.",
+        "revenue_cr": 16.41,
+        "revenue_yoy_pct": null,
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/49b9896d-d588-4ccc-b828-48f17dc7e48b.pdf",
+        "view": "NO_VIEW"
+      },
+      "symbol": "RNITAI",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/517286/"
+    },
+    {
+      "change_pct": -1.4,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-17T10:10:32+05:30",
+          "detail": "The Exchange had sought clarification from Clean Science And Technology Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure…",
+          "flag": null,
+          "title": "Reply to Clarification- Financial results",
+          "url": "https://nsearchives.nseindia.in/corporate/CLEAN_16122026174216_Clarification_16122026.pdf"
+        }
+      ],
+      "name": "Clean Science and Technology",
+      "news": [],
+      "next_event": null,
+      "price": 617.15,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-10-31T16:56:16+05:30",
+        "profit_cr": 55.725,
+        "profit_yoy_pct": 0.5,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 22.4% and profit up 0.5% against the same quarter last year.",
+        "revenue_cr": 299.39,
+        "revenue_yoy_pct": 22.4,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219149_16122026161728_iXBRL_WEB.html",
+        "view": "MIXED"
+      },
+      "symbol": "CLEAN",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=CLEAN"
+    },
+    {
+      "change_pct": -2.0,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-23T16:16:13+05:30",
+          "detail": "",
+          "flag": {
+            "label": "Legal or tax case",
+            "tone": "bad"
+          },
+          "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+          "url": "https://nsearchives.nseindia.in/corporate/GODAVARIBIO_23122026161557_Intimation_to_SE-Benami.pdf"
+        }
+      ],
+      "name": "Godavari Biorefineries",
+      "news": [],
+      "next_event": null,
+      "price": 165.94,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-11-04T19:48:26+05:30",
+        "profit_cr": -15.2406,
+        "profit_yoy_pct": null,
+        "quarter_ended": "2026-09-30",
+        "reason": "Made a loss, as it did in the same quarter last year. Revenue was up 27.5%.",
+        "revenue_cr": 549.2408,
+        "revenue_yoy_pct": 27.5,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_209823_04112026194858_iXBRL_WEB.html",
+        "view": "WEAK"
+      },
+      "symbol": "GODAVARIB",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=GODAVARIB"
+    },
+    {
+      "change_pct": -0.7,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-26T23:43:13+05:30",
+          "detail": "",
+          "flag": null,
+          "title": "Change in Company Secretary/Compliance Officer",
+          "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_26122026234232_SEintimation.pdf"
+        },
+        {
+          "at": "2026-12-15T09:15:45+05:30",
+          "detail": "",
+          "flag": null,
+          "title": "Credit Rating",
+          "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_15122026091528_Letters.pdf"
+        },
+        {
+          "at": "2026-12-14T20:58:52+05:30",
+          "detail": "",
+          "flag": null,
+          "title": "Credit Rating",
+          "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_14122026205819_Letters.pdf"
+        },
+        {
+          "at": "2026-12-10T17:48:03+05:30",
+          "detail": "Power PurchaseAgreements",
+          "flag": null,
+          "title": "Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_10122026174742_Letters.pdf"
+        },
+        {
+          "at": "2026-12-08T08:23:19+05:30",
+          "detail": "Operationalization of Projects",
+          "flag": null,
+          "title": "Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_08122026082045_Letters.pdf"
+        },
+        {
+          "at": "2026-12-01T13:31:00+05:30",
+          "detail": "assignment of ESG Rating by NSE Sustainability Ratings & Analytics Limited ( NSE Sustainability )",
+          "flag": null,
+          "title": "General Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_01122026133028_SE_Intimation_Letters.pdf"
+        }
+      ],
+      "name": "Adani Green Energy",
+      "news": [
+        {
+          "at": "2026-12-24T09:56:37+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPS0x0SFpFTGFtRXRHVF8wN2Z4V2hQeVM2bmh0bHVJY0ttVDJyT2pGdjh6dHNqN1BkTHdQOWJXNTM4dnNqQk05VVNwYjc3S1RQQ09KQU1WSDFGaXBXb0ZSQllmV2g1RFB0M0JZLW9oTzNVbnptbDQzX24zcWFNNlZiTFdvSlowUHhmS2NhTC01WkF3MGlZLTcxME1ZaEdDdWlwMnRyb2N0NFBkNDYyQmRWbEE0X1l1QTlPQTBwWHhFdi1wb2NKQTAzdmNkdlZXek44VlJQdlpSRnZFLTIyT2Jwb1BCYmprSk1yYmRqTmlXa0NXVlozT2pIcGtCT191S2hKREQwNHVBdW1IRzFySmFCb2FITnp6Z9IBmwJBVV95cUxQTVM5ME9uZkN4U1RsbjNuUE4tdjI2NlEtQ0JTUk5BcEhpcjVEWTM3N3lkYzFVWmRTZUtOTFd3MnJpaWYyMG1FOTllbXZCY0pKSHd4eHVYUXVQeXB1d25FeGxWMDRYR1BjcDZ4WFZ2Wjc1T0IwNWdCbTVaeEcyemZPaTRkcGgzRVRxSTctREtpUmJmZFRhaGtMdWhQNGpla25iSFVUY2F3TGtBN19iUk14N2JQVHFybDdvcHlzcm5RVmUyc3BrT21fQzltSDYxRExKc0JHb1JtM19IWUplYzZoU3c4eXZUQjdLejZEcWF3ZDJ6LU9kLVNuNmZXUVpjT2lvNW1nazI0QURsNWI2WG44UFZ0Y3NrVlJJUVMw?oc=5"
+        },
+        {
+          "at": "2026-12-22T16:17:17+00:00",
+          "flag": null,
+          "source": "BusinessLine",
+          "title": "Adani Green targets 30 GW pumped storage portfolio, flags regulatory clearances as key hurdle",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ2xnUjB1cktyOGVJcFdIYlprNFZ3Z0dSZnNGeVhqMWxSZ3d0NDVXMlNXeXNsM1NFbzVCX3NKdWZLRExfZ2RJU3JSd0Q1ZWtQZHh1OGswU1dFUnpnY1pnNGF3RmRKZUJYdzRldEx1YlhXMDB5Yk5uQV9QVWhKNXRJaFlEaUJ2WjZRWkFPM1NkSi1Kc0lCMmJ1TVc0Q3BOMEsxOVpnaG51VzNKOEJUUEJxUzVmWGFuMFA3UW1JVzB3WlNzTnRqdWNPLUZ1UmZXZkw2bDZFLXZ3YTdWX01rcGJvd1hGSHpsWnc3WEpSSDg1ODXSAfcBQVVfeXFMTmZmMW5acl9seVFDVllZQkpmalEwdDJmMjdJZXFPUFp0N09DdE5KVFE0dlVBMTBEaG8xbWFrMHJSYTE4UVE2Q1ZVNmVjRVVqcjZzcTNvZWx1Rk9IdzNiTzEzdlBYSFF5R2hxYTk4dDd2clJqalc2a0poMG4tLWNuT1kxRXpCWENOZ1dDdnZXUFUtY3hIeTJSOFU2SGw1YkVFcExiR2k4ZFJPdnNEYlRfZEdfeHRyRHBqcGsxZzNVX3ZwZjJEQU94ZVpSclRkc1d3bm9YUGNvWTlPMWpuY21JaVEyYkkyakZmX0N4NUpXOVZkWVZWbmI1dw?oc=5"
+        },
+        {
+          "at": "2026-12-18T04:20:04+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Adani Green, Adani Energy, Adani Enterprises shares: Group stocks soar up to 3.6% despite weakness on D-Street - Buy?",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPc0IyaDduczZueDh5cHhMSU9MdjY1dTg3eFY1Mm1XMnozR1RuNjgtODNEclo4b2p5b2ptdW5wbkRGZklwQjQwbXZFZW81bE1hUlBnemJ5ZmFUNEloeDZDMlA1c21ZR1E5TjFJeG8tc0J2SnNmLTMxd0JBM1B4WkVKYTlOOHpTRm1iQnFTU0VQZmxxcTh5c0pYb0xjdFVhNUJuR1IwRDBDMFZqYXhOOHNUUDY1V2F3Nm9GbjhmMXQzaVpiT0U0b0U3dFdqUkVrTjlaSy1JSkg2TUw0MkFIMmxsZHdlbHJhYzAtSXhwMDlVZnZTaC1Qa1dKMGFkZVFRTXIwbjNvakc4VFNGcnhU0gGSAkFVX3lxTFB3dVZzN09sbUlMOEdLcVR5SkVsaXMwYWFaY1huU1Npcnh1d1Y1SllpNjdHY1R4eG5ucWJfRDc2XzBlRWlHekxuSlROMDEzWTRVamNaMDBOMU9nTTQtdFJ1MlduNXNaWTAzSEZReW9uLV90YkZXV1BzLTRjenpwZ3dySFhWY0NxbjI4QXhvM2wyTGFhdUVvNERwcHIzM0JZSnBKZVdmeGdzc21hVHRicEJ1ZkplZmFIR293S2NHT18tdm1LXzFsRFZxUk4yYUxYcVVyUFgzYTVEVFJIVVZrOTJ2QlZub2t4N28tQWFtcWxGTDVrejZnRFlzVG51M3ZzVHo3RkZpS0dNaFh4MmU1Ykg1eGc?oc=5"
+        },
+        {
+          "at": "2026-12-17T08:00:00+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOa3RDdmZNYVpXMzVOR1F4VjRDdzJZNzhiOXNza3ZsTnAxRDQ2TThBR2l0VWhvRk1zZDJUQmttS3ByWVRQeERhM3lRU1pHV1VWZzhHU2hBMVJDMHc2M2dLWWdqUExWMFJaTE9HZllNTTVDd0x0WlFRUFI3eXl3bF9nTndkSXM3Mmw4SzFLVm1lTS1DenBjRFFXaC03enEwV0Z2SWN4bVlfV1YzeVh3VHJESTdVQmx1UXF2NWJEdFpUZ29wWkZaOURRLWJ3RGYxSkRjUnI1VTVHUmhEY3lKR21reEt0X3RnSW9rTkRXTldQX2RUOVVYYnFsQmFJVDM3RGdXMnp4QQ?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 1065.0,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-10-21T17:12:44+05:30",
+        "profit_cr": 747.0,
+        "profit_yoy_pct": 16.0,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 41.6% and profit up 16.0% against the same quarter last year.",
+        "revenue_cr": 4258.0,
+        "revenue_yoy_pct": 41.6,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_202824_21102026181828_iXBRL_WEB.html",
+        "view": "STRONG"
+      },
+      "symbol": "ADANIGREEN",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ADANIGREEN"
+    },
+    {
+      "change_pct": -3.0,
+      "exchange": "NSE",
+      "filings": [],
+      "name": "Balu Forge Industries",
+      "news": [
+        {
+          "at": "2026-12-22T05:41:15+00:00",
+          "flag": null,
+          "source": "Moneycontrol.com",
+          "title": "Balu Forge Indu Consolidated September 2026 Net Sales at Rs 324.34 crore, up 8.29% Y-o-Y",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSXB1eHVvTUlSWDNUdjE2d2dXSG9CVnNiY053OFZMWUhCQ3ZOM2xmY21jb1cyVXhUQXNHQmZJUGYyOUZzd0VuV0JOTWFJV0FwRkR0dGhwRXNMQmpSWDQ4VlVyeWVaamxKOUFGVjRCaktkZWtEa3NTU0lBWnJ3V3Z6bTBVU2tpWWo3cHFMc2hIeHJySmt1Ql81d2E5Y2daTXdrQmMzalc2QTk3VkY3Smxtdk1CVURqdGc4T01tcFh5WnFHNnZ3NVEySndNZTFoOUdNelpmWVdkNUlMSjZoMWNUSlozeGRDYXPSAewBQVVfeXFMUDg0Nk15eHEzREUzTUl6Q0xPQnJ0RUVkbjFFWUZHbDM3N3dNVTloMTdhMUItaHR0VkZCOFpWLWJxRFNQTG5ESXlVOEFTOE1vZnlTT3hvNWVjNzAtZ3FSbXpsMS16aXNmckl2dGVMZEJxcG9YcVl1aUhuNHBmRE5ablZCdVl4NktENnNWamtYR2xzSTFEQ1Z0WktEY21ZR2toNlpHWjVQcmVlUVBESGhTSjdCcHhVV25vdW0yNUtCcG1BLUZnd0lzX25fXzUtY1ItZENvMDNjMFpuMXlXY1IzaThTRVIxbmZ4NHBJeDg?oc=5"
+        },
+        {
+          "at": "2026-12-16T08:00:00+00:00",
+          "flag": null,
+          "source": "NDTV Profit",
+          "title": "Can India's Private Firms Win The Ammunition Export Race? Balu Forge Director Weighs In | Interview",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkRTM01la2xpdGR3NVFfQkVQa2RhOEpoUTdZS1Q1UEdqdlVuMF9KRFdPNDVRMGpBRHdfMlZwTWkwSmx0Vl9jZV8zdzFuNlk0V0lDLWczal9ENU9aQ0ZPV1N2OEREczIxR0tnTTl6WVNIMWhUdmJEMXNfMkNFR2IzQmNNRHVjZ0trZ19xQWFnalZDZ0xyUmlKTkNIby1JUTRDRGJjdEN0dkt5MGRwNFFHSTZWT1VBOVh2dm9aS0hya1RWRVdnSElkLVV30gHSAUFVX3lxTFBmVkdjeVhTVkVkV0ZqOThKX2xsYTdfTnZmQlBGMlFCdDlNUURyM1pHbzJReGlMM0kwUDNMMUZTSndOYW1vbEJDZGRNdzFHVmRaYW1STGM2dUJpSHVhMG5DVTFaMzIyRHBpUEExaF9DQnZPMFpBU05xTmlnYWpGRHRXRkdFa0ZjWjJBMVdqVlJhSW5JQ2VQZVV6Z3dpa1REd0ZmdXZFdXBhM2FGTUt6WEdyeHVZY2czR3I1b1lzY002U0VoS1B4aXppcUl2QldWWmlWdw?oc=5"
+        },
+        {
+          "at": "2026-12-15T08:00:00+00:00",
+          "flag": null,
+          "source": "Business Standard",
+          "title": "NAM-India, Balu Forge among top 3 stock ideas by Anand James this week",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWkNQMFFQaGN1TnFwbW1rWEpGeXJiN1EwU2VGQ0FqVklPdUJ6d3BTalJKUVNBWFdMS0tEVF9ydkJTU3YyekNLSWtrRTNMRVdoNVc0eklaOWdRZW1YZVkyMXl4aTV0cXlSdXFTYmNTQnRYY0FsSWdZWnVTOE5Nai1fRG5ZSzBscWY5SjhQR0xYNmN0R2Nic0NHV0tWVExIdFFybzhLWV9YUlZLZTBrUm5kRGRmSnVYdi1sN0hkNVJ0bmtUeFg4MVRkd180TXpIV3BRUFpaaHh4UXc5aGxZLVNjYjlIRXnSAeoBQVVfeXFMUGRhWDUyd3R4US1WcVdveXFyOVpJT3VYWTlSV0lOUzFqS0JiQzlxV0pkbkhZRFRheGtETjMwVDZMU2taUjVVQkJnX2hPWGJVS1NxcWpMS1oyRnlsSVp3MmdJdmJCc0RIQWV2ZzJwUUI3cmVHQkNQazQ3R2xZNWd4QkNPX2JNMTJBdnRnNDVKU2xQUG9mb1hSZURLUjFXQmd3U0RkYnVNSGxseWdKWFlZRU1qc0RwcF9fQ1ZGNmN3cnlQa0NIUmszX0VWOWlYczlTMmI2RFl3bHd2MEpMcXJ0MTB6Q2p5Nloyc0JB?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 466.5,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-11-14T23:48:16+05:30",
+        "profit_cr": 76.5868,
+        "profit_yoy_pct": 17.8,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 8.3% and profit up 17.8% against the same quarter last year.",
+        "revenue_cr": 324.3389,
+        "revenue_yoy_pct": 8.3,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218022_08122026144953_iXBRL_WEB.html",
+        "view": "MIXED"
+      },
+      "symbol": "BALUFORGE",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=BALUFORGE"
+    },
+    {
+      "change_pct": 0.5,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-22T16:50:40+05:30",
+          "detail": "Appointment of Mr Sanoj Kumar Jha as Other of the company w.e.f. December 22, 2026",
+          "flag": null,
+          "title": "Appointment",
+          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_22122026165026_appointments.pdf"
+        },
+        {
+          "at": "2026-12-21T17:20:35+05:30",
+          "detail": "The Exchange had sought clarification from Coal India Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements)…",
+          "flag": null,
+          "title": "Reply to Clarification- Financial results",
+          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026133316_ResultsFinal.pdf"
+        },
+        {
+          "at": "2026-12-14T13:03:20+05:30",
+          "detail": "Efforts to Restore Ventilation in Progress at Chinakuri No. 3 Mine; Rescue Operations Continue",
+          "flag": {
+            "label": "Accident",
+            "tone": "bad"
+          },
+          "title": "Press Release",
+          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_14122026130306_Press_releasef.pdf"
+        },
+        {
+          "at": "2026-12-10T11:45:51+05:30",
+          "detail": "Non-Binding Memorandum of Understanding (MoU) between Coal India Limited and Kinterra Capital Corp., Canada, and its associated entities",
+          "flag": null,
+          "title": "General Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_10122026114532_MOUF.pdf"
+        },
+        {
+          "at": "2026-12-09T20:18:54+05:30",
+          "detail": "Bagging/Receiving of orders/contracts from Rajasthan Solar Park Development Company Limited",
+          "flag": {
+            "label": "Order win",
+            "tone": "good"
+          },
+          "title": "Bagging/Receiving of orders/contracts",
+          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_09122026201844_awardf.pdf"
+        },
+        {
+          "at": "2026-12-05T12:16:51+05:30",
+          "detail": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Closure of Coal India Africana Limitada (CIAL) a wholly owned foreign subsidiary of CIL at…",
+          "flag": null,
+          "title": "Closure of operations",
+          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_05122026121457_Closure.pdf"
+        }
+      ],
+      "name": "Coal India",
+      "news": [
+        {
+          "at": "2026-12-27T17:55:46+00:00",
+          "flag": null,
+          "source": "Business Standard",
+          "title": "At five of seven Coal India arms, 80% of output is from private miners",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlVZZDVVNURabE14SXVQUml5Y2xOUkxvSFlZTEt5ZE9aTDdoWXJWTnc4em5wTVo1c3g0b1VUR2Z5Tm94U0RlWURXeUZrcHhmWEVEQjZFSUc0OE5EMkxJbWNpMndYSDZJdTNaSzZMTlNTekh2WWNmNVpvRkZ1ZGV5cy1KRzdrZDVPWnFhbi1HS2wxTEdfVVp1STlYT3VVUE9ELWI2V3VoOWtTN2FiVW85ZUd6eFpZNEdtSUNQV0NTWFFQN3haSFotLXhwTEhUUE9nSlHSAdcBQVVfeXFMTXl3akUtN2dnVVFwV2xlYWJqaHM4MTBiLWRxQXhYWDh3c3NEc0tSeVV4ZTgyWEFaa29ucVZfWHg5RGM0QkIydGxraVlXTFJYSGd2Y2VKb2ZDT1poVFZDaXllRGYxM0RVY0x1eGpmME85SFlyMkgtODNpeUZ5bzdrd0Z2ckwwX2lmLWREQWxaS3BsazlXdlRxLWFNM2ltVVd5c0dla1hYNnA3b3N4dGJmdDB3VEdXZjhQaVEtRXI0SVF5MGpZSmdDN0N0UkFrQm1DV2NCWllhb2s?oc=5"
+        },
+        {
+          "at": "2026-12-27T13:33:16+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVk1oQm5MZ2lmUmZwbmROX1hkWVdRa1pIRmhrUjVIVURQODlzd0xHclBkODhKVnRuRlhTRFdYU3ozdE8zbGFhR3NNU3FsYURVRFE4UkwzN2hmbVVXbTlhSnhBMWtubU1uSk5SbTQ0THBRYVZ0VUN4clBJdlMzV29sR2dVaWJNOFFsQ2oydU5WUWhRY3ZWZC1jc2R3cGRPOXBRMlJMZWFaSzBQQk9XWEc5QW1hWHFkOXdLY0JlclJJU2VocjBTVHNfV0I1anY2YjZNSXBqUnZ0cnU2dnJkTDNYRlhiNzhPYi1PTFJyRy1WaW1QVkHSAfgBQVVfeXFMUHBrNVpnVFBrUXUtUDNpaE12aUhWbkYzeTRXNjlDM3dhVmVySHpBdjE5RTVjTmV6SS1wVUJNVURXdnFRVjI4b1NoV2ZlYjFpSWV2ZE9UYUlINzZmWGpQc09zNklmbU8wMlBzUDFndEhCZ0R4dUx3Q3dxZWhTZTNLVTE5NDFQNWNRSWxlQURKM2NnZTBlM3J1UHRRSHhjVWhVa2RVVy1HRGQxS0ZRMzF0NXE5Rlo2NzVTckthM0VtU1FDeS1CUkJBTXdiZ20yVmFpc05hbGtKdkdwNEE4UmtTcFQ1eE1oVUliQXZMRnBCcFBUb0ZBQ1NKN0k?oc=5"
+        },
+        {
+          "at": "2026-12-26T09:47:48+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UdIBjwJBVV95cUxOZF85cEJzMVdmU29vc2c5SXBiazFRV3RkY1pMY0NaOEpPR3NoNGxFUmN5WGpzaXROMHN5aG1STlhsWTR5UXIzOWR5WkJBVm11WnZUWHBWZ0ZRdnFBNTV0aUdnREtHaTYyUmZWY3V0NGE1VkwtRExZVGZEWVNfanRvWUEyelRTQ0dwN1FlZVlFMlRRSmVfLXFTaDJVTnRtRXFxUUZFTlJxdExsTEJ6MzA2S0hQWVA3RFJMZDhGOFJEczRaZXg4MU5OdDMwdU5VcWxwT2UzSVhkQjRmWk5kaXNHWE1wVmxHWjBhY08tdVllN1ZKYUlXVUs2bU1ZdWJhb2hzTVZ1ODZrbW5WQVZ4a3BZ?oc=5"
+        },
+        {
+          "at": "2026-12-24T12:48:35+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPY2cxY0FmWDJDT1AteVpCTjNJM2RPRVdpYmhOWG5CWUdHRTlYcl9aSHVFN0ZXREhQcktINGVJcXBCWndPMjVHQWpOVGxMYzVaTmJtRzB2bDZaWE9pVWZFdnRjSEJvU19WVWJ6VDJyY3ZUSUpJQjgtWVhwX3pmU1dFOU01RWZFc1VUaFpyM19hZ1U0Y1RZYVlHbGktNDN1Q2pNRkwwS2V2ZmlscHplWmVPZVE5X25zR1VxZGtmYUtGTUpIVXV4R3RaWDlmOS1UdDNCTG16elNnTjBpZVJYSEVpTzlDbUJfcEdVRHowaS05Z0l0UWczckNqSnpJcTRvT0p2cXpVVW9OV3kwTDB3UW9lTmlIVmNURzDSAZwCQVVfeXFMTVZIWGZxcUJkUnpUVkd1YU9PSmtIX0l6MlZUZ2Q0ekpJSC1QaUNNakJEMFZYX1JrVjlrc3RwY201dkdzRlJuUDk4cXZFZzRWUk1SMkY4d3dKRnVMQVB1R1ZwQ1RqbUwyeUZEQjhGS3lNcVlwX1pDV00zeG9CVkh0cEd5akVQUzZFTWw4VXhNUmRNUGFOWmlkV1I5Vkt6ZFlTWGMwZTJvdXo0LVJ1Umw2LUc2alNOS0o0RzkycFEtZXJoc2hoTU1FeGJIdzJjN3pGYkMyUjl2NE0zRmVFQy00Qy1TQm5jdEEtT2s2ZW5LM1ppX1haSGVsRGYxM2o2M2ljSGlwM1oteVdoN3JZM1diSUxDcU9Qd3pnWnRaSlU?oc=5"
+        },
+        {
+          "at": "2026-12-24T11:14:33+00:00",
+          "flag": null,
+          "source": "Business Standard",
+          "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSkVUWWhKS29lQ0U5N3otMWZ6ejEtbTBYdjNGRzdvLWY5UlN0cnA1WnVHOWxHZG5KNXZ3TV8yN0JpaGZtVFlUVTRQR2NWcFhTSDRuX0VBdmlJYWNHU3JycW5PLVhwTWItMFcxbGVuSGZ2LVBPRjRWUTZWdm5jcmFzdVRqSzJuVlFiMjVmQmZBWW9KSDZsMFYyNEsxWnJYdXVnVkxCSGliRHNlWkxkdFpSaGxDSkpTX2M4aE95Z0g4aUt4Zmo0SGRwTjFiSnkzd0hza3fSAdcBQVVfeXFMUFVyV0JTOXhDN0pmVUlJdDBWNF96cHBncGRDcmJDd2VLRW11ODY5cWFMYTE5Tml4aUFHNTRaZllFcGVrby14RFhjY2wzTEV1QkRvSE16aGVVSGtIOEgxV3FWM0Q0NVprYlo5YTZNY25WdG9xcXJXYk9jb3Z2NlNCb2ZkNGlqOXJySmtPNGVRU0hadHl3QWp2RkpMRFliQ1ZGdTBwRXExOWw0YW90MlNkNlhmWGRMX0k3a2FGOWtfaUdsb2E1bWZ4TjQtWWhEUGNGTXU2c0E1dlE?oc=5"
+        },
+        {
+          "at": "2026-12-24T08:00:00+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Coal India Q4 Results 2026 - Find Coal India Q4 Earnings Result | COALINDIA Q4 results",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtCOERLVUIxcU5hNlpLSG90MW5yTjdjT1pOa3V6b0lWM2JUZlMtYzNTVDBiTTRfRXNaY3ZqM2NfWDU1TzFQcTh5X2FSNE5qamxsV2J6Yk10LS02Y1BIam8tNWhGMEpiNF9qcnVIY1hSLVU3TDRSV1k1SnZrTEpwNQ?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 384.75,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-10-29T18:23:19+05:30",
+        "profit_cr": 6547.43,
+        "profit_yoy_pct": 53.6,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 46.4% and profit up 53.6% against the same quarter last year.",
+        "revenue_cr": 44178.74,
+        "revenue_yoy_pct": 46.4,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_218382_10122026132052_iXBRL_WEB.html",
+        "view": "STRONG"
+      },
+      "symbol": "COALINDIA",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=COALINDIA"
+    },
+    {
+      "change_pct": -2.2,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-21T10:24:57+05:30",
+          "detail": "EaseMyTrip Foundation Collaborates with the Ministry of Culture to Host India Biennale 2026 at Qutub Minar, Featuring a Cultural Exhibition and a Two-Day Sufi Night",
+          "flag": null,
+          "title": "Press Release",
+          "url": "https://nsearchives.nseindia.in/corporate/EASEMYTRIP_21122026102404_prr.pdf"
+        },
+        {
+          "at": "2026-12-16T09:56:08+05:30",
+          "detail": "EaseMyTrip Announces Great Getaway Sale 2026, Empowering Travelers to Plan Their Next Big Trip",
+          "flag": null,
+          "title": "Press Release",
+          "url": "https://nsearchives.nseindia.in/corporate/EASEMYTRIP_16122026095544_pr__.pdf"
+        }
+      ],
+      "name": "Easy Trip Planners",
+      "news": [
+        {
+          "at": "2026-12-27T05:23:42+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Flight cancelled but no alert? Hyderabad consumer forum orders SpiceJet, EaseMyTrip to pay over 50,000 after complaint",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVVpsamZmYm9hYnBhY2p1LVByWEttVkEwZksxNVdvcG5pMVhWLXpKdlJkbWZNQl8xMzNZQTA0SmJvYl8xaUcta2RGekFaQ1gtV0JSV3J3S1YyUE9rZmpldmNKdzlNTDJyZDdwMGdHdGExVzViMW5KN2Z5cHYzd0Vkb05KTTBpVnlTLVE0QzJyR0JxLUxxYmtwMTYzOEFaMlliRmpoTnV5ZFVORzN6SkdUV1RGRTVJVlhFTXV1R2hJX3BjWm9Wcl96UkMzQi1nUExsN0ZfRW51Rkt0OFJNdEdVaGdic0EzclNLWXl1V05BYmNIcXhDUHFzVVU5RdIBgAJBVV95cUxQTG50TVA1eTZzdEZvOU5VLUItX0RWcUFEaUozTzgwRXowdjcwLWdtWGRQTGNucmlFbjFibHpTVnF3QlI2MTZ2SE5ld09TajZ4amhCRlFwWTJIdHNnOTN2WG5WY3hNaFYxdGdmSjlQZGpOUXdsUVNlTFFRS2JfRmt6bWFzYkw0T0w2NUZ0anJTaUpyLWpYQ3ljRUpoLVhlc19qQkJNWVV4MHBfMElyRGZBSERXQi13MzBPamptN2NlekRBc1owSl9ZTGlXdkxlLVhXLTAwUkNvbjBIOGJoZFpfXzhVWFFNaThVbzRrRURkRkFpenQ5ZnVFMTBQb21TYU5r?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 5.83,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-11-14T22:21:08+05:30",
+        "profit_cr": -0.565,
+        "profit_yoy_pct": null,
+        "quarter_ended": "2026-09-30",
+        "reason": "Made a loss, as it did in the same quarter last year. Revenue was up 33.5%.",
+        "revenue_cr": 157.992,
+        "revenue_yoy_pct": 33.5,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_219072_16122026115351_iXBRL_WEB.html",
+        "view": "WEAK"
+      },
+      "symbol": "EASEMYTRIP",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=EASEMYTRIP"
+    },
+    {
+      "change_pct": -2.3,
+      "exchange": "NSE",
+      "filings": [],
+      "name": "Electrosteel Castings",
+      "news": [],
+      "next_event": null,
+      "price": 54.31,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-11-13T17:37:51+05:30",
+        "profit_cr": 50.81,
+        "profit_yoy_pct": -35.1,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 8.9% and profit down 35.1% against the same quarter last year.",
+        "revenue_cr": 1519.8191,
+        "revenue_yoy_pct": 8.9,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_213586_13112026173851_iXBRL_WEB.html",
+        "view": "WEAK"
+      },
+      "symbol": "ELECTCAST",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ELECTCAST"
+    },
+    {
+      "change_pct": -2.1,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-22T11:54:10+05:30",
+          "detail": "Intellect s eMACH.ai Wealth Recognized as a Strong Performer in The Digital WealthManagement Platforms, Q4 2026 Report",
+          "flag": null,
+          "title": "Press Release",
+          "url": "https://nsearchives.nseindia.in/corporate/INTELLECT_22122026115059_PressRelease22122026Signed.pdf"
+        },
+        {
+          "at": "2026-12-08T12:46:40+05:30",
+          "detail": "Cybersecurity Update Unauthorized Access to Internal IT Assets",
+          "flag": {
+            "label": "Cyber incident",
+            "tone": "bad"
+          },
+          "title": "General Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/INTELLECT_08122026124615_Cybersecurity_incident__1_.pdf"
+        },
+        {
+          "at": "2026-12-01T11:00:29+05:30",
+          "detail": "Intellect's PF Trade Wins Silver Medal at Datos Insights Commercial Banking Impact Awards 2026",
+          "flag": null,
+          "title": "Press Release",
+          "url": "https://nsearchives.nseindia.in/corporate/INTELLECT_01122026105955_PressRelease01122026Signed.pdf"
+        }
+      ],
+      "name": "Intellect Design Arena",
+      "news": [
+        {
+          "at": "2026-12-27T18:21:00+00:00",
+          "flag": null,
+          "source": "The Times of India",
+          "title": "Intellect Design Arena to enter AI-led cybersecurity space",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbHc0X2J6SC1qTkRvVFhxd3ZLdXF6M0g1dm5rZXVES1A0V3c2b3BxX0VoSi1lVzZZcWNvUHR4X2VrSmU4MFFoS1FrSlN6OUtSdW1zYjEyR2JqSFRoaVM3Tk1ybmw0WVQzQktZdnVzbHQwSk5HNlFQMTNkdHphWGFJdWZ5RzJ3N3YtVEc1WUdWRUFWMmE4TFRua0x2dDdjd053STVSMU5pTnhLa3pRWXU1RUpPLTBQcFgwOGthZUp5LThGRUd6M3hIeHRxd01WUdIB0wFBVV95cUxQRGpRZXl6RlBULXlCcGczeE5RSFBZLUVqaFNVSTM0UFhVQTNVVm1VWmZ2em52RmlLX0NrcHlSZXFTTl9BUkpvQ0pKbGdVVWgwNU45ajl5MmFNSG5udjBWd2Q2aXNzemUyY1VrbW5ncnRGSjBMbUJzaXltcDJZc3JaU1hrajRGTFZsYnNrVnZzUWo3SmU4Q25lb2ZIU3NkWERXQzhQYmtQT3doXzNFY2lHTzd1ME9NQWhuNU5BeklhOGFuMWRMUmtUeTFxbWI5OXBhV1dv?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 470.25,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-10-30T16:32:12+05:30",
+        "profit_cr": 103.755,
+        "profit_yoy_pct": 1.8,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 11.7% and profit up 1.8% against the same quarter last year.",
+        "revenue_cr": 846.731,
+        "revenue_yoy_pct": 11.7,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_207227_30102026163358_iXBRL_WEB.html",
+        "view": "MIXED"
+      },
+      "symbol": "INTELLECT",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=INTELLECT"
+    },
+    {
+      "change_pct": -2.8,
+      "exchange": "BSE",
+      "filings": [
+        {
+          "at": "2026-11-30T18:27:10+05:30",
+          "detail": "Diclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure requirements) Regulations, 2015",
+          "flag": null,
+          "title": "General",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cefcb49-58f7-43c8-8dfa-0f144e5d71bc.pdf"
+        }
+      ],
+      "name": "Multi Commodity Exchange of India",
+      "news": [
+        {
+          "at": "2026-12-24T12:21:25+00:00",
+          "flag": null,
+          "source": "The Financial Express",
+          "title": "Christmas holiday: Banks, MCX, NSE shut; 10 weekday holidays in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdDV3MWtrUTdXU2FCU1FMSXQ2VUVqRW9zWm8teW4zSlg3ZEg5RzFHcEE2c1dxbnBMaG1UYmNqRlFKb09wbFRjX0tnUnBJX3RBNTJoRkctMzZQUHlabWlaSjM0emdHZVlGSFoxS2Q4YndMMjJndVo5QmFQcjBrVzVhbUZXZFRsdGJBWlFUamdVNnotc0V1Y3F5MU0yRWlaQnpSd2FJeHVhOC1DNFRWWk9iS0lBa9IBugFBVV95cUxOdnkycE9zWmxkTVZ4aGJwRU5xdm9TZGxUcHRtdEZ2V3hCdC00bDFkZWRPZXFLLVROSEhjV0FYNVFBdjMxcm5sek9fNGdzMXZna21tSWpFRTkwZ1NEdEMtcEQ3YmI2bHgtakMxOFlUVGl3bk5tRVVCNmdiY3RJbmF5c3dWRFlrNGI1SEJhSEg1eEd3VmU1MlJpNTcxRDR4dkg1V0NNUUVLd3ZPblR0VDljTFJWTGZDeVNmVFE?oc=5"
+        },
+        {
+          "at": "2026-12-24T08:00:00+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Multi Commodity Exchange Of India Q3 Results",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGxGY1owNjV6MkM4QmhpazA1VFVQb0gxUlFkTERpUDh2bHNyU3hrRjVSTEZLc1dXQjYxdGRwSl9aQ3lxY3dOQXRDTnJ2b0JnNE84RTVVVXVweU5GN0pqcmVSNTBFOFBlc1EzZ3BadUdRNWQzNFZmN2pFZmFoRHJ0ZnR5UXNHTmxidThWVGNqVjc5VVI2bnhSNTBRaDVJMGM?oc=5"
+        },
+        {
+          "at": "2026-12-24T05:52:33+00:00",
+          "flag": null,
+          "source": "BusinessLine",
+          "title": "MCX Zinc: On a corrective rally",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd2ZQaTF0SmxiYUxwMXpGZjhUZmUzT3hRS19SVUVRUlZpa19KdWNhZnVJNm1fc3NZM0ZjQXUxeUR2Q1MySzRUM1lNM0FhVldkcUlBblZxazhMUHRvRHYyYkw4VEY5VDB6RmVnUjdYUWNDV0lSNmJXdmh4Z1dKZVBtZlphRU5rbzM0X0xIQXVVT2lRcjgtV2xKb0tmR1lDVnFtckpMX0lEZ2lpakJyWDUyXzU5RXh5NXZfVkF3Ymx1c3h1ejB4N0d2ZDVRc0HSAdMBQVVfeXFMTkE1N3VGdFFxYU5tMHEwNUpUZEpCamRzYzctWWtUdUhUVjVVZ294VXdKWktKUkhrMmozVWZFNkpLUTlweTU5MHBKRU1KbWhaWHktc0tGRWl3VkNqSHZjMlZVdlRFdjJCc2dKVUV2OWlYakRieUdHeXJ1ZFA0a0g4YVpUdnpVeF9ZVS03ZVJCS2xaUGhtOEJNdmU4Yy14cUF5TWpEV05lM1poTG5hb1NQcEl3QWN3S19udmNtaVhSNVBjSDZtdWFocjBDT0RqdVV2d19JWQ?oc=5"
+        },
+        {
+          "at": "2026-12-22T05:48:51+00:00",
+          "flag": null,
+          "source": "BusinessLine",
+          "title": "MCX Aluminium: Downtrend intact. More fall likely",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGZ5RUExMGVOcng5amt1bGVmUWJBV21wTTFGMmsyUmJyZVl5a1RnblVRcW1xS0lfeFBCWnVlSWdGalViMHlDcmk3MEtzQ2tldE9Sb0w5MER5VERtUW5wLWQ4SHBIckZpM1NncERZNHJFS2VXQll4cEtJMXI0cm5uQXZYUE1DR01iTHg1UEJwbUlkYXQxNkd3SHR0VWVqVjJKRDA1OXFTNXNtcEhfYUptY3RlQVd6aVpxejdDakgza0w5S3lQMjNrTUdia1Jpc2pvVngzU3VaZFJ3cjEwMzBmOWlxd9IB6gFBVV95cUxON1N5NGU3d2tOZkM3VGJXdUFtNDhZZWdWanZLbk4tYnpmVkt4SEFnTlRKM2JPZHJnSVdkbnVVT0xKV05ubXY0OXRDVWtBOUtkbk9HYWFBdDNpc3FYWGQ5YTJ6ZVN3WWhrVDhiV29vMV9udEtUUlZqckE4b0JqeDFaeXJUWWF2UE9wcnZmMFdkVVF5Umt6LUVqSkozeEhNYXQ0YmxGUFZwVkthcnl0d2xsdVRqbnBlNUl4cEtmTFR6eG0zcHNjcER5cm5NTzlwWDNUUlMxTWpxZUpNYXVNRWFSRURVdk1XaGxaV1E?oc=5"
+        },
+        {
+          "at": "2026-12-21T05:21:41+00:00",
+          "flag": null,
+          "source": "CNBC TV18",
+          "title": "Buy BSE, NSE and MCX on dips; hold IndiGo, says Chola Securities",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV0tuTG5MUm5OSFVSNThmNURob1MtQkFQYzc2dEJQMHVfaFJnWjRxNEFtSG9CZnZfenFRUGhhdC1YejRaTHlnczZNMGF4UGo4U004T09mSWFjTmFIdFM0NmVCY1YySk1fVUhBMUxoVldjYVEwOHlMdVl6bkZ5aEhiNmJ6TVpOa0ZRZFBhbFo2Y1ZpNDlhWFZKTk1nVkFXdXVyOE5CMXpXbGw3Zko4MDNuYmtJdlBacXpQci01UUFYaTNhRW9paGpMdTQzcU45Z9IB0wFBVV95cUxNS1hIbnF5N0s1cmhXUWpSUk5tZGJIaVo3ZFFrcUl6c1RuaEJZb0RwNk4tU1pyQ2RuNmZTc2x2R3oyRjVNWUlVZF9sU016Y2FzUTFLWnVZMnlnX2tpcEI4dVhVcGJFQTY4X3dwZl9rSWd2M3hDMXVmMm5ERjBtZllHY2VPQ3UydGFucFhQVDFkamMzMF9rbWRPZjJsV2ZVRTFsVEJfMDVUeUhaZEY2WDFrWVRrRk5Hb280alo2OVlLdnktcUF5Q2NIYWVoRFlhREdLZUhj?oc=5"
+        },
+        {
+          "at": "2026-12-19T08:00:00+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQWlUT2p1ZUdOVHp1VFpmaUR4dFJybkRJeU5XQjVFYlpxZlk1bGZFZHRBSmhoalo4T0hsZWlXMl93bnBUaUJJc2lXNDFRc3U0UVluUlVWZ2ItdlhpaFNob1NRUWdTUk9vYS1TVzM4QnpSNmE1V0s1OTY4TU1qY1paY0FVeU9kYVRObnR2RUlzbE55R3B6dDBlR2p1SnNDNWkxRUpSdzdMWEdFV1hpMWRIcHNCNEx0YVBNeXIyWmNhNHBTUVFjV3Bxbko4Q0tOaE1iWi0ybXMwQ0xoU09BeHc4N2h5eGdUbDBNU2FXZ2dmTXI0WThiVzlfcEFXUkJ0b3pkdUZ6WFZOS3VjY3JzSEHSAZMCQVVfeXFMTzczZGx3SUtDczVVdWlOZXZ4c1VFelVYV1E3Q2VPRUUyaGtvR2FfTWQzTjVuX3V0TEY2SnYzRVdlamRIMmRVdmRHWF9LRzFGRjNzY19DQWM1ZDF1WmQ1VDdSMnNkdlJGUkNVU25udk5XcjV2Vk9WcXp0b3RpVWQ1M2Jncjd3N1R1RTBSRVg2RzFLeVlsZmR5QUR3Wk5yRDVqaUFXUjhZZTYyUXBRNnQwc1JNUmo2c0t0SG1vNmFoa0lqX2QwWUZzLUozc0F2a3pTWGpnRmExNV9JRjRNTjB4amltNUxuYU9neElSaWRvaDNLOVZwbmh0c1BoTU96SzM0dUxvNjc0SThYdTB3ZUpZWnJXWHc?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 3827.8,
+      "results": {
+        "basis": null,
+        "filed_at": "2026-11-03T19:58:12+05:30",
+        "profit_cr": 405.35,
+        "profit_yoy_pct": null,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 14.9% and profit up 23.8% against the previous quarter. BSE's summary has no year-ago quarter to compare with.",
+        "revenue_cr": 765.61,
+        "revenue_yoy_pct": null,
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/006dffdb-6de0-4661-a8d8-087d4f737434.pdf",
+        "view": "NO_VIEW"
+      },
+      "symbol": "MCX",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/534091/"
+    },
+    {
+      "change_pct": -1.6,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-10T19:29:01+05:30",
+          "detail": "Planned Retirement of Mr. Shaun William Calvert, Chief Operations Officer and Senior Management Personnel of the Company w.e.f. December 31, 2026",
+          "flag": null,
+          "title": "Retirement",
+          "url": "https://nsearchives.nseindia.in/corporate/OLAELECTRIC_10122026192846_Reg30SMPPlannedRetirementShaunCalvert.pdf"
+        }
+      ],
+      "name": "Ola Electric Mobility",
+      "news": [
+        {
+          "at": "2026-12-28T14:46:29+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Tata Motors, Ola Electric, Meesho, 4 other stocks to enter NSE's F&O segment from Jan 27",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSEEyUFJtbXpGTDJyMWxXMUNBSXkyTlhMZWNmbWdHRm1LX3VjR2pzWUxWTWlyY1BDb0syZHBBTHIzd3RrcjJkRWc1QTU2MWZPZVdSdV9TaGttcnZveHZYVEtQVE5BQXl4Smpxcmo1UGZYN3pzVmFKZjdlbC1qRlJxYTZ5RVplMVdpOGVXZTdYdng3MWJkcmdSV1JTa1JpX1dyNUtMU1pEX2FwT2Z2MC0wb0prbWZzRHZCT0cxelNtOXR6M3paRDBvbDdPc1RPdU1rT0NwWkN1UEUtVXRUX3JMN0RrNVFKM05nRnZSU2hn0gHzAUFVX3lxTE0xYWs3anhFZ0Y0cXJIeXU5Um82TTB3MG1NbmZ3MV9DbzFkT2tJUFBNemQ3UEwyUm83dTctNVUya3Jac2FBLWxCbUVzOVJrdjR2M3p5Y0haUTVDc1RzN3QyVVBJWFQ5ODJUVDU3SVNaNFBSQWVBMDQxY3RSSlVpSURZZ3o5VXhKdHpMRFNwS3ZUWVZHUDgtaENwbHExSkdqZENDUHJ2UmlJN0E1UmJ4ZktYSkVCdmwtNzRrcDB3dmRHYlh3V0EtWm51anVneXc4QTllQV9YV2stNF9aYUc4cGU5SXhNTWlBWF9ScHIwdjhhcG9SMA?oc=5"
+        },
+        {
+          "at": "2026-12-28T01:46:20+00:00",
+          "flag": null,
+          "source": "Business Today",
+          "title": "Suzlon, Ola Electric, GMDC: Top stocks to trade — Check key levels, supports & resistance",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVVVHUTV5WXlRSjJjUk9kOVppaEtlSmpjQXpqS3Rja19aSDhWb0o1dGFvQVB2QTdqdUl4ajlUSktYaWREZ2FSakdIN2QxdFhsM0pacVJ6aXFjN0RGTkZuNEZiT0FWUXNvb2pDT2VYdXU3UFRkWjJ1dXBzYjNtd2t4QU4yOFRyQ3JyTUVGZ1ZXZ2dONVY5Q191NHpzejNlRk5VR20tYzRyeGRmb1dwdTIyZVkyS0dDQWFDYkYySnhCdTZ5MFJMSzlDa1NhRG5WVWpYNFE0Z1FOVUhsQzNsNUZtVlkwZ0Q4QzFMWWFxRVhwRdIB9AFBVV95cUxQdU5XSDBaVTZZek8zbW8zcVN0b2NJMzJES3FISy1CVDZGSWx6aDdadGFzQzJyQU42bjA1SnlWQlBJNE5XYU9UMHZCeGZaRzBPeGlYaUxhUF83dEJ3dHg4WEFVWlFvUWV4eG04Q3kwSUVGOW5jREtBTDU1ZjRaLV9TcHFXdzVPTDd0by1KV2hpaVhfQXhWNC1wUnJFNjF5NHBuR0Q4Q1pfVU10aHZtTGotWWhJMXlZMHVJZXk4bWw5MmFnaUdaRjNyX1lGYU9ybUNrY0xEMDBFUkw5OXVQZGhoNGZtVWlURGxpcDYxVU9QUDlEY0lC?oc=5"
+        },
+        {
+          "at": "2026-12-22T15:00:00+00:00",
+          "flag": null,
+          "source": "The Times of India",
+          "title": "Scooter marked delivered but never received: Odisha Consumer Commission orders Ola Electric to pay Rs 50,",
+          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOelludVZwS1BaLVRrOXowZFF0ZWM3c0NEcFZPVXdZWGlJNXBrNTlIVkc5aWxldzVPSVNTd1R0clBBaEV2LVR2d3UxV2pxTnZQXzg5WjZ2RDZyUEhBQ24yZmx0SUluUnpPcUhwVjRod3RSdDFVanJ1aDhzOTIyWjhvNV92Yldha3Q5amhkVkZqTWFFOXI5eDhfTjl6V2ktN0RSZnV1cWpZeEdaRVJEMmNMTXhvaFlibVd1N3hQVEJLcWZ5ek11VEpCM0I2R21iUVI0QUN5X19XWndSRExXMHRmdi1FeTFkaWdBQmpFWWZLRVZLZjc1MXVYMEU2dzlxeW1yRy12RlNOZHRRUXZ5VVdQYTJlcG1MZWoyNUVwOGNzQWdzZFhhTWVpTHJzcG1VNXN4Z2FiM2hjTWtPdEdOMHNzU3JRZWpHRVd1YVVFQzkxXzJZbFdIQU5jNk1IdXNGNVJLeWpUclRHX0RCdUU4ZmZ2bFBnSzNhUEE3dVJWSWpVRHpwUkxWd0FVOTZ1cnhjaEVWVGpxaFZyWkY3SEE2UDZDMEhLVzIySDlmbHc3aFJRQ1k3cDDSAbgDQVVfeXFMTWJWZU44d2FmdkZmVkcxbkNuaUI5VEFMN0JvMDlqUTYyYzBvR1I5alAtcHdLbC01M0hONmFiT2pidHN0VGxyYmlfX2RnVlBoNlg0MkJINXhaelhkT3kzeUhOUE1yUnZiNEQ0STVhaG5feXNOOHZja1RvSFhJallCYVdhQnFJNDNMUG0wT0FtRzBiR1pBek1XRGZIV2Q3VDFHcTZ2UHRsVlMteDFNWlY3eVFhbXFRckdiTXdGZzN2LXczMG9iZnB4dVFLVWowaFZTNmQyN3VmcVdYbTRkS1AxWHZmdk8yNTVKYTdJZjBubjQwQnNWMXNxMWJLY3pvU0pKNE1uOVpiSGxNLXZxclhGbnlkT1FjRFBNdWVGOUhUMEpyQlI5ekZVWlJVaTc4bkVlNkNwaFotbzh3M0w5Zko4RWFfS3BRb09MQjZTSUJRRHBaWnoyM0NmYlVpVnRRZUFkV2UwRUsxXzJRYTRWWC15MFJDZVJDZjhSYVNXM2xFQ2RmaXotUXhPOW5BNlZtUmlIYW9sZVRMNmgwZUNRVzU3RkotYlBoV09Wcm9SQlNZZEJfbUVlbTJmR04?oc=5"
+        },
+        {
+          "at": "2026-12-21T23:50:00+00:00",
+          "flag": null,
+          "source": "The Financial Express",
+          "title": "Ratan Tata once backed this smallcap’s EV arm. It overtook Ola Electric in November",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaFVmaEtkMElrYjhYUjNxSHNMdTdtbVdfcGpud2ZwakowQm9yMFNBY2dMc3ozMElFX1VVREhneFJxLTlGTzg4QzVCS0YxNDJkSGVNcmk4d2NYamd2cWdpRWc4QW1mZ04xazgxc3FpSmVaNXJQaE93Y2lWRmtyTEQ4YmJaRGZpUHlkTThOT2hicURrNC1abE5uT1RIc0lUNGwxaGY1c2ZOTUJjejNiQ0RSdloxSXJkS3RHRzQxZHN1S0lCWUpsNXVkXzE1XzFBUkwtYUFDTDRyT3ltSHRxZnfSAeQBQVVfeXFMTk9OcmYyRWJVYVJkWWlDV0NvR0I4enVYbGZPNzZ4TFA1UW40NUo4RmlnUjJCWjVPSkx6b3VNZ0laNVdrcFloVDUxNmtLQkRtMzVfZkdpNkdBTW81UllGNmtGS0pJeW5sNWEtdTFhRE9oVGdGQ0J5YnRDa3NLNkh0bWRqbnhTQ29lUk9KNy1sSFpfY29jX2trNUU2N2R6emFUTGJhN1U4cG8zUjUtajJ5WGgzVGV0a3ZmWE5RSEVqNjdXN0VJMDNuNVAxT0tZdFkzSUhFMWptVkthOUpyNnliRC1WZm9B?oc=5"
+        },
+        {
+          "at": "2026-12-18T08:00:00+00:00",
+          "flag": null,
+          "source": "Moneycontrol.com",
+          "title": "Ola Electric shares fall 4% as Moody’s cuts ANI Technologies rating to lowest after $66 million loan...",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRVdqZE1famhBd21WU21jTW9xRTRXaW5TYXExbGZCM2dxLUFKMGRPN2ZISXMwbTVadlg0TzZkMlowVzVjSC1ROUxHRzhENGFTRmt6VUNBUWYyajNBMElYWkNtbHlQTElfQWJBRl9vckdLVjBBVHFoZlJrUU5TRDhZVi16SElZZnVEekN6LWdoZWcwTXhTV2szanl3T1A0WGVsaThFUTA4N3lkMGZjSnFvM3I2ZktmLV9BQnZONWV3NTVPeGNIbE92UTdiamNfMThJeURZc2hCbjRMYm1oQlRGUE5NUlhDb3ZDT3FuSmVhdm5nSkt5UWdyamYySWZlcWRtLXlxdmlCUHNBNF9JTFdqSHotSm9hQ0XSAZwCQVVfeXFMTmNjNUtVdE0zalIyNnR2U21RZ0ZKb1FjekNja3NONGFHaVVIUnJFc18tclhody1aYThVN3M4WXd6ZEVvNHhXVE13YV9rLUlpdGJvU2xPQnhWd3ZnY0xtR2dTXzhUaHJkaVVMRGk2Sjc3dDJJM3MxWV9rOVNoTXp6ZkFhSVRBMzRWaC1XVXJSQzRhOTVlT0NkMHMtOHJrVVpxREFGTnBaRWRpcVdyXzdVU0JFTVBTeURXTkhWcGlqbUlVNlFwRG9BdTcyNXFzbU9za3FyTnphTWVWb0xlZTNxR0I1WEhNWFFZZUtEWElHSWhaS0lHd2Q5M1lpMGdnY3h3NVF6Z0JhNUE4SERiMnlqS0hpOWhXcTNBS0lDSXE?oc=5"
+        },
+        {
+          "at": "2026-12-18T08:00:00+00:00",
+          "flag": null,
+          "source": "ET Auto",
+          "title": "Ola Electric’s comeback strategy shifts to cost control, scale and wider distribution",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeHNXRHJraHdSUkNQeFQyM2pibTlzeVF5ZWNsWTR5Q2FmNS1WOVRmODlMWlgwdVNreDdzd3A3TTJjYXZtak4zNVJ3eG15YThwellFVmJ0TFlrQTZDX2tHN3FURml5MlgyTzJCV1BWbVdUdmhRaG9ySVlVbTJSeW5GSDk3YzRuRDN0S2sxSk8zN1lJMjRIYVRwOU1rZjVSU29mWE5xeFhxa3NsR2V5TzRSSjVkZWw4SGJIbW1qemVkTzZNYl9vM1JpTWhVdVpSTkVfTUJTMEZ6bS05Y3N2Z2xJWDd6SEZIZkxC0gHuAUFVX3lxTE5XaGEybjhReUVZdWU2ZXE4bThOZk4wSnFpUkZSNTdmRkxxMElpdFVLb3NMbzRfOGdySzRaTm5FZUhFNWVfUkNteFFlTURxaEJPMTVOQm9GSDQ3R3NxSEtCSUJhVGdXMl9LVTNEZ1c3c3l6a0I3ZFNyblNRZW05bTBtXzZ2NnN3b1o3UzBHNHRmM3pGTnhaRjY2a0VKZzRyOTMxcU16UEh3cXhFT1BHcVIyQzlYc0p0UUw4b0dDMjFXQ0gzYjRIV0dlOHRab2lzMWZLWDhPUVBiZ3FWenRUS2dMekhTMVBVekJ2RDAzTFE?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 28.11,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-11-12T19:52:31+05:30",
+        "profit_cr": -362.0,
+        "profit_yoy_pct": null,
+        "quarter_ended": "2026-09-30",
+        "reason": "Made a loss, as it did in the same quarter last year. Revenue was down 39.1%.",
+        "revenue_cr": 420.0,
+        "revenue_yoy_pct": -39.1,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_213101_12112026195231_iXBRL_WEB.html",
+        "view": "WEAK"
+      },
+      "symbol": "OLAELEC",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=OLAELEC"
+    },
+    {
+      "change_pct": 1.9,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-26T16:58:59+05:30",
+          "detail": "",
+          "flag": null,
+          "title": "Adoption of new line(s) of business",
+          "url": "https://nsearchives.nseindia.in/corporate/PGEL_26122026165808_DisclosureReg30PGTLNGM26122026.pdf"
+        },
+        {
+          "at": "2026-12-26T16:37:41+05:30",
+          "detail": "",
+          "flag": null,
+          "title": "Commencement of commercial production/operations",
+          "url": "https://nsearchives.nseindia.in/corporate/PGEL_26122026163724_DisclosureReg30PGTLNGM26122026.pdf"
+        }
+      ],
+      "name": "PG Electroplast",
+      "news": [
+        {
+          "at": "2026-12-26T12:08:10+00:00",
+          "flag": null,
+          "source": "CNBC TV18",
+          "title": "PG Electroplast begins trial production of AC, refrigerator compressors at two plants",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQejZyY0pxSW9pand3blFpODBMUUVFWUswemZ0d3pmcndOYktGMlhpNmZvQVZ3eVU0X0c0bzk0TXZLYk9Ic2c0cnpMUU5PNHRoRlFVeGRza2ZIX0tLY01FTEprczVRTmdRU3J1VmUyS0pjNk1DdmJqbjZRNGROS2NLbFNkTkpSenFCbDV4R2dJV0M1MUdWUlBDUmFSbzdzZVh0UGtnM1BkenZFVjktVU9IUkQ0OTN0R1dKNVR2WGRsS1Z2aU9XMWVjS0Jnelo1Z0QxRTE4TlBCWlZKTXpYeGJpNS1n0gHnAUFVX3lxTE9IZlBwS3B4dXdHZGlIQnVLUGVTdEhidmxtTzF4ZWlhRURnT3ZIX3gxTnlzbDVGclQ3WW1iaTZvMWZUZjFUbE1rQzVtRnBZTVg0VGczWDBYWFpMR1VWeU5FMVFHVS0ycExJbjcyTFNsanQtTXQ2cVpuMWRvc0ZUQlBTcUxPQ2R6eXRPNk9EckxGc0lJaTZxN2tEb3owM1lsQ2xoRm02YkRaNzlYd3czRUIxdkoyMjhoZDFrRFQ1bkZSNDMyZWlocXBWYlotNFpLLS01akZtaE5RZHJIWFAtYnFYbUlZRHllOA?oc=5"
+        },
+        {
+          "at": "2026-12-23T11:05:14+00:00",
+          "flag": null,
+          "source": "CNBC TV18",
+          "title": "SBI Securities' stock picks for 2027 include Syrma SGS, Amber and PG Electroplast",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0pDSy1FMGJUd3dlbkxUWU9KaHRDSHpTTUMwVVJsZE1QS0ZIZ0FQdy1YSU4zMkQwWU1feWtSLUgxRmNzYW9WMWFHS0FvUmJpcDVfLWdBYU11aVUzWnFUMU5ka19ZNGV6dy1nVW9aRlpsaVBlTWVraWVlQWxHbmZZaFM5ckgtQWloQmdRNFhtZVprOFhOOVRyUjNUNi14ejVKQWFCUGtVOFhvbnkxRjh2QUp4TWZRNEcyeFlKRtIBwgFBVV95cUxQMjVtNnpxczJpRVpuTTVXZUVMRXlpNWtXTW5TQmRpaU44SEJ2R1NUOXE2bUREWDIwSUFwTjNFTl9YZjAzWkhITjJ5Y3RHWldkTl9FZjZUTmV0M3p6WXNkR0dRR3d5d2x1Tzh1SlF1SVRXX3JLbXl4SDg5eGJuSVdESWt4Z1EzVzVvT3d1a05IaFRJaHoxWHktaVl0cmQxdm85Nk0ySExxcFh1YUp6VzNOUXF4TnZLYzBnSGVhejY5dzZmZw?oc=5"
+        },
+        {
+          "at": "2026-12-16T08:00:00+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "PG Electroplast - Jubilant FoodWorks among 6 stocks showing RSI trending up",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQVhMVEk0elZPOTI2WE1qZG9NUDVGLTloai1mNldjWUVDOUM3YURNbUdqTkwwX0p2Wkljci1nd1Rta1FlR2hWRDIxT0FVd1piNFF3OGR3bkFnX3hmZWxoNDk5alp6UXpxd2N4Wk9sRlhYQ3FySHd0dnRVOHMyWm1BT1VQZDFXRTRELTBxWFZXQWFRd09GSi1PbGlnOUM5dVhqa3FMLVA3X1E2ZVpzWDZCajNhZ0NYM1RENGxMOTBwcWpmZWtHQTc5cklNVUh1MEtRdVJnTExHMllSaWJ6QlE?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 549.45,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-10-27T20:35:10+05:30",
+        "profit_cr": 13.6651,
+        "profit_yoy_pct": 395.2,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 42.5% and profit up 395.2% against the same quarter last year.",
+        "revenue_cr": 933.877,
+        "revenue_yoy_pct": 42.5,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_205137_27102026203520_iXBRL_WEB.html",
+        "view": "STRONG"
+      },
+      "symbol": "PGEL",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=PGEL"
+    },
+    {
+      "change_pct": -0.9,
+      "exchange": "BSE",
+      "filings": [],
+      "name": "Swiss Military Consumer Goods",
+      "news": [],
+      "next_event": null,
+      "price": 11.48,
+      "results": {
+        "basis": null,
+        "filed_at": "2026-11-05T15:12:46+05:30",
+        "profit_cr": 1.66,
+        "profit_yoy_pct": null,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 12.2% and profit up 21.2% against the previous quarter. BSE's summary has no year-ago quarter to compare with.",
+        "revenue_cr": 58.4,
+        "revenue_yoy_pct": null,
+        "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/10d3d748-5059-465b-a1cf-ef12ccf26fee.pdf",
+        "view": "NO_VIEW"
+      },
+      "symbol": "SWISSMLTRY",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/523558/"
+    },
+    {
+      "change_pct": 0.3,
+      "exchange": "NSE",
+      "filings": [
+        {
+          "at": "2026-12-03T13:59:42+05:30",
+          "detail": "",
+          "flag": {
+            "label": "Order win",
+            "tone": "good"
+          },
+          "title": "Bagging/Receiving of orders/contracts",
+          "url": "https://nsearchives.nseindia.in/corporate/KSTPCL_03122026135916_regg_30.pdf"
+        }
+      ],
+      "name": "Tata Power Company",
+      "news": [
+        {
+          "at": "2026-12-28T14:14:00+00:00",
+          "flag": null,
+          "source": "The Times of India",
+          "title": "Cybersecurity a constant battle for electricity utilities as AI threats grow, says Tata Power MD",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTEJMZUpnVUlEZ1oySmtvOHRUTERzWmlFRHFQeGoxQWIyTGozLUtJZHB6dFEwT0RkWVljU0ZRc2d2M3NOWWxMR3hjT3NFTTRFNl9ldVVZckhlb2FBQkdUWUo0UFB5MHlUVmZibjUwTFpKY1hnRHlHY0s3YkVqVThqQUk3dkZJMlBKdjFGWWFLYVJsc0NqVk9GNnJhdzlpMTRyY2g3MW9HU0R3Nm4zOHBITlNpYlNDQlM0THJFRm9RZnBxTmRYbTh2b1FxclpycWxiXzdmUzlKd2V2LXJKMnpvWThVOUN2U0Y2cjh1anJPNGN5T3NxdkR2emFuYzB2UdIBgwJBVV95cUxPVjlMRW14QVJaTml2OEpIdTBkVVRlU2ZTUG5HeHFtUktJdkxnX1ZNUlhfeUc2YU8xXzE4WG9JQWh6VFduNW5JUzJPWE9UNEtXQmFfWlVQbEp6SnZWRmU5UDFMUWF2QTFSZUkxMVg4X3VFXzgzaHhPaE1HTmk2RUo5UENPeDZiQVl5TEJoNnlvLTI0UW4wZmpkTHFXZWQ3VmgzbllDWVdsdXZLaWgxZ0NIeGVLOWhkdzlUMkl6bWprS0pMT095ZUVuaGh0YUMwaHNHZS1OdFB3a1lYbEthOW13SlhWTHVCNERsRlZnQmdodHJkaGFUeFdpTUYwTzBBX2M2cmln?oc=5"
+        },
+        {
+          "at": "2026-12-26T16:25:00+00:00",
+          "flag": null,
+          "source": "ET EnergyWorld",
+          "title": "Tata Power's Mundra plant to run at full capacity till May 2027",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkxPcjBtUXVqS2VkOXV4ZmVSR0puQ29SMTVTeEdTSFBFLUJ2MDdtcTBEbWNvMEc2Q2lTYjM3SlBHV1Z2THJwRTJMTDhoSm5CNmNJU0ctUnczeTdJcXpfZWlpZGlPN1pJM1M3Y0EzM2NZZ0ItV0RBQmt3REJyeEQwQmI3TkQ4V19URld0ZHBrMkxJeE9hcnYwV2xOalBUYnRzZnBMTTV4M2ZFTFVoQUdpdGdYLWotOTBwSS1aNkkzSGtqWlJl0gHKAUFVX3lxTFA5WF9RY1c1cW1qWGJyOTk3RG5qTUhpLWJaR0pIRlVBUlEzNzBTQ1l5X1lvQUxyTUUzbURYbGRFSU55dWhFQU84bjBrSWVGazZnMGJrRXNOVGNuYklvam1SRkdmRjB3aTl1X0JKcF81U2UycUNhSXVaMTI1WFFjbEtORTJEZFFPdURpN2J2UFdYdE9TdXVidDVYUkJ5dnpPcFhMWnVyNkUtVkxoOTZFczNBVFZSTVBzZ0luT1d2aVVLS2s2cGNSeERKelE?oc=5"
+        },
+        {
+          "at": "2026-12-25T07:50:18+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZ2I1SnFReE9xNkhFaEstU2VjVmdUU3cxRDlWYmxtNXNxLUhHWl96QjRLUE81ekY2UEJqRXRwcnNhQUpsSEE0TkVheHZhNU5COGdRNzRwSEpiaHlvbmgxUk1tMnpNSG5JQjdUUlRpa0VaTEdfX2YwbnFmNTZ3a0lEVW1vTTlyR2hxd3VmRHlndUs1akRNa29xLW5zWkFRMkJVdzFtQXd0NnBjY2JOUFhaRTZFN09VQXlGdXY4a2c3aXhVMHdydUtPYURQa1BvcFV5RUxHQUxnNW52MGJfMnZCZ3JIMWNiWWU1WURpQnI1VEd2V08zZVFrSE1PdUtGa29rRDZNaFhKWndXQdIBjwJBVV95cUxNNjczYjZWbU5lYUd4N3c3eDhYYlpMV1JhSllzcWdndi1YUkdneXVFV2ZjZEJrb1NWaWpYekhRNnhkLU5oaVBJR0pUUTFMTFFmTWZPajdnWFNkS3MtdlRwaGtoR3JaSU5qMTZrVjRJSXRHazNQaVFaeEFEZDczYWxyLXkwT0o4eUd4RUw4T3JvazF5V0Z2TlQ1RmQ5N1cwTmV1WmEtWmdST2E0QURna1pyVjVRZ2ZyZDVKUjB4dlBVemJpNlprVkpWRWFkWlVKa1ExU2l0MkxTWWJ4MkZQTzhyU3FmcHItUExMckk4eVlDa19zTkVKd3d4MTJoSmZaTmdpbmhGYnNyaXZvWXRucFRB?oc=5"
+        },
+        {
+          "at": "2026-12-25T02:35:17+00:00",
+          "flag": null,
+          "source": "BusinessLine",
+          "title": "Tata Power deploys first BESS-integrated EV charging station under EZ Charge network on NH48",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWDBrMUdjU081ZE4zVHpRbFhMOThseDNKWTBaaFUzMlpoMmk0N196NFFfNWJGclNYSlBFSEdXeVoxVHJDcTVKM2NDNTlIRE55eWVJRml5SVBYQ0NIVUVCVEJtQTJRRzYySTBHeHNSc091aWI2dk1OX0FwTks4OUVlOUJZRnA4VU1lbG1PZFBYcjVqWWdzSEZYTGltV1VyM3E3cXo0cUJIWjE1N0ZKcmxzeTZpMFFiZTN5OTFLR0VoZnhmaHNMMGdEVmJQZ1F1Tld2ay1DX3l4VHl4alBrTGFB0gHmAUFVX3lxTE10b2M3R3dkN1doSWo3VjZrdXNLNUt3R0FmZWFlcl92NjF0RGxtSDl5bThfYmNkQUM4RjlmODNnNWVNZlMxc3dfbmphQklsd21RYTVOSXVteXdwdHVXMEZTOGRNcGNFaWNzUkN3RGxIZDNQQjl4c2lyYm00LVVISmtmcnhleWhlVTZsSXdyOGpCOTBIS1A3dllMRWQ4ZjVhNXVfZHlkRThLV3dhbjNxS2Qzem9MZEZPcWFnZnpkQTgyT1phcmI5bDVMWkNTZ2thb0FGc0Y0ZWlHdVpNdFJ2RkI4RUF6empR?oc=5"
+        },
+        {
+          "at": "2026-12-24T20:52:02+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Tata Power Company - Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTWdONDVkMktTQko0WVVRSVRoZGlEMGRlUGhTSVFqLUp1bE1hdnNPZzJwNmJVLTcyV3YyYVhHRUx6NXJFbHRtXzBKaU1CV0RjanJ5eUdlRE9RbU1IUk81UnlDbHBNZ0twWmFYcklEOXVnRDhkWDlSeGE3V1BCNzFEWjNkUk9XSGpZckRzVTRKdWNKRU16V3JzSnYwdHA4Skl1UW8yajlRMl9pcXN4VUNFUk5xWjBkdkFwVjJiUDg2SHNQQktRUU1MaEJ0TUVyamt0b3ZGWGFZcGlCMWNRNlQwZC03TnVnMlNtaXpOY01BdjVFY3lhX2MxMnR6emlMNUNSNUhKUFFSNDFzblpW?oc=5"
+        },
+        {
+          "at": "2026-12-24T03:47:38+00:00",
+          "flag": null,
+          "source": "CNBC TV18",
+          "title": "Analysts recommend Titan, Oracle Financial, Cyient; Tata Power, Mphasis among sell calls",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVU1pbU9mN2FuQnc4TVhjN2NlNkk3UnZldTB6Tk9jYjZxcGlRdGNLeGl1czhfcjVMV3lhWXlvalh2QXoyWXR6bVdHUk5HYjlfNXdXdjJMOEduTnFNdGs0VG81c3prbDB5aE9qUWgwcENSQW1kN09QZWVfYUhvazQxVzBVeDYtUzhYTDVGVHlYNERIM19yRG5WMkw1VzBwSm9keHhTcjhJby1NbS02cldNZzh0Ym5OenRrV1JDX2FUVy1jc2NZVjJ4ZzNISk1ONW5Pa0tpdER1UWvSAd4BQVVfeXFMTTRkejd0dEhubjVmSEw0WmNhX3MzOVVJTlhmcDlEOEQ2eU05V3QzaG9ZV3dSd1hxVVRFdDlVTmEtbzB2VERYclNFbFhHN0pQZ0FLd0didlBRQVFlZXpPTlNlVGpMOTBTR1VwRVA3aExHX0dmZ0tjcFFGMVJTcDZJNW96a1paSFRKUTVUdHA0U1JlWl8tWjh4TGZPT3c3dFhlRmxjY3BHUUtsWHN3dWpQdjVZeV9QQ1VTT21xM29DbmNpMTJQMzFmN2FkX2JSWlRYTXU5NEFrbDYyTy12b0V3?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 317.7,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-11-11T19:03:41+05:30",
+        "profit_cr": 1652.04,
+        "profit_yoy_pct": 32.7,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 26.3% and profit up 32.7% against the same quarter last year.",
+        "revenue_cr": 19635.94,
+        "revenue_yoy_pct": 26.3,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_212451_11112026190341_iXBRL_WEB.html",
+        "view": "STRONG"
+      },
+      "symbol": "TATAPOWER",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=TATAPOWER"
+    },
+    {
+      "change_pct": 0.0,
+      "exchange": "NSE",
+      "filings": [],
+      "name": "Trent",
+      "news": [
+        {
+          "at": "2026-12-25T09:09:07+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Trent - Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQN2syRWNuRlJTOTNMZ2FkX0VUSk9JajdNdWNsVUJRMVBGVkRidml2ejJrMkZvd1hpMlBURXd1OUw5TTF5cmdKZ2dhbFBkeWJ5aUpabFVxM0lrMXh0MmRuQ0lpOEJKRnVFeUtpMXVLY253NEhhSU9EWHJMOWsya09xUjd6Zk56d3NmeGZXMXRnYkQ1TVViMURsSC1Zem5uOVh4VnJDRl9PZ2F4RldfSEI0MXhxbGZLc0gxeE43MHc1M3JYT01GMFZhM1R6bzRZakVBNGRyWnpsUWduUWQxUFBNaHRLSlZVeTFMTWNMRDQ1Vkl6NEVNTHZiUE8zUy0?oc=5"
+        },
+        {
+          "at": "2026-12-24T16:38:22+00:00",
+          "flag": null,
+          "source": "NDTV Profit",
+          "title": "Buy, Sell Or Hold: Aster DM, Havells, Tata Steel, Indian Overseas Bank, Lenskart, Trent — Ask Profit",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnVjSzBLUk4xQmgzRHFVbnptQ2drTDdLNDZYNlVfR05pNFFQTWlZaUtiWjQ3amRVdDhCenFpejVCNlJVa01qcldpMU9IWWJwdmwtem5XUXVqblloRF9HYWFYU1ZBUlluX2xrQ1pSVkN3QjVOSkd4Sm5lQWx3QmlGZzRiWVB3YTduMEZlTHNYc1I4SjFyOVNCemF4V29rOUk4MlBHODQwMzJlOXNVZTlEeTJsemF1YzdDNmNmQjBFUldkeHF3UTJ3N2RyU2xXdkJE0gHYAUFVX3lxTE5Bc3hsM3A2RFJlSnB4LS1QNDFDel9tZGEtN2xOSVZRdjJvNllxT1NYeTN6UmZHUnNhYmZsclZ3WkN2RjN2RlhLU3p0MDBYVGtiX2VyaTdwa3E4dlQzMTZtTVdSZmpvTjNSOFc0YjljaXdUTDQ0c1FSUGczUUdjUGhwMjViRW9HMUdKRzdRNEZmV2gyTG9YV3IyVkxNd09vUjVoN2o5MHFoUzBPV2w5bjFxY1p6WkdYMVNRZk50dmptLUFSeE1tNS1vTjNfVHA5bVp4UGZqRS04cQ?oc=5"
+        },
+        {
+          "at": "2026-12-22T05:01:16+00:00",
+          "flag": null,
+          "source": "Business Standard",
+          "title": "Tata stks strong on charts: Jatin Gedia picks Trent, Voltas, Indian Hotels",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObjZjNm9jNVhDNlp5QzdIeHhJTnpMT2h3eTlwS3B0ZFctRW5XWFp5NldhTGQ2RHRCTnJVV0YyT0hZYjJoeDB6VmNFVzdoS0JfWFpob1B1LTZteHltVzdVd3NNWEk5TnRpLUV6M3dxejBtbi1feWZjXzVaMlV6SEVlRmlwSjhuMXhpczh5Z2dBTXZQZVMwemM2WkVxMlVJTWZHVDJwQzdrcExEdnBaVXF5WVRNV29zaUk3UDBCRzVTMVE5RjhnS0o1dC0xb3g5UFFGT241S2RpYUtjbTE1V3NKWk1iLU1RZndheXN5SGZR0gHzAUFVX3lxTE1iWTgxM2Vxd1lCYkRFT0lMSHQ0WlZFMDBXbS1LY1dlYTNxT2pyNnJjaF9qMUs4T1FmMTViVWJWN3NEWXRYS2VTSUM5WHU1V0ZoS0d6cnQ3bEQ1YXVKNWR6bmlzUHktSmZGUDU1WEZBbEpNSDVLbHk1emZkamxqbEQtYjlNM1I1Z21YUGhHT3NyOE1SUG9tcUFESUREVUpsUDRjVzdZeHZncWYtbnZ3ZUxPSVFBeVV1ZlRXNnZENC04X2x4aFUxbmUwMUJNMTJ5SUdjQXdfMWRpZlR2d2tIc2ljalFTLVcwb0phMEZvX0d1QXRTOA?oc=5"
+        },
+        {
+          "at": "2026-12-21T11:54:22+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Titan Company, Trent, Adani Enterprises, Dr Reddy's Labs top gainers and losers on Nifty and Sensex on Mon",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORzV2Rkp3RnlfSnF1UldyWnZ1SWo4Vk95U2xlX0IzVFRoX2hsV2tQR3FiQzBYNURrVFhTdUJMQ18xNkpkVXJaYjNVU25tVE5NVkNfU2xRZUptdUpTSUdfdUtIZl9qazUtT1NfQWpwQlEySHZWaGRuVzdrX0lQY1hOQVNCbF96dmtISjBfNmZhWVlKNV9nLTVuelVSYm1pS1E2RV9ESmFtell5TmdjRm9qTy1NU1FfVDdPTVdVUkJBeUVuclNnUWN0eTFsQVZhUVhDY3pxN1FOQ1ZubTdNMUJZcnhCX1ctSGVKaHJ0bUVjeFpyS1BYbHJheDBibXozZVQyMDJ3a05CUlhDZFnSAZACQVVfeXFMTkt3eGNqeU1RZ2ZLUE41UXhaT1ExZW92SEVtemY1azhPTWFoX2pzYlVveUV2RnNNTlRrZGQxS1A0ekV3aEwxWmtRSnlCai1QX1JkUW1pQjJGdVp5UGZHd2FUTFJRUW1OWk56dkFyWlBLRkFSOERnZ1phbTdJVW5qRDRRd1R6dVprVDh1WWJZRnp6bDRQTGhmTTJBVHQxOFkxcXBrelFlcDI0a3VNRmZOcS1MNVZOQjA1MEx5aU16Q2owdGVCd1NGZVNnUnZCNnRhb1M0anQ5bjltMTdSWWVwYXhNUXYxdjJDdVJNdTA4QVp3SlU0NjBNaEw5Wm5BWVRyUTdydnNWdWNUOF9kdFQ4ZDU?oc=5"
+        },
+        {
+          "at": "2026-12-21T09:43:16+00:00",
+          "flag": null,
+          "source": "Business Standard",
+          "title": "Sensex rejig: Trent gains 3%, Shriram Finance slips post changes",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYkhWallSR1lYd2llcGVHX1ZhVHQtWGxubTZUcmFMZEhNQTFnNU1iUmhyN2ZfWFp2bmUzYnFYQnBqOXl1M3VfRGdFV1d5YU92R1NvQjJXRGlDSGdNU2RtTDJjRVVqOVFZd21lb2VXOEpkcFVkcEpDNWlscF9La0RGNEliNTllN0lqM1hCbFdNbHh2YU0zZkllUkw4TjVhU3BDRmhRYVF3ajl6RDh2cjhMbllXRkRrc1luQV9zWjFRY29YelZlY2xz0gHMAUFVX3lxTE95cDZtVFZpSGktVEV3dkVsY0RwSHQ3RS1BbjR1V3NMNG9DY3FRQXVXMlhSYzhwTmVyT1J3RE43REN3bU1SazJmZTNEeWVJUHRTMXpyX3BTY0ZEcVhmZElBMk5ULVJhak51T0R1dFhYVVdIMHFqcHU1Ny1BX1JlSER5MkNiR195a0FUQzlJRnFWbDJDQUZkUm1heEVlWDV5U2hrMmtoTDVRZ3dsVFRBMW9IdUlEYzA4eEd0U2pIU0c4UEFISmZPcklUT3FUZA?oc=5"
+        },
+        {
+          "at": "2026-12-19T08:00:00+00:00",
+          "flag": null,
+          "source": "NDTV Profit",
+          "title": "Trent Share Price, Stock Price Today - NSE/BSE Live",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yVllBUmVFWk9TZ1hSSENZWE5BaWJjZ1VCUzlzMS11MmcyZ2F5SG5jYUF1emNuTTExUUFhOHowYWUxU3N3NnpiMEdiNllacVpRaEY1XzktUU8yT3V0cmhaQWVUbktLcmg5VXRLR3dn?oc=5"
+        }
+      ],
+      "next_event": null,
+      "price": 3211.0,
+      "results": {
+        "basis": "consolidated",
+        "filed_at": "2026-10-29T19:45:09+05:30",
+        "profit_cr": 468.09,
+        "profit_yoy_pct": 25.4,
+        "quarter_ended": "2026-09-30",
+        "reason": "Revenue up 21.9% and profit up 25.4% against the same quarter last year.",
+        "revenue_cr": 5873.14,
+        "revenue_yoy_pct": 21.9,
+        "url": "https://nsearchives.nseindia.in/corporate/ixbrl/INTEGRATED_FILING_INDAS_206718_29102026194823_iXBRL_WEB.html",
+        "view": "STRONG"
+      },
+      "symbol": "TRENT",
+      "url": "https://www.nseindia.com/get-quotes/equity?symbol=TRENT"
+    }
+  ]
+}

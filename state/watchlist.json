@@ -1,47 +1,147 @@
 {
-  "schema_version": 1,
-  "description": "Public company symbols to monitor for official results.",
   "companies": [
     {
-      "symbol": "RELIANCE",
       "company_name": "Reliance Industries Limited",
       "company_name_aliases": [
         "Reliance Industries Ltd"
-      ]
+      ],
+      "symbol": "RELIANCE"
     },
     {
-      "symbol": "TCS",
       "company_name": "Tata Consultancy Services Limited",
       "company_name_aliases": [
         "TCS"
-      ]
+      ],
+      "symbol": "TCS"
     },
     {
-      "exchange": "BSE",
-      "symbol": "RNITAI",
       "bse_scrip_code": "517286",
       "company_name": "RNIT AI SOLUTIONS LIMITED",
       "company_name_aliases": [
         "RNIT AI Solutions Ltd",
         "RNIT AI Solutions Limited"
-      ]
+      ],
+      "exchange": "BSE",
+      "symbol": "RNITAI"
     },
     {
-      "symbol": "CLEAN",
       "company_name": "Clean Science and Technology Limited",
       "company_name_aliases": [
         "Clean Science and Technology Ltd",
         "Clean Science and Technology Limited"
-      ]
+      ],
+      "symbol": "CLEAN"
     },
     {
-      "symbol": "GODAVARIB",
       "company_name": "GODAVARI BIOREFINERIES LIMITED",
       "company_name_aliases": [
         "Godavari Biorefineries Ltd",
         "GODAVARI BIOREFINERIES LIMITED",
         "Godavari Biorefineries Limited"
-      ]
+      ],
+      "symbol": "GODAVARIB"
+    },
+    {
+      "company_name": "Adani Green Energy Limited",
+      "company_name_aliases": [
+        "Adani Green Energy Limited",
+        "Adani Green Energy Ltd"
+      ],
+      "symbol": "ADANIGREEN"
+    },
+    {
+      "company_name": "Balu Forge Industries Limited",
+      "company_name_aliases": [
+        "Balu Forge Industries Limited",
+        "Balu Forge Industries Ltd"
+      ],
+      "symbol": "BALUFORGE"
+    },
+    {
+      "company_name": "Coal India Limited",
+      "company_name_aliases": [
+        "Coal India Limited",
+        "Coal India Ltd"
+      ],
+      "symbol": "COALINDIA"
+    },
+    {
+      "company_name": "Easy Trip Planners Limited",
+      "company_name_aliases": [
+        "Easy Trip Planners Limited",
+        "Easy Trip Planners Ltd"
+      ],
+      "symbol": "EASEMYTRIP"
+    },
+    {
+      "company_name": "Electrosteel Castings Limited",
+      "company_name_aliases": [
+        "Electrosteel Castings Limited",
+        "Electrosteel Castings Ltd"
+      ],
+      "symbol": "ELECTCAST"
+    },
+    {
+      "company_name": "Intellect Design Arena Limited",
+      "company_name_aliases": [
+        "Intellect Design Arena Limited",
+        "Intellect Design Arena Ltd"
+      ],
+      "symbol": "INTELLECT"
+    },
+    {
+      "bse_scrip_code": "534091",
+      "company_name": "Multi Commodity Exchange of India Limited",
+      "company_name_aliases": [
+        "Multi Commodity Exchange of India Limited",
+        "Multi Commodity Exchange of India Ltd"
+      ],
+      "exchange": "BSE",
+      "symbol": "MCX"
+    },
+    {
+      "company_name": "Ola Electric Mobility Limited",
+      "company_name_aliases": [
+        "Ola Electric Mobility Limited",
+        "Ola Electric Mobility Ltd"
+      ],
+      "symbol": "OLAELEC"
+    },
+    {
+      "company_name": "PG Electroplast Limited",
+      "company_name_aliases": [
+        "PG Electroplast Limited",
+        "PG Electroplast Ltd"
+      ],
+      "symbol": "PGEL"
+    },
+    {
+      "bse_scrip_code": "523558",
+      "company_name": "Swiss Military Consumer Goods Limited",
+      "company_name_aliases": [
+        "Swiss Military Consumer Goods Limited",
+        "Swiss Military Consumer Goods Ltd"
+      ],
+      "exchange": "BSE",
+      "symbol": "SWISSMLTRY"
+    },
+    {
+      "company_name": "Tata Power Company Limited",
+      "company_name_aliases": [
+        "Tata Power Company Limited",
+        "Tata Power Company Ltd"
+      ],
+      "symbol": "TATAPOWER"
+    },
+    {
+      "company_name": "Trent Limited",
+      "company_name_aliases": [
+        "Trent Limited",
+        "Trent Ltd"
+      ],
+      "symbol": "TRENT"
     }
-  ]
+  ],
+  "description": "Public company symbols to monitor for official results.",
+  "schema_version": 1
 }

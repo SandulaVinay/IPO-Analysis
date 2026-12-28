@@ -277,6 +277,8 @@ def test_bse_summary_reads_the_newest_quarter():
 def test_serious_filings_are_flagged():
     assert site_build.classify_flag("Cybersecurity Update Unauthorized Access to Internal IT Assets")["label"] == "Cyber incident"
     assert site_build.classify_flag("Rescue Operations Continue at Chinakuri mine")["label"] == "Accident"
+    filing = "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company"
+    assert site_build.classify_flag(filing)["label"] == "Legal or tax case"
 
 
 def test_requests_from_anyone_else_are_ignored():

@@ -45,6 +45,7 @@ FLAGS = (
     ("bad", r"unauthori[sz]ed access|cyber ?(attack|incident|security (incident|breach))|data breach|ransomware", "Cyber incident"),
     ("bad", r"rescue operations|\bmishap\b|\baccident\b|\bfatal", "Accident"),
     ("bad", r"search and seizure|\braids?\b|enforcement directorate|show cause", "Regulatory action"),
+    ("bad", r"pendency of litigation|provisional(ly)? attach|tax demand|demand notice", "Legal or tax case"),
     ("good", r"bags? .{0,40}orders?|order win|letter of award|wins? .{0,30}(order|contract)|receipt of order|bagging", "Order win"),
     ("good", r"buy ?back", "Buyback"),
     ("good", r"\bbonus (issue|shares?)|(declare|announce|interim|final|special|record date).{0,40}\bdividend\b", "Dividend or bonus"),

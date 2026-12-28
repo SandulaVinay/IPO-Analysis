@@ -76,7 +76,9 @@ jobs:
 
 - **Page:** `index.html` and `site/`, served by GitHub Pages from `main`. It has no server and holds no token.
 - **Data:** `python -m src.cli.website build` writes `state/site.json` and `state/symbols.json`. `website.yml` runs it every 2 hours from 08:53 to 20:53 IST, after each scheduler run, and on a watchlist request. It never sends Telegram, email or WhatsApp messages.
-- **Watchlist edits:** "Save on GitHub" on the page opens an issue titled `watchlist: +INFY -TCS`. The workflow applies it only when the repository owner wrote it, then replies and closes it. You can also open such an issue by hand. Search covers NSE symbols. A company that trades on NSE but files only with BSE (MCX, for example) is matched by ISIN and watched on BSE. Companies not on NSE at all are added by editing `state/watchlist.json` on the `state` branch.
+- **Watchlist edits:** "Save on GitHub" on the page opens an issue titled `watchlist: +INFY -TCS`. The workflow applies it only when the repository owner wrote it, then replies and closes it. You can also open such an issue by hand. Search covers every active NSE and BSE company. A company only on BSE is requested by its six-digit code (`watchlist: +517286`), because some BSE symbols belong to another company on NSE. A company that trades on NSE but files only with BSE (MCX, for example) is matched by ISIN and watched on BSE.
+- **BSE IPOs:** `src/ingestion/bse_ipos.py` reads the JSON feeds behind BSE's own public-issue pages. An issue on both exchanges is one record under NSE's symbol. An issue only on BSE's SME platform gets the symbol suffix `.BSE`. If the exchanges disagree on dates or price, the IPO shows WAIT.
+- **Bids:** calls use the NSE figure, or the BSE figure for issues only on BSE. The page also shows BSE's total of both exchanges for main-board issues. The total does not feed the call.
 - **If a source fails:** the page keeps the last good copy for that company and lists what was not refreshed at the bottom.
 
 ## 3. How to Replace Notification Providers

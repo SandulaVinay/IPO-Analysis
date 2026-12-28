@@ -7,12 +7,15 @@ src/analysis/ipo_status.py, so the website and the Telegram digest cannot disagr
 import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
+from types import SimpleNamespace
 from typing import Any, Callable, Dict, Iterable, List, Optional
 from zoneinfo import ZoneInfo
 
 from src.analysis.ipo_status import APPLY_MIN_GAIN_PCT, APPLY_MIN_SUBSCRIPTION_TIMES, ipo_status
 from src.common.logging import logger
+from src.ingestion.bse_ipos import BSE_SUFFIX
 from src.results.monitor import extract_xbrl_metrics
+from src.website.bse import BseData, name_key
 from src.website.sources import (
     NSE_SITE,
     NseClient,
@@ -25,6 +28,7 @@ from src.website.sources import (
 )
 
 IST = ZoneInfo("Asia/Kolkata")
+BSE_SITE = "https://www.bseindia.com"
 RECENT_IPO_DAYS = 60
 FRESH_HOURS = 48  # same freshness window as the Telegram digest
 STRONG_REVENUE_YOY, STRONG_PROFIT_YOY, WEAK_PROFIT_YOY = 10.0, 15.0, -10.0
@@ -91,11 +95,11 @@ def is_share_issue(ipo: Any) -> bool:
     return not re.search(r"NCD\d*$", str(ipo.symbol or "").upper())
 
 
-def plain_reason(call: str, gain: Optional[float], times: Optional[float], *, closed: bool) -> str:
+def plain_reason(call: str, gain: Optional[float], times: Optional[float], *, closed: bool, on: str = "NSE") -> str:
     if call == "WAIT":
         return "NSE and BSE show different dates or prices for this issue. Check the exchange before acting."
     if call == "UNABLE_TO_ASSESS":
-        demand = f" Bids so far cover {times:.2f}x of the shares." if times is not None and not closed else ""
+        demand = f" Bids on {on} so far cover {times:.2f}x of the shares." if times is not None and not closed else ""
         return "There was no usable grey-market price, so there is no basis for a call." + demand
     if call == "AVOID":
         return f"The grey market priced it {abs(gain):.1f}% below the issue price, which points to a listing loss."
@@ -119,7 +123,9 @@ def build_ipo(
     live_subscription: Dict[str, Dict[str, Any]],
     prices: Dict[str, Dict[str, float]],
     companies: Dict[str, Dict[str, str]],
+    bse: Optional[BseData] = None,
 ) -> Optional[Dict[str, Any]]:
+    bse = bse or BseData()
     today = now.astimezone(IST).date()
     opens = ipo.verified_open_date or ipo.announced_open_date
     closes = ipo.verified_close_date or ipo.announced_close_date
@@ -127,7 +133,11 @@ def build_ipo(
         return None
     symbol = str(ipo.symbol).upper()
     closed = closes < today
-    price = prices.get(symbol) if closed else None
+    key = name_key(ipo.company_name)
+    issue, bse_only = bse.issues.get(key), symbol.endswith(BSE_SUFFIX)
+    code = (bse.companies.get(key) or {}).get("code") if bse_only else None
+    listed = bse.prices.get(code) if bse_only else prices.get(symbol)
+    price = listed if closed else None
     phase = "upcoming" if today < opens else "open" if not closed else "listed" if price else "closed"
 
     gmp, gmp_at = _latest(ipo.gmp_snapshots, "gmp_value")
@@ -135,6 +145,9 @@ def build_ipo(
     live = live_subscription.get(symbol)
     if live and phase == "open":
         times, times_at = float(live["overall_times"]), now
+    bids = bse.bids.get(key) if phase == "open" else None
+    if bids and bse_only:
+        times, times_at = bids["times"], now
     if not closed:  # while bidding is open an old reading must not drive a call
         cutoff = now - timedelta(hours=FRESH_HOURS)
         gmp = gmp if gmp_at and gmp_at >= cutoff else None
@@ -147,10 +160,19 @@ def build_ipo(
         overall_subscription=times,
     )
     gain = result["estimated_listing_gain_pct"]
+    exchange = "BSE" if bse_only else "NSE"
+    reason = plain_reason(result["status"], gain, times, closed=closed, on=exchange)
+    if closed and getattr(ipo, "untracked", False):
+        reason = "This site was not tracking BSE-only IPOs while bidding was open, so it made no call."
+    if bse_only:
+        url = f"{BSE_SITE}/stock-share-price/x/y/{code}/" if phase == "listed" else (issue or {}).get("url") or f"{BSE_SITE}/publicissue.html"
+    else:
+        url = f"{NSE_SITE}/get-quotes/equity?symbol={symbol}" if phase == "listed" else f"{NSE_SITE}/market-data/all-upcoming-issues-ipo"
     record = {
         "symbol": symbol,
         "name": ipo.company_name,
         "kind": "InvIT" if "INVIT" in symbol else "SME" if ipo.issue_type == "SME" else "Main board",
+        "exchange": "NSE and BSE" if issue and not bse_only else exchange,
         "phase": phase,
         "opens": opens.isoformat(),
         "closes": closes.isoformat(),
@@ -160,18 +182,40 @@ def build_ipo(
         "gmp": gmp,
         "expected_gain_pct": gain,
         "subscription": None if times is None else round(times, 2),
+        "subscription_on": exchange,
+        "subscription_both": bids["times"] if bids and bids["both"] and not bse_only else None,
         "call": result["status"],
-        "reason": plain_reason(result["status"], gain, times, closed=closed),
-        "listed_on": (companies.get(symbol) or {}).get("listed") or None,
+        "reason": reason,
+        "listed_on": (bse.listed.get(key) if bse_only else (companies.get(symbol) or {}).get("listed")) or None,
         "price_now": None,
         "vs_issue_pct": None,
-        "url": f"{NSE_SITE}/get-quotes/equity?symbol={symbol}" if phase == "listed"
-        else f"{NSE_SITE}/market-data/all-upcoming-issues-ipo",
+        "url": url,
     }
     if price and ipo.max_price:
         record["price_now"] = price["close"]
         record["vs_issue_pct"] = round((price["close"] / ipo.max_price - 1) * 100, 1)
     return record
+
+
+def untracked_issues(ipos: Iterable[Any], bse: BseData, *, today: date) -> List[Any]:
+    """BSE issues that discovery has not stored: ones it has yet to pick up, and SME ones that closed before
+    BSE was tracked. Main-board issues list on both exchanges, so an old one missing here is left out."""
+    known = {name_key(ipo.company_name) for ipo in ipos}
+    found = []
+    for key, issue in bse.issues.items():
+        sme = issue["issue_type"] == "SME"
+        if key in known or (issue["closes"] < today and not sme):
+            continue
+        symbol = (bse.companies.get(key) or {}).get("symbol") or f"ISSUE{issue['ipo_no']}"
+        found.append(SimpleNamespace(
+            symbol=symbol + (BSE_SUFFIX if sme else ""), company_name=issue["company_name"], issue_type=issue["issue_type"],
+            status="IPO_DISCOVERED", untracked=True,
+            verified_open_date=issue["opens"], verified_close_date=issue["closes"],
+            announced_open_date=issue["opens"], announced_close_date=issue["closes"],
+            min_price=issue["min_price"], max_price=issue["max_price"], issue_size_cr=issue["issue_size_cr"],
+            gmp_snapshots=[], subscription_snapshots=[],
+        ))
+    return found
 
 
 def track_record(ipos: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]]:
@@ -379,14 +423,13 @@ def build_company(
     *,
     client: Optional[NseClient],
     today: date,
-    prices: Dict[str, Dict[str, float]],
+    price: Optional[Dict[str, float]],
     previous: Optional[Dict[str, Any]],
     problems: List[str],
 ) -> Dict[str, Any]:
     symbol, exchange = entry["symbol"], entry["exchange"]
     name = str(entry.get("company_name") or symbol)
     on_nse = exchange == "NSE"
-    price = prices.get(symbol)  # some companies trade on NSE but file only with BSE
 
     def part(key: str, label: str, read: Callable[[], Any], empty: Any) -> Any:
         """One failed source keeps the last good copy instead of blanking the card."""
@@ -404,6 +447,7 @@ def build_company(
         "symbol": symbol,
         "name": display_name(entry),
         "exchange": exchange,
+        "bse_code": entry.get("bse_scrip_code"),
         "price": price["close"] if price else None,
         "change_pct": _change(price["close"], price["previous"]) if price else None,
         "results": None,
@@ -426,6 +470,18 @@ def build_company(
     return record
 
 
+def watchlist_price(
+    entry: Dict[str, Any], *, prices: Dict[str, Dict[str, float]], companies: Dict[str, Dict[str, str]], bse: BseData,
+) -> Optional[Dict[str, float]]:
+    symbol = entry["symbol"]
+    if entry["exchange"] == "NSE":
+        return prices.get(symbol)
+    # NSE's price stands in only for the same company. Some BSE symbols belong to someone else on NSE.
+    nse_name = str((companies.get(symbol) or {}).get("name") or "")
+    same = bool(nse_name) and name_key(nse_name) == name_key(str(entry.get("company_name") or ""))
+    return bse.prices.get(str(entry.get("bse_scrip_code"))) or (prices.get(symbol) if same else None)
+
+
 # ------------------------------------------------------------------ whole file
 def build_site(
     *,
@@ -437,22 +493,26 @@ def build_site(
     live_subscription: Dict[str, Dict[str, Any]],
     price_date: Optional[date],
     prices: Dict[str, Dict[str, float]],
+    bse: Optional[BseData] = None,
     problems: Optional[List[str]] = None,
     now: Optional[datetime] = None,
 ) -> Dict[str, Any]:
     now = now or datetime.now(timezone.utc)
-    problems = list(problems or [])
+    problems, bse, ipos = list(problems or []), bse or BseData(), list(ipos)
     today = now.astimezone(IST).date()
     records = [
-        record for ipo in ipos
-        if (record := build_ipo(ipo, now=now, live_subscription=live_subscription, prices=prices, companies=companies))
+        record for ipo in [*ipos, *untracked_issues(ipos, bse, today=today)]
+        if (record := build_ipo(
+            ipo, now=now, live_subscription=live_subscription, prices=prices, companies=companies, bse=bse,
+        ))
     ]
     records.sort(key=lambda item: (item["closes"], item["name"]), reverse=True)
     old = {item.get("symbol"): item for item in previous.get("watchlist", []) if isinstance(item, dict)}
     with ThreadPoolExecutor(max_workers=3) as pool:
         cards = list(pool.map(
             lambda entry: build_company(
-                entry, client=client, today=today, prices=prices, previous=old.get(entry["symbol"]), problems=problems,
+                entry, client=client, today=today, previous=old.get(entry["symbol"]), problems=problems,
+                price=watchlist_price(entry, prices=prices, companies=companies, bse=bse),
             ),
             watchlist,
         ))

@@ -4,6 +4,7 @@ Only values actually present in the source HTML are emitted. If the page layout
 changes or the table is not available, the adapter returns no rows rather than
 manufacturing a sample IPO.
 """
+import asyncio
 from datetime import datetime, timezone
 from typing import List, Dict, Any, Optional
 import re
@@ -13,6 +14,7 @@ from bs4 import BeautifulSoup
 import httpx
 
 from src.common.logging import logger
+from src.ingestion.bse_ipos import BSE_SUFFIX, issue_bids, issue_symbol, open_issues
 from src.ingestion.client import http_client, HTTPClient
 
 
@@ -354,6 +356,48 @@ class PortalScraper(BaseScraper):
         self.last_source_status = "NOT_RUN"
         self.last_source_errors = []
         self._gmp_rows_by_name: Optional[Dict[str, List[Dict[str, Any]]]] = None
+        self._bse_issues: Dict[str, Dict[str, Any]] = {}
+
+    def _read_bse_issues(self, nse_rows: List[Dict[str, Any]], source_errors: List[str]) -> List[Dict[str, Any]]:
+        """BSE's open and upcoming issues. One that NSE also lists takes NSE's name, so the two rows merge."""
+        nse_names = {_ipo_name_key(row["company_name"]): row["company_name"] for row in nse_rows}
+        rows = []
+        for issue in open_issues():
+            opens, closes = f"{issue['opens']:%d-%b-%Y}", f"{issue['closes']:%d-%b-%Y}"
+            row = {
+                "company_name": issue["company_name"],
+                "industry": None,
+                "issue_type": issue["issue_type"],
+                "source_name": "BSE India",
+                "source_tier": "TIER_1",
+                "source_url": issue["url"],
+                "announced_open_date": opens,
+                "verified_open_date": opens,
+                "announced_close_date": closes,
+                "verified_close_date": closes,
+                "min_price": issue["min_price"],
+                "max_price": issue["max_price"],
+                "document_links": [],
+                "captured_at": datetime.now(timezone.utc).isoformat(),
+            }
+            nse_name = nse_names.get(_ipo_name_key(issue["company_name"]))
+            if nse_name:
+                # NSE's issue size stays. BSE's is only needed when NSE has no row for the issue.
+                row["company_name"] = nse_name
+            else:
+                try:
+                    symbol = issue_symbol(issue["ipo_no"])
+                except Exception as exc:
+                    logger.warning("BSE symbol lookup failed for %s (%s).", issue["company_name"], type(exc).__name__)
+                    symbol = None
+                if not symbol:  # a made-up symbol would create a second record on the next run
+                    source_errors.append("BSE India:SYMBOL_NOT_AVAILABLE")
+                    continue
+                row["symbol"] = symbol + (BSE_SUFFIX if issue["issue_type"] == "SME" else "")
+                row["issue_size_cr"] = issue["issue_size_cr"]
+                self._bse_issues[row["symbol"]] = issue
+            rows.append(row)
+        return rows
 
     async def _fetch_nse_api_current_issues(self) -> List[Dict[str, Any]]:
         headers = {
@@ -389,13 +433,27 @@ class PortalScraper(BaseScraper):
             except Exception as exc:
                 logger.info("NSE API feed not available (%s); checking HTML sources.", type(exc).__name__)
 
-        # 2. Query official HTML pages
+        # 2. BSE's own feed. Its public-issue page is built in the browser, so its HTML holds no table.
+        nse_read, bse_read = bool(collected), False
+        if not is_client_mocked:
+            try:
+                bse_rows = await asyncio.to_thread(self._read_bse_issues, list(collected), source_errors)
+                collected.extend(bse_rows)
+                bse_read = True
+                successful_sources += 1
+                recognized_sources += 1
+                logger.info("Official BSE API yielded %s open or upcoming IPO records.", len(bse_rows))
+            except Exception as exc:
+                source_errors.append(f"BSE India:{type(exc).__name__}")
+                logger.warning("BSE API feed not available (%s); checking its HTML page.", type(exc).__name__)
+
+        # 3. Query official HTML pages for any exchange whose feed did not answer
         sources = (
             ("NSE India", NSE_IPO_URL),
             ("BSE India", BSE_IPO_URL),
         )
         for source_name, url in sources:
-            if source_name == "NSE India" and collected:
+            if (source_name == "NSE India" and nse_read) or (source_name == "BSE India" and bse_read):
                 continue
             try:
                 headers = {
@@ -589,6 +647,10 @@ class PortalScraper(BaseScraper):
         return self._nse_subscription_rows
 
     async def fetch_subscription_status(self, symbol: str) -> Optional[Dict[str, Any]]:
-        """Latest NSE subscription multiple for one issue, or None if NSE has not reported it."""
+        """Latest bid multiple for one issue: NSE's figure, or BSE's when the issue is not on NSE."""
+        symbol = str(symbol or "").strip().upper()
         rows = await self._load_nse_subscription_rows()
-        return rows.get(str(symbol or "").strip().upper())
+        if symbol in rows or symbol not in self._bse_issues:
+            return rows.get(symbol)
+        bids = await asyncio.to_thread(issue_bids, self._bse_issues[symbol])
+        return {"overall_times": bids["times"]} if bids else None

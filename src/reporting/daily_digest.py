@@ -282,10 +282,11 @@ def _plain_company_summary(ipo: Any, now: datetime) -> str:
     else:
         source_text = "  Source: not captured yet; check the official NSE/BSE page before acting"
     subscription = _latest_subscription(ipo, now)
+    exchange = "BSE" if symbol.endswith(".BSE") else "NSE"
     subscription_text = (
-        f"{subscription:.2f}x (NSE bids, latest, not final)"
+        f"{subscription:.2f}x ({exchange} bids, latest, not final)"
         if subscription is not None
-        else "not available from NSE feed"
+        else f"not available from {exchange} feed"
     )
     return (
         f"{name} ({symbol})\n"

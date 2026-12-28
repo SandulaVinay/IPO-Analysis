@@ -51,6 +51,13 @@ async function load(name) {
 
 let site = null;
 
+// NSE and BSE each count their own bids. BSE also publishes the total of both, for main-board issues.
+function bidsText(ipo) {
+  const own = isNumber(ipo.subscription) ? `${ipo.subscription}x on ${ipo.subscription_on || "NSE"}` : "";
+  if (isNumber(ipo.subscription_both)) return `${ipo.subscription_both}x in all${own ? ` (${own})` : ""}`;
+  return own || "Not known";
+}
+
 // ---------- top band
 function renderTop() {
   const open = site.ipos.filter((ipo) => ipo.phase === "open").sort((a, b) => a.closes.localeCompare(b.closes));
@@ -72,9 +79,9 @@ function renderTop() {
       ipo.phase === "open" ? fact("Closes", day(ipo.closes)) : fact("Opens", day(ipo.opens)),
       fact("Price band", `${rupees(ipo.price_low, 0)}–${isNumber(ipo.price_high) ? ipo.price_high.toLocaleString("en-IN") : ""}`),
       fact("Expected gain", isNumber(ipo.expected_gain_pct) ? percent(ipo.expected_gain_pct) : "Not known"),
-      fact("Bids (NSE)", isNumber(ipo.subscription) ? `${ipo.subscription}x` : "Not known"),
+      fact("Bids", bidsText(ipo)),
       fact("Issue size", crore(ipo.size_cr)),
-      fact("Type", ipo.kind)),
+      fact("Type", ipo.kind === "SME" ? `SME, ${ipo.exchange}` : ipo.kind)),
   )));
   if (!open.length && !upcoming.length) {
     $("open").replaceChildren(el("p", { class: "empty" }, "NSE and BSE list no open or upcoming IPOs. Recent ones are further down."));
@@ -172,7 +179,8 @@ function renderBars(all = false) {
 // ---------- watchlist
 const pending = store.get("pending", { add: {}, remove: {}, sentAt: null });
 const savePending = () => { store.set("pending", pending); renderPending(); renderCards(); };
-const inList = (symbol) => site.watchlist.some((stock) => stock.symbol === symbol);
+// A company only on BSE is requested by its six-digit code, because some BSE symbols mean another company on NSE.
+const inList = (id) => site.watchlist.some((stock) => (/^\d{6}$/.test(id) ? stock.bse_code === id : stock.symbol === id));
 
 function renderCards() {
   const leaving = (symbol) => symbol in pending.remove;
@@ -222,7 +230,8 @@ function renderPending() {
   const box = $("pending");
   box.hidden = !adds.length && !removes.length;
   if (box.hidden) { pending.sentAt = null; return; }
-  const summary = [adds.length ? `Add ${adds.join(", ")}` : "", removes.length ? `Remove ${removes.join(", ")}` : ""].filter(Boolean).join(". ");
+  const label = (id) => (/^\d{6}$/.test(id) ? pending.add[id] : id);
+  const summary = [adds.length ? `Add ${adds.map(label).join(", ")}` : "", removes.length ? `Remove ${removes.join(", ")}` : ""].filter(Boolean).join(". ");
   const title = `watchlist: ${[...adds.map((s) => `+${s}`), ...removes.map((s) => `-${s}`)].join(" ")}`;
   const body = "Created from the website. Press the green button to save. This request closes itself in a few minutes.";
   const url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
@@ -245,9 +254,9 @@ async function search() {
     try { symbols = (await load("symbols.json")).companies; } catch { symbols = null; }
   }
   if (query !== $("search").value.trim().toLowerCase()) return;
-  const rank = ([symbol, name]) => {
+  const rank = ([symbol, name, code]) => {
     const s = symbol.toLowerCase(), n = name.toLowerCase();
-    return s === query ? 0 : s.startsWith(query) ? 1 : n.startsWith(query) ? 2 : n.includes(` ${query}`) ? 3 : 9;
+    return s === query || code === query ? 0 : s.startsWith(query) ? 1 : n.startsWith(query) ? 2 : n.includes(` ${query}`) ? 3 : 9;
   };
   matches = !query || !symbols ? [] : symbols.map((row) => [rank(row), row]).filter(([score]) => score < 9)
     .sort((a, b) => a[0] - b[0] || a[1][1].length - b[1][1].length).slice(0, 6).map(([, row]) => row);
@@ -261,20 +270,21 @@ function showMatches(query) {
   $("search").setAttribute("aria-expanded", String(Boolean(query)));
   if (!query) return;
   if (!matches.length) {
-    list.replaceChildren(el("li", {}, symbols ? "No NSE company matches that." : "The company list could not be loaded. Try again shortly."));
+    list.replaceChildren(el("li", {}, symbols ? "No listed company matches that." : "The company list could not be loaded. Try again shortly."));
     return;
   }
-  list.replaceChildren(...matches.map(([symbol, name], index) => el("li", {
+  list.replaceChildren(...matches.map(([symbol, name, code], index) => el("li", {
     role: "option", "aria-selected": String(index === active), onmousedown: (event) => { event.preventDefault(); choose(index); },
-  }, name, el("span", {}, inList(symbol) ? "On your list" : symbol))));
+  }, name, el("span", {}, inList(code || symbol) ? "On your list" : code ? `${symbol}, BSE` : symbol))));
 }
 
 function choose(index) {
   const match = matches[index];
   if (!match) return;
-  const [symbol, name] = match;
-  delete pending.remove[symbol];
-  if (!inList(symbol)) { pending.add[symbol] = name; pending.sentAt = null; }
+  const [symbol, name, code] = match;
+  const id = code || symbol;
+  if (!code || inList(code)) delete pending.remove[symbol];
+  if (!inList(id)) { pending.add[id] = name; pending.sentAt = null; }
   $("search").value = "";
   matches = [];
   showMatches("");
@@ -302,7 +312,7 @@ function renderRules() {
   const block = (title, lines) => el("div", {}, el("h3", {}, title), el("ul", {}, lines.map(([word, text]) => el("li", {}, el("b", {}, `${word}: `), text))));
   $("rules-text").replaceChildren(
     block("IPO calls", [
-      ["Apply", `expected listing gain of ${rule.apply_min_gain_pct}% or more, and bids for at least ${rule.apply_min_subscription_times}x the shares.`],
+      ["Apply", `expected listing gain of ${rule.apply_min_gain_pct}% or more, and bids for at least ${rule.apply_min_subscription_times}x the shares on NSE (or on BSE, if it lists only there).`],
       ["Avoid", "the grey market prices it below the issue price."],
       ["Neutral", "anything in between."],
       ["No call yet", "no usable grey-market price."],

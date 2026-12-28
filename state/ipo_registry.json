@@ -221,6 +221,24 @@
       "verified_open_date": "2026-12-17"
     },
     {
+      "announced_close_date": "2026-12-30",
+      "announced_open_date": "2026-12-28",
+      "company_name": "Conceptia Technologies Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 15.11,
+      "issue_type": "SME",
+      "lot_size": null,
+      "max_price": 81.0,
+      "min_price": 77.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "CONCEPTIA",
+      "verified_close_date": "2026-12-30",
+      "verified_open_date": "2026-12-28"
+    },
+    {
       "announced_close_date": "2026-11-20",
       "announced_open_date": "2026-11-18",
       "company_name": "Crystal Crop Protection Limited",
@@ -627,6 +645,24 @@
       "verified_open_date": "2026-12-18"
     },
     {
+      "announced_close_date": "2026-12-30",
+      "announced_open_date": "2026-12-28",
+      "company_name": "Oswal Cables Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 314.67,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 106.0,
+      "min_price": 100.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "OSWALCABLE",
+      "verified_close_date": "2026-12-30",
+      "verified_open_date": "2026-12-28"
+    },
+    {
       "announced_close_date": "2026-12-15",
       "announced_open_date": "2026-12-11",
       "company_name": "Oravel Stays Limited",
@@ -721,6 +757,24 @@
       "symbol": "SFABTECH",
       "verified_close_date": "2026-12-09",
       "verified_open_date": "2026-12-07"
+    },
+    {
+      "announced_close_date": "2026-12-30",
+      "announced_open_date": "2026-12-28",
+      "company_name": "Shriram Food Industry Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 150.48,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 57.0,
+      "min_price": 52.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "SFIL",
+      "verified_close_date": "2026-12-30",
+      "verified_open_date": "2026-12-28"
     },
     {
       "announced_close_date": "2026-11-27",
@@ -847,6 +901,24 @@
       "verified_open_date": "2026-12-04"
     },
     {
+      "announced_close_date": "2026-12-30",
+      "announced_open_date": "2026-12-28",
+      "company_name": "Transline Technologies Limited",
+      "fresh_issue_cr": null,
+      "gmp_snapshots": [],
+      "industry": null,
+      "issue_size_cr": 300.35,
+      "issue_type": "MAINBOARD",
+      "lot_size": null,
+      "max_price": 265.0,
+      "min_price": 252.0,
+      "ofs_cr": null,
+      "status": "IPO_DISCOVERED",
+      "symbol": "TRANSLINE",
+      "verified_close_date": "2026-12-30",
+      "verified_open_date": "2026-12-28"
+    },
+    {
       "announced_close_date": "2026-12-08",
       "announced_open_date": "2026-12-04",
       "company_name": "Travelstack Tech Limited",
@@ -970,5 +1042,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T17:08:02.222967+00:00"
+  "updated_at": "2026-12-28T09:51:57.186633+00:00"
 }

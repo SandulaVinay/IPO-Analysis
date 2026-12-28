@@ -1,0 +1,473 @@
+"""Build state/site.json, the only data file the public website reads.
+
+Every call here is a fixed rule applied the same way to every company. IPO calls reuse
+src/analysis/ipo_status.py, so the website and the Telegram digest cannot disagree on the rule.
+"""
+
+import re
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
+from typing import Any, Callable, Dict, Iterable, List, Optional
+from zoneinfo import ZoneInfo
+
+from src.analysis.ipo_status import APPLY_MIN_GAIN_PCT, APPLY_MIN_SUBSCRIPTION_TIMES, ipo_status
+from src.common.logging import logger
+from src.results.monitor import extract_xbrl_metrics
+from src.website.sources import (
+    NSE_SITE,
+    NseClient,
+    fetch_bse_filings,
+    fetch_bse_result_filings,
+    fetch_bse_summary,
+    fetch_news,
+    mentions_company,
+    short_company_name,
+)
+
+IST = ZoneInfo("Asia/Kolkata")
+RECENT_IPO_DAYS = 60
+FRESH_HOURS = 48  # same freshness window as the Telegram digest
+STRONG_REVENUE_YOY, STRONG_PROFIT_YOY, WEAK_PROFIT_YOY = 10.0, 15.0, -10.0
+
+# Routine filings that say nothing about the business.
+ROUTINE_FILINGS = re.compile(
+    r"trading window|newspaper|certificate under|loss of (share )?certificate|duplicate share|"
+    r"investor (meet|presentation)|analysts?/institutional|esop|esos|book closure|shareholders? meeting|"
+    r"reg(ulation)?\.? ?74|compliance certificate|machine readable form",
+    re.IGNORECASE,
+)
+FLAGS = (
+    ("bad", r"\bdefault(s|ed)?\b|delay in (payment|servicing)", "Debt default"),
+    ("bad", r"insolvency|\bnclt\b", "Insolvency case"),
+    ("bad", r"auditor.{0,40}resign|resign.{0,40}auditor", "Auditor resigned"),
+    ("bad", r"\bfraud|forensic audit", "Fraud concern"),
+    ("bad", r"downgrad", "Downgrade"),
+    ("bad", r"unauthori[sz]ed access|cyber ?(attack|incident|security (incident|breach))|data breach|ransomware", "Cyber incident"),
+    ("bad", r"rescue operations|\bmishap\b|\baccident\b|\bfatal", "Accident"),
+    ("bad", r"search and seizure|\braids?\b|enforcement directorate|show cause", "Regulatory action"),
+    ("good", r"bags? .{0,40}orders?|order win|letter of award|wins? .{0,30}(order|contract)|receipt of order|bagging", "Order win"),
+    ("good", r"buy ?back", "Buyback"),
+    ("good", r"\bbonus (issue|shares?)|(declare|announce|interim|final|special|record date).{0,40}\bdividend\b", "Dividend or bonus"),
+)
+
+
+def classify_flag(text: str, is_subject: Callable[[str], bool] = lambda before: True) -> Optional[Dict[str, str]]:
+    """First matching flag. `is_subject` checks the words before the match, so that
+    'LCC bags order from Reliance' is not reported as an order win for Reliance."""
+    for tone, pattern, label in FLAGS:
+        match = re.search(pattern, text, re.IGNORECASE)
+        if match and is_subject(text[: match.start()]):
+            return {"tone": tone, "label": label}
+    return None
+
+
+def _nse_datetime(value: Any) -> Optional[datetime]:
+    for fmt in ("%d-%b-%Y %H:%M:%S", "%d-%b-%Y %H:%M", "%d-%b-%Y"):
+        try:
+            return datetime.strptime(str(value or "").strip().title(), fmt).replace(tzinfo=IST)
+        except ValueError:
+            continue
+    return None
+
+
+def _utc(value: Any) -> Optional[datetime]:
+    if not isinstance(value, datetime):
+        return None
+    return value.replace(tzinfo=timezone.utc) if value.tzinfo is None else value.astimezone(timezone.utc)
+
+
+# ------------------------------------------------------------------ IPOs
+def _latest(snapshots: Iterable[Any], field: str) -> tuple[Optional[float], Optional[datetime]]:
+    usable = [s for s in snapshots or [] if _utc(getattr(s, "captured_at", None)) and getattr(s, field, None) is not None]
+    if not usable:
+        return None, None
+    newest = max(usable, key=lambda s: _utc(s.captured_at))
+    return float(getattr(newest, field)), _utc(newest.captured_at)
+
+
+def is_share_issue(ipo: Any) -> bool:
+    """The NSE feed also lists public bond issues (symbols like AELNCD4). Those are not IPOs."""
+    return not re.search(r"NCD\d*$", str(ipo.symbol or "").upper())
+
+
+def plain_reason(call: str, gain: Optional[float], times: Optional[float], *, closed: bool) -> str:
+    if call == "WAIT":
+        return "NSE and BSE show different dates or prices for this issue. Check the exchange before acting."
+    if call == "UNABLE_TO_ASSESS":
+        demand = f" Bids so far cover {times:.2f}x of the shares." if times is not None and not closed else ""
+        return "There was no usable grey-market price, so there is no basis for a call." + demand
+    if call == "AVOID":
+        return f"The grey market priced it {abs(gain):.1f}% below the issue price, which points to a listing loss."
+    if call == "APPLY":
+        return f"The grey market pointed to a {gain:.1f}% listing gain and bids covered {times:.1f}x of the shares."
+    if times is None:
+        return f"The grey market pointed to a {gain:.1f}% gain, but there is no bid data to confirm demand."
+    gaps = []
+    if gain < APPLY_MIN_GAIN_PCT:
+        gaps.append(f"expected gain is {gain:.1f}% (needs {APPLY_MIN_GAIN_PCT:.0f}%)")
+    if times < APPLY_MIN_SUBSCRIPTION_TIMES:
+        gaps.append(f"bids cover {times:.1f}x of the shares (needs {APPLY_MIN_SUBSCRIPTION_TIMES:.0f}x)")
+    text = " and ".join(gaps)
+    return text[:1].upper() + text[1:] + "."
+
+
+def build_ipo(
+    ipo: Any,
+    *,
+    now: datetime,
+    live_subscription: Dict[str, Dict[str, Any]],
+    prices: Dict[str, Dict[str, float]],
+    companies: Dict[str, Dict[str, str]],
+) -> Optional[Dict[str, Any]]:
+    today = now.astimezone(IST).date()
+    opens = ipo.verified_open_date or ipo.announced_open_date
+    closes = ipo.verified_close_date or ipo.announced_close_date
+    if not opens or not closes or not is_share_issue(ipo) or closes < today - timedelta(days=RECENT_IPO_DAYS):
+        return None
+    symbol = str(ipo.symbol).upper()
+    closed = closes < today
+    price = prices.get(symbol) if closed else None
+    phase = "upcoming" if today < opens else "open" if not closed else "listed" if price else "closed"
+
+    gmp, gmp_at = _latest(ipo.gmp_snapshots, "gmp_value")
+    times, times_at = _latest(getattr(ipo, "subscription_snapshots", None), "overall_times")
+    live = live_subscription.get(symbol)
+    if live and phase == "open":
+        times, times_at = float(live["overall_times"]), now
+    if not closed:  # while bidding is open an old reading must not drive a call
+        cutoff = now - timedelta(hours=FRESH_HOURS)
+        gmp = gmp if gmp_at and gmp_at >= cutoff else None
+        times = times if times_at and times_at >= cutoff else None
+
+    result = ipo_status(
+        source_conflict=ipo.status == "SOURCE_CONFLICT",
+        gmp_value=gmp,
+        issue_price=ipo.max_price,
+        overall_subscription=times,
+    )
+    gain = result["estimated_listing_gain_pct"]
+    record = {
+        "symbol": symbol,
+        "name": ipo.company_name,
+        "kind": "InvIT" if "INVIT" in symbol else "SME" if ipo.issue_type == "SME" else "Main board",
+        "phase": phase,
+        "opens": opens.isoformat(),
+        "closes": closes.isoformat(),
+        "price_low": ipo.min_price,
+        "price_high": ipo.max_price,
+        "size_cr": ipo.issue_size_cr,
+        "gmp": gmp,
+        "expected_gain_pct": gain,
+        "subscription": None if times is None else round(times, 2),
+        "call": result["status"],
+        "reason": plain_reason(result["status"], gain, times, closed=closed),
+        "listed_on": (companies.get(symbol) or {}).get("listed") or None,
+        "price_now": None,
+        "vs_issue_pct": None,
+        "url": f"{NSE_SITE}/get-quotes/equity?symbol={symbol}" if phase == "listed"
+        else f"{NSE_SITE}/market-data/all-upcoming-issues-ipo",
+    }
+    if price and ipo.max_price:
+        record["price_now"] = price["close"]
+        record["vs_issue_pct"] = round((price["close"] / ipo.max_price - 1) * 100, 1)
+    return record
+
+
+def track_record(ipos: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]]:
+    """How each kind of call has turned out against the issue price, for IPOs that have listed."""
+    record: Dict[str, Dict[str, Any]] = {}
+    for call in ("APPLY", "NEUTRAL", "AVOID", "UNABLE_TO_ASSESS"):
+        moves = [i["vs_issue_pct"] for i in ipos if i["call"] == call and i["vs_issue_pct"] is not None]
+        if moves:
+            record[call] = {
+                "count": len(moves),
+                "above_issue": sum(1 for move in moves if move > 0),
+                "average_pct": round(sum(moves) / len(moves), 1),
+            }
+    return record
+
+
+# ------------------------------------------------------------------ quarterly results
+def _change(current: Optional[float], base: Optional[float]) -> Optional[float]:
+    """Percent change, only where a percentage is meaningful (positive base)."""
+    if current is None or base is None or base <= 0:
+        return None
+    return round((current / base - 1) * 100, 1)
+
+
+def read_quarter(current: Dict[str, Any], year_ago: Optional[Dict[str, Any]]) -> Dict[str, Any]:
+    """Strong, mixed or weak, from revenue and profit against the same quarter last year."""
+    revenue, profit = current.get("revenue_cr"), current.get("profit_cr")
+    base = year_ago or {}
+    revenue_yoy, profit_yoy = _change(revenue, base.get("revenue_cr")), _change(profit, base.get("profit_cr"))
+    old_profit = base.get("profit_cr")
+
+    def moved(label: str, pct: float) -> str:
+        return f"{label} {'up' if pct >= 0 else 'down'} {abs(pct):.1f}%"
+
+    parts = [moved("revenue", revenue_yoy)] if revenue_yoy is not None else []
+    if profit is not None and profit < 0:
+        before = "" if old_profit is None else ", after a profit" if old_profit > 0 else ", as it did"
+        when = " in the same quarter last year" if before else ""
+        sales = f" Revenue was {'up' if revenue_yoy >= 0 else 'down'} {abs(revenue_yoy):.1f}%." if revenue_yoy is not None else ""
+        return {"view": "WEAK", "reason": f"Made a loss{before}{when}.{sales}",
+                "revenue_yoy_pct": revenue_yoy, "profit_yoy_pct": None}
+    elif profit is not None and old_profit is not None and old_profit <= 0:
+        view = "STRONG" if revenue_yoy is not None and revenue_yoy >= STRONG_REVENUE_YOY else "MIXED"
+        parts.append("moved from a loss to a profit")
+    elif profit_yoy is None:
+        view = "NO_VIEW"
+    else:
+        parts.append(moved("profit", profit_yoy))
+        if profit_yoy <= WEAK_PROFIT_YOY:
+            view = "WEAK"
+        elif profit_yoy >= STRONG_PROFIT_YOY and revenue_yoy is not None and revenue_yoy >= STRONG_REVENUE_YOY:
+            view = "STRONG"
+        else:
+            view = "MIXED"
+    text = " and ".join(parts)
+    reason = f"{text[:1].upper()}{text[1:]} against the same quarter last year." if text else (
+        "No comparable quarter from last year was found."
+    )
+    return {"view": view, "reason": reason, "revenue_yoy_pct": revenue_yoy, "profit_yoy_pct": profit_yoy}
+
+
+def pick_filings(rows: List[Dict[str, Any]]) -> Dict[date, Dict[str, Any]]:
+    """One filing per quarter: consolidated if the company files it, and the revised copy if there is one."""
+    financial = []
+    for row in rows:
+        ended = _nse_datetime(row.get("qe_Date"))
+        if ended and "financial" in str(row.get("type") or "").lower() and str(row.get("xbrl") or "").startswith("https://"):
+            financial.append((ended.date(), row))
+    if not financial:
+        return {}
+    newest = max(ended for ended, _ in financial)
+    # Compare like with like: the newest quarter decides consolidated or standalone for all quarters.
+    basis = "Consolidated" if any(
+        ended == newest and row.get("consolidated") == "Consolidated" for ended, row in financial
+    ) else "Standalone"
+    picked: Dict[date, Dict[str, Any]] = {}
+    for ended, row in financial:
+        if row.get("consolidated") != basis:
+            continue
+        kept = picked.get(ended)
+        filed = _nse_datetime(row.get("broadcast_Date")) or (kept or {}).get("filed")
+        if kept is None or row.get("type_Sub") == "Revision":
+            picked[ended] = {"url": row["xbrl"], "page": row.get("ixbrl") or row["xbrl"], "filed": filed, "basis": basis}
+        elif kept["filed"] is None:
+            kept["filed"] = filed
+    return picked
+
+
+def latest_results(client: NseClient, symbol: str) -> Optional[Dict[str, Any]]:
+    filings = pick_filings(client.integrated_results(symbol))
+    if not filings:
+        return None
+    quarters = sorted(filings, reverse=True)
+    newest = quarters[0]
+    year_ago = next((q for q in quarters if (q.year, q.month) == (newest.year - 1, newest.month)), None)
+
+    def figures(quarter: Optional[date]) -> Optional[Dict[str, Any]]:
+        if quarter is None:
+            return None
+        metrics = extract_xbrl_metrics(client.get(filings[quarter]["url"]).content, quarter.isoformat(), "Quarter")
+        if metrics.get("status") != "EXTRACTED":
+            return None
+        return {"revenue_cr": metrics.get("revenue_cr"), "profit_cr": metrics.get("pat_cr")}
+
+    current = figures(newest)
+    if current is None:
+        return None
+    filing = filings[newest]
+    return {
+        "quarter_ended": newest.isoformat(),
+        "filed_at": filing["filed"].isoformat() if filing["filed"] else None,
+        "basis": filing["basis"].lower(),
+        "revenue_cr": current["revenue_cr"],
+        "profit_cr": current["profit_cr"],
+        "url": filing["page"],
+        **read_quarter(current, figures(year_ago)),
+    }
+
+
+# ------------------------------------------------------------------ filings, events, news
+def recent_filings(rows: List[Dict[str, Any]], *, today: date, days: int = 30, limit: int = 6) -> List[Dict[str, Any]]:
+    filings, seen = [], set()
+    for row in rows:
+        at = _nse_datetime(row.get("an_dt"))
+        title, detail = str(row.get("desc") or "").strip(), str(row.get("attchmntText") or "").strip()
+        url = str(row.get("attchmntFile") or "")
+        if not at or not title or not 0 <= (today - at.date()).days <= days or not url.startswith("https://"):
+            continue
+        if ROUTINE_FILINGS.search(title) or ROUTINE_FILINGS.search(detail[:160]):
+            continue
+        key = (title.lower(), at.date())
+        if key in seen:
+            continue
+        seen.add(key)
+        detail = re.sub(r"^.{0,90}? has (informed|submitted to) the Exchange (regarding |about |that )?", "", detail, flags=re.IGNORECASE)
+        detail = re.sub(r"\s+", " ", detail).strip(" '\".")
+        titled = re.match(r"^a press release dated .{5,30}?, titled \"?(.+)$", detail, re.IGNORECASE)
+        detail = titled.group(1) if titled else detail
+        if detail.lower() == title.lower():
+            detail = ""
+        if re.match(r"^discl?o?s?ure under reg(ulation)?\.? ?30\b", detail, re.IGNORECASE) and len(detail) < 120:
+            detail = ""
+        if not detail and re.fullmatch(r"(general )?updates?|general|press release|announcement", title, re.IGNORECASE):
+            continue  # nothing to tell the reader
+        filings.append({
+            "title": title,
+            "detail": detail if len(detail) <= 200 else detail[:200].rsplit(" ", 1)[0] + "…",
+            "url": url,
+            "at": at.isoformat(),
+            "flag": classify_flag(f"{title}. {detail}"),
+        })
+    filings.sort(key=lambda item: item["at"], reverse=True)
+    return filings[:limit]
+
+
+def bse_results(entry: Dict[str, Any], *, today: date) -> Optional[Dict[str, Any]]:
+    """Companies that file with BSE. Its summary has no year-ago quarter, so no strong or weak view is given."""
+    code = str(entry["bse_scrip_code"])
+    summary, filings = fetch_bse_summary(code), fetch_bse_result_filings(entry, today=today)
+    if not summary and not filings:
+        return None
+    newest = max(filings, key=lambda item: str(item.get("broadcast_time") or ""), default={})
+    filed = newest.get("broadcast_time")
+    result = {
+        "quarter_ended": None, "filed_at": None, "basis": None, "revenue_cr": None, "profit_cr": None,
+        "url": newest.get("attachment_url") or f"https://www.bseindia.com/stock-share-price/x/y/{code}/", "view": "NO_VIEW",
+        "reason": "The figures could not be read automatically. Open the filing to see them.",
+        "revenue_yoy_pct": None, "profit_yoy_pct": None,
+    }
+    if filed:
+        result["filed_at"] = datetime.fromisoformat(filed).replace(tzinfo=IST, microsecond=0).isoformat()
+    if summary:
+        current, before = summary["current"], summary["previous"]
+        moves = [
+            f"{label} {'up' if change >= 0 else 'down'} {abs(change):.1f}%"
+            for label, change in (("revenue", _change(current["revenue_cr"], before["revenue_cr"])),
+                                  ("profit", _change(current["profit_cr"], before["profit_cr"]))) if change is not None
+        ]
+        text = " and ".join(moves)
+        result.update(
+            quarter_ended=summary["quarter_ended"].isoformat(), **current,
+            reason=(f"{text[:1].upper()}{text[1:]} against the previous quarter. " if text else "")
+            + "BSE's summary has no year-ago quarter to compare with.",
+        )
+    return result
+
+
+def display_name(entry: Dict[str, Any]) -> str:
+    """Prefer a normally-cased spelling over an all-capitals exchange name."""
+    names = [str(entry.get("company_name") or entry["symbol"]), *(entry.get("company_name_aliases") or [])]
+    return short_company_name(next((name for name in names if name.upper() != name), names[0]))
+
+
+def next_event(rows: List[Dict[str, Any]], *, today: date) -> Optional[Dict[str, str]]:
+    upcoming = []
+    for row in rows:
+        when = _nse_datetime(row.get("date"))
+        if when and when.date() >= today:
+            upcoming.append({"on": when.date().isoformat(), "purpose": str(row.get("purpose") or "Board meeting").strip()})
+    return min(upcoming, key=lambda item: item["on"]) if upcoming else None
+
+
+def build_company(
+    entry: Dict[str, Any],
+    *,
+    client: Optional[NseClient],
+    today: date,
+    prices: Dict[str, Dict[str, float]],
+    previous: Optional[Dict[str, Any]],
+    problems: List[str],
+) -> Dict[str, Any]:
+    symbol, exchange = entry["symbol"], entry["exchange"]
+    name = str(entry.get("company_name") or symbol)
+    on_nse = exchange == "NSE"
+    price = prices.get(symbol)  # some companies trade on NSE but file only with BSE
+
+    def part(key: str, label: str, read: Callable[[], Any], empty: Any) -> Any:
+        """One failed source keeps the last good copy instead of blanking the card."""
+        try:
+            return read()
+        except Exception as exc:
+            logger.warning("Website: %s failed for %s (%s).", label, symbol, type(exc).__name__)
+            problems.append(f"{symbol}: {label} could not be refreshed")
+            return (previous or {}).get(key, empty)
+
+    news = part("news", "news", lambda: [
+        {**item, "flag": classify_flag(item["title"], lambda before: mentions_company(before, name, symbol))} for item in fetch_news(name, symbol, today=today)[:6]
+    ], [])
+    record: Dict[str, Any] = {
+        "symbol": symbol,
+        "name": display_name(entry),
+        "exchange": exchange,
+        "price": price["close"] if price else None,
+        "change_pct": _change(price["close"], price["previous"]) if price else None,
+        "results": None,
+        "filings": [],
+        "next_event": None,
+        "news": news,
+        "url": f"{NSE_SITE}/get-quotes/equity?symbol={symbol}" if on_nse
+        else f"https://www.bseindia.com/stock-share-price/x/y/{entry.get('bse_scrip_code')}/",
+    }
+    if on_nse and client:
+        record["results"] = part("results", "results", lambda: latest_results(client, symbol), None)
+        record["filings"] = part("filings", "filings", lambda: recent_filings(client.announcements(symbol), today=today), [])
+        record["next_event"] = part("next_event", "event calendar", lambda: next_event(client.events(symbol), today=today), None)
+    elif not on_nse:
+        record["results"] = part("results", "results", lambda: bse_results(entry, today=today), None)
+        record["filings"] = part("filings", "filings", lambda: recent_filings(
+            fetch_bse_filings(str(entry["bse_scrip_code"]), today=today), today=today), [])
+    elif previous:
+        record.update({key: previous.get(key) for key in ("results", "filings", "next_event")})
+    return record
+
+
+# ------------------------------------------------------------------ whole file
+def build_site(
+    *,
+    ipos: Iterable[Any],
+    watchlist: List[Dict[str, Any]],
+    client: Optional[NseClient],
+    previous: Dict[str, Any],
+    companies: Dict[str, Dict[str, str]],
+    live_subscription: Dict[str, Dict[str, Any]],
+    price_date: Optional[date],
+    prices: Dict[str, Dict[str, float]],
+    problems: Optional[List[str]] = None,
+    now: Optional[datetime] = None,
+) -> Dict[str, Any]:
+    now = now or datetime.now(timezone.utc)
+    problems = list(problems or [])
+    today = now.astimezone(IST).date()
+    records = [
+        record for ipo in ipos
+        if (record := build_ipo(ipo, now=now, live_subscription=live_subscription, prices=prices, companies=companies))
+    ]
+    records.sort(key=lambda item: (item["closes"], item["name"]), reverse=True)
+    old = {item.get("symbol"): item for item in previous.get("watchlist", []) if isinstance(item, dict)}
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        cards = list(pool.map(
+            lambda entry: build_company(
+                entry, client=client, today=today, prices=prices, previous=old.get(entry["symbol"]), problems=problems,
+            ),
+            watchlist,
+        ))
+    return {
+        "schema_version": 1,
+        "generated_at": now.isoformat(timespec="seconds"),
+        "price_date": price_date.isoformat() if price_date else None,
+        "ipos": records,
+        "track_record": track_record(records),
+        "watchlist": cards,
+        "rules": {
+            "apply_min_gain_pct": APPLY_MIN_GAIN_PCT,
+            "apply_min_subscription_times": APPLY_MIN_SUBSCRIPTION_TIMES,
+            "strong_revenue_yoy_pct": STRONG_REVENUE_YOY,
+            "strong_profit_yoy_pct": STRONG_PROFIT_YOY,
+            "weak_profit_yoy_pct": WEAK_PROFIT_YOY,
+        },
+        "problems": sorted(problems),
+    }

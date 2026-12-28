@@ -249,5 +249,11 @@ jobs:
             echo "No sanitized state changes to persist."
           else
             git -C "$STATE_BRANCH_DIR" commit -m "chore(state): persist sanitized IPO run state"
-            git -C "$STATE_BRANCH_DIR" push origin state
+            # The website workflow also writes to this branch (other files), so replay on top of it.
+            for attempt in 1 2 3; do
+              git -C "$STATE_BRANCH_DIR" pull --rebase origin state \
+                && git -C "$STATE_BRANCH_DIR" push origin state && exit 0
+              sleep 5
+            done
+            exit 1
           fi

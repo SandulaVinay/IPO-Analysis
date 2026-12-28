@@ -1,0 +1,107 @@
+name: Website data and watchlist
+
+# Rebuilds state/site.json for the GitHub Pages website and applies watchlist requests.
+# This workflow never sends Telegram, email or WhatsApp messages.
+
+on:
+  schedule:
+    # Every 2 hours from 08:53 to 20:53 IST.
+    - cron: '23 3-15/2 * * *'
+  workflow_run:
+    workflows: ["Automated IPO Discovery & Alert Scheduler"]
+    types: [completed]
+    branches: [main]
+  issues:
+    types: [opened, reopened]
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/website.yml"
+      - "src/website/**"
+      - "src/cli/website.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# A waiting run can be replaced by a newer one. That is safe: every run handles all open requests.
+concurrency:
+  group: website-data
+  cancel-in-progress: false
+
+jobs:
+  website:
+    # Anyone can open an issue on a public repository. Only the owner's requests may start a run.
+    if: >-
+      github.event_name != 'issues' ||
+      (github.event.issue.user.login == github.repository_owner &&
+       startsWith(github.event.issue.title, 'watchlist:'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      APP_ENV: production
+      STATE_DIR: state-branch/state
+      DATABASE_URL: ${{ secrets.DATABASE_URL || 'sqlite+aiosqlite:///./ipo_system.db' }}
+      ENABLE_TELEGRAM: "false"
+      ENABLE_EMAIL: "false"
+      ENABLE_WHATSAPP: "false"
+    steps:
+      - name: Checkout application code
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Checkout public state branch
+        uses: actions/checkout@v7
+        with:
+          ref: state
+          path: state-branch
+          fetch-depth: 20
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Apply watchlist requests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --repo "$GITHUB_REPOSITORY" --state open --author "$GITHUB_REPOSITORY_OWNER" \
+            --limit 50 --json number,title,author > requests.json
+          python -m src.cli.website watchlist requests.json replies.json
+
+      - name: Build website data
+        run: python -m src.cli.website build
+
+      - name: Save to the state branch
+        run: |
+          cd state-branch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/site.json state/symbols.json state/watchlist.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "chore(website): refresh public website data"
+          for attempt in 1 2 3; do
+            git pull --rebase origin state && git push origin state && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: Reply to and close handled requests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          jq -c '.[]' replies.json | while read -r reply; do
+            number=$(jq -r '.number' <<<"$reply")
+            jq -r '.comment' <<<"$reply" | gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body-file -
+            gh issue close "$number" --repo "$GITHUB_REPOSITORY"
+          done

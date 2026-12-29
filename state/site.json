@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:20:36+00:00",
+  "generated_at": "2026-12-29T19:00:07+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1380,52 +1380,6 @@
       "symbol": "JOHNSONCAB.BSE",
       "url": "https://www.bseindia.com/stock-share-price/x/y/545021/",
       "vs_issue_pct": 29.6
-    },
-    {
-      "call": "UNABLE_TO_ASSESS",
-      "closes": "2026-10-30",
-      "exchange": "BSE",
-      "expected_gain_pct": null,
-      "gmp": null,
-      "kind": "SME",
-      "listed_on": "2026-11-04",
-      "name": "Carver Roboweld Limited",
-      "opens": "2026-10-28",
-      "phase": "listed",
-      "price_high": 80.0,
-      "price_low": 76.0,
-      "price_now": 105.1,
-      "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
-      "size_cr": null,
-      "subscription": null,
-      "subscription_both": null,
-      "subscription_on": "BSE",
-      "symbol": "CRL.BSE",
-      "url": "https://www.bseindia.com/stock-share-price/x/y/545015/",
-      "vs_issue_pct": 31.4
-    },
-    {
-      "call": "UNABLE_TO_ASSESS",
-      "closes": "2026-10-30",
-      "exchange": "BSE",
-      "expected_gain_pct": null,
-      "gmp": null,
-      "kind": "SME",
-      "listed_on": "2026-11-04",
-      "name": "Ajwa Projects Limited",
-      "opens": "2026-10-28",
-      "phase": "listed",
-      "price_high": 203.0,
-      "price_low": 203.0,
-      "price_now": 41.19,
-      "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
-      "size_cr": null,
-      "subscription": null,
-      "subscription_both": null,
-      "subscription_on": "BSE",
-      "symbol": "AJWA.BSE",
-      "url": "https://www.bseindia.com/stock-share-price/x/y/545016/",
-      "vs_issue_pct": -79.7
     }
   ],
   "price_date": "2026-12-29",
@@ -1450,9 +1404,9 @@
       "count": 15
     },
     "UNABLE_TO_ASSESS": {
-      "above_issue": 12,
-      "average_pct": -8.1,
-      "count": 31
+      "above_issue": 11,
+      "average_pct": -7.0,
+      "count": 29
     }
   },
   "watchlist": [
@@ -2192,6 +2146,13 @@
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGZ5RUExMGVOcng5amt1bGVmUWJBV21wTTFGMmsyUmJyZVl5a1RnblVRcW1xS0lfeFBCWnVlSWdGalViMHlDcmk3MEtzQ2tldE9Sb0w5MER5VERtUW5wLWQ4SHBIckZpM1NncERZNHJFS2VXQll4cEtJMXI0cm5uQXZYUE1DR01iTHg1UEJwbUlkYXQxNkd3SHR0VWVqVjJKRDA1OXFTNXNtcEhfYUptY3RlQVd6aVpxejdDakgza0w5S3lQMjNrTUdia1Jpc2pvVngzU3VaZFJ3cjEwMzBmOWlxd9IB6gFBVV95cUxON1N5NGU3d2tOZkM3VGJXdUFtNDhZZWdWanZLbk4tYnpmVkt4SEFnTlRKM2JPZHJnSVdkbnVVT0xKV05ubXY0OXRDVWtBOUtkbk9HYWFBdDNpc3FYWGQ5YTJ6ZVN3WWhrVDhiV29vMV9udEtUUlZqckE4b0JqeDFaeXJUWWF2UE9wcnZmMFdkVVF5Umt6LUVqSkozeEhNYXQ0YmxGUFZwVkthcnl0d2xsdVRqbnBlNUl4cEtmTFR6eG0zcHNjcER5cm5NTzlwWDNUUlMxTWpxZUpNYXVNRWFSRURVdk1XaGxaV1E?oc=5"
         },
         {
+          "at": "2026-12-21T09:17:41+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Capitalmind Flexi Cap Fund exits Redington, 3 other stocks; trims stakes in MCX, Divi’s Labs and 3 more in November",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQlpiMnMzb3ZMUVlSVGRKWXl2aUFzamJNQ0NVVGdpSWxRUkg0MC1yMU9HM2l6YV9sLWg1aFNnWm1WMWN0ZlFBOVlqUjdwa01USmM3b3o5NjdZVG80NGt5c3V6QWtFaG03YTdwMkk2RUdEYlpFS2dWSGFsbEV5NzgyaFM1eGw3a1VHN1lKZUluYy1GV2FpWTVQNEJzOGZOa2NuOWRCdzhydEpyWXdNcWEyRGRjU1p2TkZNYm5Ici1sYVkyMVFzRmVaZkVJeHVBLWlZeFQ3a1pKbWpzN2FDQ2pqSFNqVVRucW9NUnNTQVhxdk1URUJPTHBUcUd0N01XcERmLVczVFAxeWk?oc=5"
+        },
+        {
           "at": "2026-12-19T08:00:00+00:00",
           "flag": null,
           "source": "Livemint",
@@ -2204,13 +2165,6 @@
           "source": "Livemint",
           "title": "MCX, Lupin, Eternal shares: Top 3 stocks to buy on 18 Dec; check expected returns, stop loss, target price",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTnpGMGx0VkFxNUkxNGM4ZWN6b1FyUUJvOF9EcFhxVWkxSlRzb1JCXzhoaDVCMEFWVzlpSGVBWjczam9pTnRNRVI1aGF2NUdfM1EyTFQ4UDh2VGkwa2p5Z1lCX2RIS19rZTdoUUJ4UERuSmVBZ2hRNXRmbVE3X1VfT2tJX1dBZnNCMndlRDhGRGEweWQ5R2w5MjE2Q1dOcVZEX0NOcXN0OG5GeWgxTldIMFI0SC0yOEx1SjZfUXh4T0xhNzllaVBIMDJzY2Rna0pJQVcxaUg4X3BYcngtc05jS2dNWVRadzJoLWdFaXl5cUZyQjhVRm1jalI0WG83eEHSAYQCQVVfeXFMUGFRZ0QyTENpcVZLeDVsVEc2UTNEVGV3OHhEWXA2UkRqTkRFc1BVazBMdWQ0eENIQV81cnJ1Z196YXlUUWh6cUFWSGFaYkF5WnFsYkxhZDFULUFzcVBfR2NZdUxEOTZvMFE5bk51d3ltZG10dFRieGFoSmRrbVBlR0tELXBCMWQ4YzhEdWJaVk0zNk9aaHlKVVowazlXU1AwV0tiY0MxdjlRdzhvc0NsXzd5XzR2TDJHVFpVMkUxdWtNUFRXSjZBVmZqNXJNbUdkN1otendoQnZ4czhsX0VCeVFRT2ZMZzhwcjMxemVnUzl6N2laNlFqai04MTdYM2YyYjYtM3o?oc=5"
-        },
-        {
-          "at": "2026-12-18T08:00:00+00:00",
-          "flag": null,
-          "source": "The Economic Times",
-          "title": "Samir Arora-backed Helios Flexi Cap Fund raises stake in RIL, ITC, Eternal, MCX, and 8 others;trims stake",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWGpDb1BBbzFRTlZLUUJWMXBJYlZqRW9NeXAxdTU4N3piMmxYRzZWNW4tT2lMN3BVaTZOaXhKSTM0MzhJZkJzS251TERjT2dpNENac3kxZ19kMnRocVI2bW9DRDE3Sk1QdFQ5eTFTcFJLdVlQTkJROEp1bV94RFAyWWloWEp4RVRIRHFhaDM3akYxOUdhcEhaS0VpYXJyZmlWX0lYTVRIdGhDUmJoc2Z4TVJjdTJzWTg5WDMyNGVXOVhYZ25kNWF1a1A5VWp6TllfNVRCa0NvRTRGOHU1NXVPX1dCMGI3RFUxc3dyQU1KRk9kMnYxQkw5ZEt0SXZzOTdRcmpmM2dOa3BOcFNFVHkyTXVBLWTSAZoCQVVfeXFMT1Rld1FzbFhEcWpTRGd4di0wblNwVmxHbVl0OU9acGY0Y2diTUUzODVadXpMWlZ6NkZ3MXNZQ0Y4aDBsSG53WUdOdzE3eUtiVGl5WFJfRGdOaGxmcXJvakpSSVlpYzBUSklhVUd1SEgxSkRqdTRvaE1GWWR5ZDVCdTJ2WlFhWE10a1MzWVFPa00wZjRYZk5LX09QeW5ZUmpKam5BWXZpeGpKVnJ4ZEp1XzBhUjZ2dUF2NzRyS05yVzRybk1Ca2VNWUJJTHNDNVR2RDlwS1RRR0hfc2VMQ0hxZU15bVlJZHctTnp5cGxUcjVqSURjU2ZBcjUzVGV1QV9Uc2laX2dSS2VSTko1UG1RdUIwS2pUdmRRaGR3?oc=5"
         }
       ],
       "next_event": null,

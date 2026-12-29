@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:42:45+00:00",
+  "generated_at": "2026-12-29T11:22:59+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -15,10 +15,10 @@
       "price_high": 265.0,
       "price_low": 252.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 2.16x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 2.45x of the shares.",
       "size_cr": 300.35,
-      "subscription": 2.16,
-      "subscription_both": 2.91,
+      "subscription": 2.45,
+      "subscription_both": 3.28,
       "subscription_on": "NSE",
       "symbol": "TRANSLINE",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -38,10 +38,10 @@
       "price_high": 57.0,
       "price_low": 52.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 4.00x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 4.50x of the shares.",
       "size_cr": 150.48,
-      "subscription": 4.0,
-      "subscription_both": 5.08,
+      "subscription": 4.5,
+      "subscription_both": 5.69,
       "subscription_on": "NSE",
       "symbol": "SFIL",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -61,10 +61,10 @@
       "price_high": 106.0,
       "price_low": 100.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 0.65x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 0.78x of the shares.",
       "size_cr": 314.67,
-      "subscription": 0.65,
-      "subscription_both": 1.12,
+      "subscription": 0.78,
+      "subscription_both": 1.33,
       "subscription_on": "NSE",
       "symbol": "OSWALCABLE",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -84,9 +84,9 @@
       "price_high": 81.0,
       "price_low": 77.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 144.50x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 179.89x of the shares.",
       "size_cr": 15.11,
-      "subscription": 144.5,
+      "subscription": 179.89,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "CONCEPTIA",
@@ -1965,6 +1965,13 @@
       "name": "Coal India",
       "news": [
         {
+          "at": "2026-12-29T10:00:27+00:00",
+          "flag": null,
+          "source": "Business Standard",
+          "title": "Ashok Leyland, Tata Motors PV, Indus Tower, Coal India hit 52-week lows",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFdYSHlYRENaV1FOQlY0Rkt4WlUxeTNhdkJ1OXJvemo1MzJMY1R1WW91Mm1aaFpyakdIYkRuQWtaX2pQX0pmdmhyWGROWktrMDYzdkhOVVRia1o2M3l6eXdyMW9uXzgtNVVVUjdXOFZzQ3MySGJ6dWhxamZQQXpRbUo3cTk0MU02S2pTRnpGaFhKM1hpanZjZGJBOUI3cHVvaFkzQi1jVVVCamZEMUtLWU9ZUkdDcXh2ZVJUT2J5RE5CZ0NUbmNVb2RMT2NKNTJy0gHWAUFVX3lxTE92TWVFUUtWQ3hWaTBnZzgzTTZSbVlrVkJCSjdUUjZuSHgtbF9UYk1FYk9qTzhqUDFFOEdsSlctMWpqVzh0UDMzZ3Y2c1NjNjdxWmtXa1dsSGJHdjZBX1VBVzk3YkFfaGhKWU1LX3FJOFJwN1RSZC1iSjJiOHJMbnNoemJnUm95OGdWTXljOTB5RGxTc2czMEdSZHMtNDNsR3hNcU4xam93VmVUVk5GbTYzZEJTdkVWeEJ4dXYyRUFFUlYwdUhFTG1QMkxKNmVMSnViQkpJYUE?oc=5"
+        },
+        {
           "at": "2026-12-28T17:52:49+00:00",
           "flag": null,
           "source": "The Economic Times",
@@ -1998,13 +2005,6 @@
           "source": "Livemint",
           "title": "Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?",
           "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPY2cxY0FmWDJDT1AteVpCTjNJM2RPRVdpYmhOWG5CWUdHRTlYcl9aSHVFN0ZXREhQcktINGVJcXBCWndPMjVHQWpOVGxMYzVaTmJtRzB2bDZaWE9pVWZFdnRjSEJvU19WVWJ6VDJyY3ZUSUpJQjgtWVhwX3pmU1dFOU01RWZFc1VUaFpyM19hZ1U0Y1RZYVlHbGktNDN1Q2pNRkwwS2V2ZmlscHplWmVPZVE5X25zR1VxZGtmYUtGTUpIVXV4R3RaWDlmOS1UdDNCTG16elNnTjBpZVJYSEVpTzlDbUJfcEdVRHowaS05Z0l0UWczckNqSnpJcTRvT0p2cXpVVW9OV3kwTDB3UW9lTmlIVmNURzDSAZwCQVVfeXFMTVZIWGZxcUJkUnpUVkd1YU9PSmtIX0l6MlZUZ2Q0ekpJSC1QaUNNakJEMFZYX1JrVjlrc3RwY201dkdzRlJuUDk4cXZFZzRWUk1SMkY4d3dKRnVMQVB1R1ZwQ1RqbUwyeUZEQjhGS3lNcVlwX1pDV00zeG9CVkh0cEd5akVQUzZFTWw4VXhNUmRNUGFOWmlkV1I5Vkt6ZFlTWGMwZTJvdXo0LVJ1Umw2LUc2alNOS0o0RzkycFEtZXJoc2hoTU1FeGJIdzJjN3pGYkMyUjl2NE0zRmVFQy00Qy1TQm5jdEEtT2s2ZW5LM1ppX1haSGVsRGYxM2o2M2ljSGlwM1oteVdoN3JZM1diSUxDcU9Qd3pnWnRaSlU?oc=5"
-        },
-        {
-          "at": "2026-12-24T11:14:33+00:00",
-          "flag": null,
-          "source": "Business Standard",
-          "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSkVUWWhKS29lQ0U5N3otMWZ6ejEtbTBYdjNGRzdvLWY5UlN0cnA1WnVHOWxHZG5KNXZ3TV8yN0JpaGZtVFlUVTRQR2NWcFhTSDRuX0VBdmlJYWNHU3JycW5PLVhwTWItMFcxbGVuSGZ2LVBPRjRWUTZWdm5jcmFzdVRqSzJuVlFiMjVmQmZBWW9KSDZsMFYyNEsxWnJYdXVnVkxCSGliRHNlWkxkdFpSaGxDSkpTX2M4aE95Z0g4aUt4Zmo0SGRwTjFiSnkzd0hza3fSAdcBQVVfeXFMUFVyV0JTOXhDN0pmVUlJdDBWNF96cHBncGRDcmJDd2VLRW11ODY5cWFMYTE5Tml4aUFHNTRaZllFcGVrby14RFhjY2wzTEV1QkRvSE16aGVVSGtIOEgxV3FWM0Q0NVprYlo5YTZNY25WdG9xcXJXYk9jb3Z2NlNCb2ZkNGlqOXJySmtPNGVRU0hadHl3QWp2RkpMRFliQ1ZGdTBwRXExOWw0YW90MlNkNlhmWGRMX0k3a2FGOWtfaUdsb2E1bWZ4TjQtWWhEUGNGTXU2c0E1dlE?oc=5"
         }
       ],
       "next_event": null,
@@ -2424,7 +2424,7 @@
           "flag": null,
           "source": "Moneycontrol.com",
           "title": "Tata Power turns to housing societies, industries to expand battery storage in Mumbai",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTGVWbVhJckd3bHo5RzBDZzhlLTlkcmE1S0RwVVpmbTZGVU8wdHAwRV9UQ0pJNDREdEw3Mnc1Q2Q2QXN2eUlKMXBYRkZFNEZudFNVRHBBamtKNEJta21vVTNBZHVBdEJ3MDhINFM5NjE1TG1kRV9RalhiNXRmMDNkZW43ZTJ1a253VnU1X0hPZl9JZ0ExYWZyUl9XVmRfWlV1ckxHcHl0NU9jVXNheHhvc3dzeG15WXVvTUdGUU1kcHAtTWhUV3RjUTY0cFloWEQtM093dF9ibEJfbEJCWXfSAd4BQVVfeXFMTkxlVm1YSXJHd2x6OUcwQ2c4ZS05ZHJhNUtEcFVaZm02RlVPMHRwMEVfVENKSTQ0RHRMNzJ3NUNkNkFzdnlJSjFwWEZGRTRGbnRTVURwQWprSjRCbWttb1UzQWR1QXRCdzA4SDRTOTYxNUxtZEVfUWpYYjV0ZjAzZGVuN2UydWtud1Z1NV9IT2ZfSWdBMWFmclJfV1ZkX1pVdXJMR3B5dDVPY1VzYXh4b3N3c3hteVl1b01HRlFNZHBwLU1oVFd0Y1E2NHBZaFhELTNPd3RfYmxCX2xCQll3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN2hQbFY4YUxPN29BUS12TVI5RDRfQTJUZk8xSHljaldCbzNLQ1E2cTd0MlFvSjREN2VXUXF5RlhEU3BkNDRzZlFHOWIwc0NaUjAwNzRjZmJ2eU1PcGcxdnV3V09jZVgzcWJYSkhQbXRVNHdzMVloQXYxaTZqZ3F3TzI4anZpeFRkd0ZwTFZBX0U2NjFsbDVFQXZHSzZwNENrRGdybTN1SUZ0MWZJX25uV0t0Rno1U0Y1NVN4QmxGS2RfUVVXTXFra0REcUJxeTNsbEc1RzlCbDfSAd4BQVVfeXFMTkxlVm1YSXJHd2x6OUcwQ2c4ZS05ZHJhNUtEcFVaZm02RlVPMHRwMEVfVENKSTQ0RHRMNzJ3NUNkNkFzdnlJSjFwWEZGRTRGbnRTVURwQWprSjRCbWttb1UzQWR1QXRCdzA4SDRTOTYxNUxtZEVfUWpYYjV0ZjAzZGVuN2UydWtud1Z1NV9IT2ZfSWdBMWFmclJfV1ZkX1pVdXJMR3B5dDVPY1VzYXh4b3N3c3hteVl1b01HRlFNZHBwLU1oVFd0Y1E2NHBZaFhELTNPd3RfYmxCX2xCQll3?oc=5"
         },
         {
           "at": "2026-12-28T14:14:00+00:00",

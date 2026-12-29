@@ -2,7 +2,6 @@
 
 import csv
 import io
-import json
 import re
 import time
 import xml.etree.ElementTree as ET
@@ -14,6 +13,7 @@ from urllib.parse import quote_plus, urlsplit
 import requests
 
 from src.common.logging import logger
+from src.ingestion.bse_ipos import bse_get
 from src.results.monitor import (
     BSE_ATTACHMENT_BASE_URL,
     BSE_RESULTS_API_URL,
@@ -204,20 +204,15 @@ def mentions_company(title: str, company_name: str, symbol: str) -> bool:
 
 
 # ------------------------------------------------------------------ BSE
-def _bse_get(path: str, params: Dict[str, Any]) -> Any:
-    with requests.Session() as session:
-        session.headers.update(bse_api_headers())
-        response = session.get(f"https://api.bseindia.com/BseIndiaAPI/api/{path}/w", params=params, timeout=30)
-        response.raise_for_status()
-        payload = response.json()
-        return json.loads(payload) if isinstance(payload, str) else payload  # some BSE feeds are JSON inside JSON
-
-
 def bse_companies() -> Dict[str, Dict[str, str]]:
     """Active BSE equities by ISIN, the only identifier both exchanges share."""
-    rows = _bse_get("ListofScripData", {"Group": "", "Scripcode": "", "industry": "", "segment": "Equity", "status": "Active"})
+    rows = bse_get("ListofScripData", {"Group": "", "Scripcode": "", "industry": "", "segment": "Equity", "status": "Active"})
     return {
-        row["ISIN_NUMBER"]: {"code": str(row["SCRIP_CD"]), "name": str(row.get("Issuer_Name") or row.get("Scrip_Name") or "")}
+        row["ISIN_NUMBER"]: {
+            "code": str(row["SCRIP_CD"]),
+            "symbol": str(row.get("scrip_id") or "").strip().upper(),
+            "name": re.sub(r"\s+", " ", str(row.get("Issuer_Name") or row.get("Scrip_Name") or "")).strip(),
+        }
         for row in rows if row.get("ISIN_NUMBER") and re.fullmatch(r"\d{6}", str(row.get("SCRIP_CD")))
     }
 
@@ -247,13 +242,13 @@ def parse_bse_summary(payload: Dict[str, Any]) -> Optional[Dict[str, Any]]:
 
 
 def fetch_bse_summary(code: str) -> Optional[Dict[str, Any]]:
-    payload = _bse_get("TabResults_PAR", {"scripcode": code, "tabtype": "RESULTS"})
+    payload = bse_get("TabResults_PAR", {"scripcode": code, "tabtype": "RESULTS"})
     return parse_bse_summary(payload) if isinstance(payload, dict) else None
 
 
 def fetch_bse_filings(code: str, *, today: date, days: int = 30) -> List[Dict[str, Any]]:
     """BSE announcements in the shape of NSE's feed, so both go through the same filter."""
-    payload = _bse_get("AnnSubCategoryGetData", {
+    payload = bse_get("AnnSubCategoryGetData", {
         "pageno": 1, "strCat": "-1", "strPrevDate": f"{today - timedelta(days=days):%Y%m%d}", "strScrip": code,
         "strSearch": "P", "strToDate": f"{today:%Y%m%d}", "strType": "C", "subcategory": "-1",
     })

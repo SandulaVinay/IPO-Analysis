@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:24:44+00:00",
+  "generated_at": "2026-12-29T09:42:45+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -15,10 +15,10 @@
       "price_high": 265.0,
       "price_low": 252.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 1.30x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 2.16x of the shares.",
       "size_cr": 300.35,
-      "subscription": 1.3,
-      "subscription_both": 1.63,
+      "subscription": 2.16,
+      "subscription_both": 2.91,
       "subscription_on": "NSE",
       "symbol": "TRANSLINE",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -38,10 +38,10 @@
       "price_high": 57.0,
       "price_low": 52.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 2.35x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 4.00x of the shares.",
       "size_cr": 150.48,
-      "subscription": 2.35,
-      "subscription_both": 2.82,
+      "subscription": 4.0,
+      "subscription_both": 5.08,
       "subscription_on": "NSE",
       "symbol": "SFIL",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -61,10 +61,10 @@
       "price_high": 106.0,
       "price_low": 100.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 0.24x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 0.65x of the shares.",
       "size_cr": 314.67,
-      "subscription": 0.24,
-      "subscription_both": 0.42,
+      "subscription": 0.65,
+      "subscription_both": 1.12,
       "subscription_on": "NSE",
       "symbol": "OSWALCABLE",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -84,9 +84,9 @@
       "price_high": 81.0,
       "price_low": 77.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 34.46x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 144.50x of the shares.",
       "size_cr": 15.11,
-      "subscription": 34.46,
+      "subscription": 144.5,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "CONCEPTIA",
@@ -1620,6 +1620,13 @@
       "name": "Tata Consultancy Services",
       "news": [
         {
+          "at": "2026-12-29T03:31:44+00:00",
+          "flag": null,
+          "source": "Moneycontrol.com",
+          "title": "Tata Group's market cap falls Rs 3 lakh crore in 2026; TCS accounts for 88% of decline",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQTgzdWttSUtWSmhmS191eER3Z0N0OEQ4b2g0RW1YY0g3aW5vTlZUdmM5Q3pSd1JvaVN2SmJxUFBVZnkwemNBRUlYOXppaktiMHoxNVdYUTZNN19OZnhXdlE1TUpCT3FhTTVxU09pQWJ4Wmx1YnZTUHdrVHBraWFhV2FrbzUyWVlxd0lXTm9LT1B6UUZIUVctYVo4aHZZQVNRalExWUhZLWV4Z3UtR3RweUZWS0tnckttUmxaQmluY3RNQWxIYUJVb1JydG8xTk9EX292ckdJVWhKMnRWTGktZk9sRdIB6AFBVV95cUxPVzRYTWJnWEhFeFlVMjJQNnFpZnpRaFJtNV84S084T1cwR2lkYWtpS3lUZi1paWlGemctZTBYcVF1QVZEa1pNaUUxMkRSX3VveHVFT3hQM1NBTUdUbkhDbEtPdkUzU3J2LUpqcW9HUkQ1ZVB3bXlha19HQXVjMFU5YmxFdE5JeW9RRXNmOUhSVzRGU25GVDA0ZFZlUlVoeVJOMFcxODRaVmdROWlWOTROREEwT0g3UU9tNXdONy1sdk50YWhuZE1hVVJpRFVMTzh1YXJtdkZKMEt0WjZCNy1wVENpQ1dsdHJ4?oc=5"
+        },
+        {
           "at": "2026-12-29T01:32:14+00:00",
           "flag": null,
           "source": "NDTV Profit",
@@ -1653,13 +1660,6 @@
           "source": "The Financial Express",
           "title": "H-1B approvals jump 702% for Infosys, 84% for TCS in FY26: Why it may not mean more hiring",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV1pBd0lpMWpUZHRmZFpFQmhrZUVXNTdodVU0X29jWTgtbnFqbGhfdE5ZcV9xSmZMNEF4M256aVptS0plVHR0dVdRZjhmcjRWUlVZUUZyaUNMaGZpdFowQzZYY0I3OUJpVVBCdnZIYXUwZ1BSVDRPWC1TUFZUNElUTDF2d1RsT3BnSHE3bFFWZHpMNGdxcWNRZHFRMHRjTjlPLTJJTWNzbmZyQzV5UGpVNmFwV2NSRUtKVVUyZDRWWmZCRlptaUZjRG55cE5xNk50NFdicjlCNXBzd9IB4AFBVV95cUxQY1lud1NNanZsWDBlSGlnRTBMby1yWnJ0VVhjTUFvVHlndGVKWXN5aFdwb0Z1eFY2Qmg4M29tbzJsaHcwRDVGMV9nbVZFaTUxZ1ZyQzk5QndtdlRDaHJsWndvNURGd1g4UDYyOF92N0xFUXk1clQ0dGNDVFRWWUZlOUdPU3dIbFNHeUxLVG84NDEwQlcyM1I4aFhvSHlycGk4V0VobGxYN3ZrcFZfUXoyMGdlS2llWWxOQWRfY1drT000T1JCSUJhdlkzRUhUN29zbURMMHBoU2tib2RDVXlfeg?oc=5"
-        },
-        {
-          "at": "2026-12-26T09:42:53+00:00",
-          "flag": null,
-          "source": "The Economic Times",
-          "title": "She could not even clear TCS aptitude round but today works in NVIDIA after facing years and years of reje",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNemdvbjF3M3o2TjZWMzlDd2tWMVhMdW55RlhXb29SY1ZPZ194UnJWOHJvT2RyUzFZU0lwSG4xQXlUOF9yMDY2WXlEMFJmQ3VMOWtkMTEtU2NQdW13ZU1iSFNlVTlBQ2RlN1ZtNEdYcm5VcVBkNC1NRTdkSHY5YXVVZEs1a2EyNUkybk1TUGZUVFQ1OFRXcXFHUkMxRTlPNHYwT28xSVFObXhySzY0c2F6cjd2cDRzbHBzb19CWGRDZnMxYUM2UG5pNHJGRGNXQVNiaGo1WlNxN1JEWU9iendlUF90dFRFamJtWWJ1UDdKNDZlR3FaS096Qk5PV0xyWGtnMXAwT3dJcEoxSVYxNURWUTVERS1DaFQ5RFHSAZ8CQVVfeXFMTmhhQXJ5am9mcm9kVFBwaGx1YmtwUERXZUdGQ24wQzFBa1RtdDRjRUw1QzJfRUlFT3l1RTZhZEpKbHMwbDJJY2M4Ny1lSzlkTFliM3h4d000NDBoM0RNeGZUMUFWblhHRUppQW10TjdzTWJDc1p5dUNuOEU1VEhveTY4bVJBZERXVXNJMGxxZFBrU0lrNExIUE1ocERHQXJyUzZjckFIY3dGT0pBSzd4am9XNnJhYnAyRGltUEV4NGRiSUhQMzNCQWVLUGpPTl9zMGNqUGxncnBNVkNDQi1MUlc1dFVXMTluSzZQWVBfX3pNUl9hQTk5WnlBZGRMQmlkT3QzSklYdEUyLVV1aGRSNEJLUEtFMXE1bzFvRV9XVkk?oc=5"
         }
       ],
       "next_event": {
@@ -1889,13 +1889,6 @@
           "source": "NDTV Profit",
           "title": "Can India's Private Firms Win The Ammunition Export Race? Balu Forge Director Weighs In | Interview",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkRTM01la2xpdGR3NVFfQkVQa2RhOEpoUTdZS1Q1UEdqdlVuMF9KRFdPNDVRMGpBRHdfMlZwTWkwSmx0Vl9jZV8zdzFuNlk0V0lDLWczal9ENU9aQ0ZPV1N2OEREczIxR0tnTTl6WVNIMWhUdmJEMXNfMkNFR2IzQmNNRHVjZ0trZ19xQWFnalZDZ0xyUmlKTkNIby1JUTRDRGJjdEN0dkt5MGRwNFFHSTZWT1VBOVh2dm9aS0hya1RWRVdnSElkLVV30gHSAUFVX3lxTFBmVkdjeVhTVkVkV0ZqOThKX2xsYTdfTnZmQlBGMlFCdDlNUURyM1pHbzJReGlMM0kwUDNMMUZTSndOYW1vbEJDZGRNdzFHVmRaYW1STGM2dUJpSHVhMG5DVTFaMzIyRHBpUEExaF9DQnZPMFpBU05xTmlnYWpGRHRXRkdFa0ZjWjJBMVdqVlJhSW5JQ2VQZVV6Z3dpa1REd0ZmdXZFdXBhM2FGTUt6WEdyeHVZY2czR3I1b1lzY002U0VoS1B4aXppcUl2QldWWmlWdw?oc=5"
-        },
-        {
-          "at": "2026-12-15T08:00:00+00:00",
-          "flag": null,
-          "source": "Business Standard",
-          "title": "NAM-India, Balu Forge among top 3 stock ideas by Anand James this week",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWkNQMFFQaGN1TnFwbW1rWEpGeXJiN1EwU2VGQ0FqVklPdUJ6d3BTalJKUVNBWFdMS0tEVF9ydkJTU3YyekNLSWtrRTNMRVdoNVc0eklaOWdRZW1YZVkyMXl4aTV0cXlSdXFTYmNTQnRYY0FsSWdZWnVTOE5Nai1fRG5ZSzBscWY5SjhQR0xYNmN0R2Nic0NHV0tWVExIdFFybzhLWV9YUlZLZTBrUm5kRGRmSnVYdi1sN0hkNVJ0bmtUeFg4MVRkd180TXpIV3BRUFpaaHh4UXc5aGxZLVNjYjlIRXnSAeoBQVVfeXFMUGRhWDUyd3R4US1WcVdveXFyOVpJT3VYWTlSV0lOUzFqS0JiQzlxV0pkbkhZRFRheGtETjMwVDZMU2taUjVVQkJnX2hPWGJVS1NxcWpMS1oyRnlsSVp3MmdJdmJCc0RIQWV2ZzJwUUI3cmVHQkNQazQ3R2xZNWd4QkNPX2JNMTJBdnRnNDVKU2xQUG9mb1hSZURLUjFXQmd3U0RkYnVNSGxseWdKWFlZRU1qc0RwcF9fQ1ZGNmN3cnlQa0NIUmszX0VWOWlYczlTMmI2RFl3bHd2MEpMcXJ0MTB6Q2p5Nloyc0JB?oc=5"
         }
       ],
       "next_event": null,
@@ -1972,6 +1965,13 @@
       "name": "Coal India",
       "news": [
         {
+          "at": "2026-12-28T17:52:49+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Coal India misses sales target by 3.4 million tonnes between April-July 2013",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZDRWaEc4WDlqbUJrRzB5eS1MVDFyZmVrOFZJdjZ3MEpRN1hUMjREWnphVy1vMzhlSkhHem9IZm1FVlRtS3JCOHppV0hpT0MxZm9sSlBrWGg4aFFST0pYRnAtLWI5R29jYmhfS0JaWnlCc01jMDQtSlIyb1g1VTN1Qy10dkp1WExTUmN4eUlpdWswZ2NlMUk1blo5a3FTNTE2aFFZMnVCLUNiYU5RcTBVc2liMGppNV9SVFhQaDNpOE5neDV6RzJ6aGNuUlA0bC05R21ESWJzN2lObDRvaWItRno0Z3ZsTk9DZnRjQ1VyTmI2WG8zUUhYMA?oc=5"
+        },
+        {
           "at": "2026-12-27T17:55:46+00:00",
           "flag": null,
           "source": "Business Standard",
@@ -2005,13 +2005,6 @@
           "source": "Business Standard",
           "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSkVUWWhKS29lQ0U5N3otMWZ6ejEtbTBYdjNGRzdvLWY5UlN0cnA1WnVHOWxHZG5KNXZ3TV8yN0JpaGZtVFlUVTRQR2NWcFhTSDRuX0VBdmlJYWNHU3JycW5PLVhwTWItMFcxbGVuSGZ2LVBPRjRWUTZWdm5jcmFzdVRqSzJuVlFiMjVmQmZBWW9KSDZsMFYyNEsxWnJYdXVnVkxCSGliRHNlWkxkdFpSaGxDSkpTX2M4aE95Z0g4aUt4Zmo0SGRwTjFiSnkzd0hza3fSAdcBQVVfeXFMUFVyV0JTOXhDN0pmVUlJdDBWNF96cHBncGRDcmJDd2VLRW11ODY5cWFMYTE5Tml4aUFHNTRaZllFcGVrby14RFhjY2wzTEV1QkRvSE16aGVVSGtIOEgxV3FWM0Q0NVprYlo5YTZNY25WdG9xcXJXYk9jb3Z2NlNCb2ZkNGlqOXJySmtPNGVRU0hadHl3QWp2RkpMRFliQ1ZGdTBwRXExOWw0YW90MlNkNlhmWGRMX0k3a2FGOWtfaUdsb2E1bWZ4TjQtWWhEUGNGTXU2c0E1dlE?oc=5"
-        },
-        {
-          "at": "2026-12-24T08:00:00+00:00",
-          "flag": null,
-          "source": "Livemint",
-          "title": "Coal India Q4 Results 2026 - Find Coal India Q4 Earnings Result | COALINDIA Q4 results",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOemtCOERLVUIxcU5hNlpLSG90MW5yTjdjT1pOa3V6b0lWM2JUZlMtYzNTVDBiTTRfRXNaY3ZqM2NfWDU1TzFQcTh5X2FSNE5qamxsV2J6Yk10LS02Y1BIam8tNWhGMEpiNF9qcnVIY1hSLVU3TDRSV1k1SnZrTEpwNQ?oc=5"
         }
       ],
       "next_event": null,
@@ -2250,11 +2243,32 @@
       "name": "Ola Electric Mobility",
       "news": [
         {
-          "at": "2026-12-28T14:46:29+00:00",
+          "at": "2026-12-29T04:59:39+00:00",
           "flag": null,
-          "source": "The Economic Times",
-          "title": "Tata Motors, Ola Electric, Meesho, 4 other stocks to enter NSE's F&O segment from Jan 27",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSEEyUFJtbXpGTDJyMWxXMUNBSXkyTlhMZWNmbWdHRm1LX3VjR2pzWUxWTWlyY1BDb0syZHBBTHIzd3RrcjJkRWc1QTU2MWZPZVdSdV9TaGttcnZveHZYVEtQVE5BQXl4Smpxcmo1UGZYN3pzVmFKZjdlbC1qRlJxYTZ5RVplMVdpOGVXZTdYdng3MWJkcmdSV1JTa1JpX1dyNUtMU1pEX2FwT2Z2MC0wb0prbWZzRHZCT0cxelNtOXR6M3paRDBvbDdPc1RPdU1rT0NwWkN1UEUtVXRUX3JMN0RrNVFKM05nRnZSU2hn0gHzAUFVX3lxTE0xYWs3anhFZ0Y0cXJIeXU5Um82TTB3MG1NbmZ3MV9DbzFkT2tJUFBNemQ3UEwyUm83dTctNVUya3Jac2FBLWxCbUVzOVJrdjR2M3p5Y0haUTVDc1RzN3QyVVBJWFQ5ODJUVDU3SVNaNFBSQWVBMDQxY3RSSlVpSURZZ3o5VXhKdHpMRFNwS3ZUWVZHUDgtaENwbHExSkdqZENDUHJ2UmlJN0E1UmJ4ZktYSkVCdmwtNzRrcDB3dmRHYlh3V0EtWm51anVneXc4QTllQV9YV2stNF9aYUc4cGU5SXhNTWlBWF9ScHIwdjhhcG9SMA?oc=5"
+          "source": "Livemint",
+          "title": "Ola Electric Mobility shares jump over 8% on F&O inclusion: What changes for investors? Technical levels to watch",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOU1l6QjN1NTE2R0tLbTRLc29DRHJ1MWFNb2dZSjR5d3p6NTFVZ0FLd2Y4bWtIS1J1OEpGaGVtODBuamRTU1hDYkNGeC0tSk9jWXlkNk52clR4YTRFdzFUZjFvSU9YNkpfQUdCemQ0SzhhY3VQSzFCWUpWTUdjclNrdmJPaHpqZmJENU1tc1N0RkJsRDZiQVE2cmFLckJ4YzM3dkNlNVcxRFF6RmhxRjM2YlVXN1JlWHFBbHFrR1V1YVYyZFNSMnkyNHptU1NxRW0wQ21idGJ0OHVacFZPOFhIN3ZYVjdYVHBQWV9PbEN5Mm5uZ1JqQU02SlZadUoyTFVNR3pTOFJQVUhCLWlx0gGSAkFVX3lxTE5Ucm91VTdsVl96TURkaTR3WGZQdEpXYnBuMnNyODctdmNQWi12ZkZOUHBJRXRQbTNTWFBTQlVIRlVxNDk5aE1uNEdWSDBhY2c3dDdwSWtTTlk4QUpkTkg4enVaYjA1Y0tLcC01U0JyX2VUQk5qUUhzaVR4SlUyeFNCSXJiWjZmck5zS1JOLUd2OHFuZHBJaE54QTJQN0hZR2xWSXk1dXZwdHI2Q1FUSllsWXFfcVZudFVISjNEMG0tTFQwWk9YcUlGN29ET19ZZTg1ajlRV21uY3pxSEdoNnpnamtSY2RwbDdCWjNzcnFLU1l0bk9oTVhxellPV0lsczFNaWhEWEpfMGV1dHRjb3gxVFE?oc=5"
+        },
+        {
+          "at": "2026-12-29T04:41:57+00:00",
+          "flag": null,
+          "source": "Business Today",
+          "title": "Ola Electric, Meesho, Welspun Corp, TMCV to enter F&O segment; stocks rally up to 190% in 2026",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMVNxTHhNOEhzZWxzcE9TU1RTd0diZXdBN0RRN25oVnBPWjRmMlZUSEh5bFpWaVRKaFZyM0puU1RRZS10b0VGYVQ2QkxtVHFOc200WmFYWnc4TzAxZEZuYlY5X3IwMlZGeE9wU0xkUTVHb3FvR0xjemxfNFV3TFppZHB1S2g2ZlhzblZjMHVZclcybWpObGtERTY0Ukxoamx2ZDZjbUJfYVNCNVkxbGtIWEtNcXFsc2Q5X1JmYWpvNkhHUlFDRk4xWFltU1NFMnpEV2FzMG9PQlJ5OS0zd1dNMzdUREtCNFBSWUZnOHhtdVR3dzdreElVMg?oc=5"
+        },
+        {
+          "at": "2026-12-29T04:13:50+00:00",
+          "flag": null,
+          "source": "CNBC TV18",
+          "title": "Ola Electric shares are down 80% from their peak - Here's what gave the stock a boost on Tuesday",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcUc4c0lEbVBHTERwVmVJbkdxalRoRTFSWlBvTkhLUHlEOGlfQzJiN2xuQ3RGbk5RVGp4ZUF0N1o5UGo2YmoyMzdrSmpOblRDNHZZZ1pPTm9xRmFudHFQYlN1YXVRTWg4VC1lazczQ1RrREViUWRGZVRpNzZ2eTZSejFhczNBRHM2ZEs5YkpIRXMyMFpHQzdwd1JfZng2bkRNUV9xWXlocktUbFNLZkttWm1sTUZsdTR0eE85S0pjd3pIOUFLX2x1bEdybXFINmtNbmliNlU1NUROVnVGUTVibVZxWG0zcVhWb2RKZ0VNZ9IB9AFBVV95cUxOOTNSeF9GS0N4Tk5iVVltS3l5QUZCQ1M5amlja1NyeGF5aTlnRVFVeWdnTVVhNU5yeFcyczVTbE11RmhoQ2VLVXBBcDBWT0NMOGpkMDNFZkZTNDI4YUFGSXkwOWZPalRiSDAyTVZRQzhhb0dsTnc2eTdwSkxSamJ4WHAzTENqZGluNG9fbkNibnUzZGxqaVFHMTJxMnFEeUhfSlJOcXF0ZDNrMlVKR1hPay11aXN0SmZUVEZkbjVTTGRIN2xLXzlXM1RGWHM3bkFITnB5eHhBa3Zkck1wTlJfa2tfQmFVaUJwWWFMQm0tbWVBT3hj?oc=5"
+        },
+        {
+          "at": "2026-12-28T13:46:26+00:00",
+          "flag": null,
+          "source": "NDTV Profit",
+          "title": "Meesho, Ola Electric Among Seven Stocks To Enter NSE F&O From Jan 27. Check Full List",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0dGWXZJeXhIc0E1M1FiUXZqTWFVOHROUUhGQkxFMVBNRFAxTUV2Z1pBOXk0YjJxRWZEdTBwckRZbUpUZUJFTS1rQklCMGR6N085aVNCd2NEU1JzZTVCQmoyczZRRHEtMVFZdnZ1SWcxZ3pmRGxIQTFyNUlfSGJTejRRRXkwMlZhT21kV25MaUxDd1p5VXlseFpyc0tqU3ZyalR1U2dlNXpYbzlGbXR0OGItNEw2aUh0dnZ4ekVRYlJrTE5CcnfSAc4BQVVfeXFMTlE3QmlKMm85U1o5Y0tpOTVOY2hZc1lQMEVJdi1UQ2N4X1dVUkhLUEUwek16ZmR5QTJrQzNsWnJJVmc3YTJRLVNid1pJN05oa0kySkVLb1FQaHFGUVp5THIzaXpHR29wQVByTkVjckpRcHJWVnhGM3VMV2tac0I3eGxXcXc5ZFJsM3BIUVFFY3VCRmtVelFRaXVmX2tmOGVfOHlPUUFRUHhPTGFwaDFpd29ybmc5RDBINEFzNFRUMFFrV3dlYkZBWUNCNGVEV2c?oc=5"
         },
         {
           "at": "2026-12-28T01:46:20+00:00",
@@ -2269,27 +2283,6 @@
           "source": "The Times of India",
           "title": "Scooter marked delivered but never received: Odisha Consumer Commission orders Ola Electric to pay Rs 50,",
           "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOelludVZwS1BaLVRrOXowZFF0ZWM3c0NEcFZPVXdZWGlJNXBrNTlIVkc5aWxldzVPSVNTd1R0clBBaEV2LVR2d3UxV2pxTnZQXzg5WjZ2RDZyUEhBQ24yZmx0SUluUnpPcUhwVjRod3RSdDFVanJ1aDhzOTIyWjhvNV92Yldha3Q5amhkVkZqTWFFOXI5eDhfTjl6V2ktN0RSZnV1cWpZeEdaRVJEMmNMTXhvaFlibVd1N3hQVEJLcWZ5ek11VEpCM0I2R21iUVI0QUN5X19XWndSRExXMHRmdi1FeTFkaWdBQmpFWWZLRVZLZjc1MXVYMEU2dzlxeW1yRy12RlNOZHRRUXZ5VVdQYTJlcG1MZWoyNUVwOGNzQWdzZFhhTWVpTHJzcG1VNXN4Z2FiM2hjTWtPdEdOMHNzU3JRZWpHRVd1YVVFQzkxXzJZbFdIQU5jNk1IdXNGNVJLeWpUclRHX0RCdUU4ZmZ2bFBnSzNhUEE3dVJWSWpVRHpwUkxWd0FVOTZ1cnhjaEVWVGpxaFZyWkY3SEE2UDZDMEhLVzIySDlmbHc3aFJRQ1k3cDDSAbgDQVVfeXFMTWJWZU44d2FmdkZmVkcxbkNuaUI5VEFMN0JvMDlqUTYyYzBvR1I5alAtcHdLbC01M0hONmFiT2pidHN0VGxyYmlfX2RnVlBoNlg0MkJINXhaelhkT3kzeUhOUE1yUnZiNEQ0STVhaG5feXNOOHZja1RvSFhJallCYVdhQnFJNDNMUG0wT0FtRzBiR1pBek1XRGZIV2Q3VDFHcTZ2UHRsVlMteDFNWlY3eVFhbXFRckdiTXdGZzN2LXczMG9iZnB4dVFLVWowaFZTNmQyN3VmcVdYbTRkS1AxWHZmdk8yNTVKYTdJZjBubjQwQnNWMXNxMWJLY3pvU0pKNE1uOVpiSGxNLXZxclhGbnlkT1FjRFBNdWVGOUhUMEpyQlI5ekZVWlJVaTc4bkVlNkNwaFotbzh3M0w5Zko4RWFfS3BRb09MQjZTSUJRRHBaWnoyM0NmYlVpVnRRZUFkV2UwRUsxXzJRYTRWWC15MFJDZVJDZjhSYVNXM2xFQ2RmaXotUXhPOW5BNlZtUmlIYW9sZVRMNmgwZUNRVzU3RkotYlBoV09Wcm9SQlNZZEJfbUVlbTJmR04?oc=5"
-        },
-        {
-          "at": "2026-12-21T23:50:00+00:00",
-          "flag": null,
-          "source": "The Financial Express",
-          "title": "Ratan Tata once backed this smallcap’s EV arm. It overtook Ola Electric in November",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaFVmaEtkMElrYjhYUjNxSHNMdTdtbVdfcGpud2ZwakowQm9yMFNBY2dMc3ozMElFX1VVREhneFJxLTlGTzg4QzVCS0YxNDJkSGVNcmk4d2NYamd2cWdpRWc4QW1mZ04xazgxc3FpSmVaNXJQaE93Y2lWRmtyTEQ4YmJaRGZpUHlkTThOT2hicURrNC1abE5uT1RIc0lUNGwxaGY1c2ZOTUJjejNiQ0RSdloxSXJkS3RHRzQxZHN1S0lCWUpsNXVkXzE1XzFBUkwtYUFDTDRyT3ltSHRxZnfSAeQBQVVfeXFMTk9OcmYyRWJVYVJkWWlDV0NvR0I4enVYbGZPNzZ4TFA1UW40NUo4RmlnUjJCWjVPSkx6b3VNZ0laNVdrcFloVDUxNmtLQkRtMzVfZkdpNkdBTW81UllGNmtGS0pJeW5sNWEtdTFhRE9oVGdGQ0J5YnRDa3NLNkh0bWRqbnhTQ29lUk9KNy1sSFpfY29jX2trNUU2N2R6emFUTGJhN1U4cG8zUjUtajJ5WGgzVGV0a3ZmWE5RSEVqNjdXN0VJMDNuNVAxT0tZdFkzSUhFMWptVkthOUpyNnliRC1WZm9B?oc=5"
-        },
-        {
-          "at": "2026-12-18T08:00:00+00:00",
-          "flag": null,
-          "source": "Moneycontrol.com",
-          "title": "Ola Electric shares fall 4% as Moody’s cuts ANI Technologies rating to lowest after $66 million loan...",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRVdqZE1famhBd21WU21jTW9xRTRXaW5TYXExbGZCM2dxLUFKMGRPN2ZISXMwbTVadlg0TzZkMlowVzVjSC1ROUxHRzhENGFTRmt6VUNBUWYyajNBMElYWkNtbHlQTElfQWJBRl9vckdLVjBBVHFoZlJrUU5TRDhZVi16SElZZnVEekN6LWdoZWcwTXhTV2szanl3T1A0WGVsaThFUTA4N3lkMGZjSnFvM3I2ZktmLV9BQnZONWV3NTVPeGNIbE92UTdiamNfMThJeURZc2hCbjRMYm1oQlRGUE5NUlhDb3ZDT3FuSmVhdm5nSkt5UWdyamYySWZlcWRtLXlxdmlCUHNBNF9JTFdqSHotSm9hQ0XSAZwCQVVfeXFMTmNjNUtVdE0zalIyNnR2U21RZ0ZKb1FjekNja3NONGFHaVVIUnJFc18tclhody1aYThVN3M4WXd6ZEVvNHhXVE13YV9rLUlpdGJvU2xPQnhWd3ZnY0xtR2dTXzhUaHJkaVVMRGk2Sjc3dDJJM3MxWV9rOVNoTXp6ZkFhSVRBMzRWaC1XVXJSQzRhOTVlT0NkMHMtOHJrVVpxREFGTnBaRWRpcVdyXzdVU0JFTVBTeURXTkhWcGlqbUlVNlFwRG9BdTcyNXFzbU9za3FyTnphTWVWb0xlZTNxR0I1WEhNWFFZZUtEWElHSWhaS0lHd2Q5M1lpMGdnY3h3NVF6Z0JhNUE4SERiMnlqS0hpOWhXcTNBS0lDSXE?oc=5"
-        },
-        {
-          "at": "2026-12-18T08:00:00+00:00",
-          "flag": null,
-          "source": "ET Auto",
-          "title": "Ola Electric’s comeback strategy shifts to cost control, scale and wider distribution",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeHNXRHJraHdSUkNQeFQyM2pibTlzeVF5ZWNsWTR5Q2FmNS1WOVRmODlMWlgwdVNreDdzd3A3TTJjYXZtak4zNVJ3eG15YThwellFVmJ0TFlrQTZDX2tHN3FURml5MlgyTzJCV1BWbVdUdmhRaG9ySVlVbTJSeW5GSDk3YzRuRDN0S2sxSk8zN1lJMjRIYVRwOU1rZjVSU29mWE5xeFhxa3NsR2V5TzRSSjVkZWw4SGJIbW1qemVkTzZNYl9vM1JpTWhVdVpSTkVfTUJTMEZ6bS05Y3N2Z2xJWDd6SEZIZkxC0gHuAUFVX3lxTE5XaGEybjhReUVZdWU2ZXE4bThOZk4wSnFpUkZSNTdmRkxxMElpdFVLb3NMbzRfOGdySzRaTm5FZUhFNWVfUkNteFFlTURxaEJPMTVOQm9GSDQ3R3NxSEtCSUJhVGdXMl9LVTNEZ1c3c3l6a0I3ZFNyblNRZW05bTBtXzZ2NnN3b1o3UzBHNHRmM3pGTnhaRjY2a0VKZzRyOTMxcU16UEh3cXhFT1BHcVIyQzlYc0p0UUw4b0dDMjFXQ0gzYjRIV0dlOHRab2lzMWZLWDhPUVBiZ3FWenRUS2dMekhTMVBVekJ2RDAzTFE?oc=5"
         }
       ],
       "next_event": null,
@@ -2331,6 +2324,13 @@
       ],
       "name": "PG Electroplast",
       "news": [
+        {
+          "at": "2026-12-29T03:12:50+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "PG Electroplast - Positive Breakout: These 4 stocks closed above their 200-DMAs",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRDRvNEF6Q29oYTFCckFhSEVYUzdLU2NtQVVHdVA2NWdjYzdoMFdPXzdieGFpR2Z1eFBKNmhOT2xScm03UG1ibjJtS0ZCNzYwbG5qQXoyUE1ZTzBtV2N4dVFwLUVEVldoYjAwc0p4WjlVOXJBcDFua3VwZTg5OW1veUgxSUV6b2lBVzV2Z290OU9WNFdFNzItb0FJdlp2VTFnODJRWHUyVXJWNEdzbXl5NkN1V0NrQzVyNGVET0dLeHNoQlpWNDE5aWc1N243eTg2M1VScmhpZ1NxbHFYdEhDNWZR?oc=5"
+        },
         {
           "at": "2026-12-26T12:08:10+00:00",
           "flag": null,
@@ -2413,6 +2413,20 @@
       "name": "Tata Power Company",
       "news": [
         {
+          "at": "2026-12-29T06:31:00+00:00",
+          "flag": null,
+          "source": "ET Auto",
+          "title": "Public EV chargers need 12-13% utilisation to turn profitable: Tata Power CEO",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORVF5R1RXMGpxcWRhQnRyQXBEaUFLWEw4UkI5aEdlMTFxMXdCVzM2b3JRU0NDRmtKbkQ0RllwY3BfSWh4bWp5MTUyRlhnLVlUTmpKcXJOTjZ1VlBKaFoweTVCbjdkZTZwMF9COV9mak5oUnlDcmYxNTlIMXcwSDB6LXBiaXlXeWZvT1d1OXBGUXh6dXpoZzl1VGctOTRISnItckMyOFFUcHFpa1ZXU2N5bXVnV1hNUXo5dmtZWm9uelB6SW82WmNFUHJHakRyWlRyTVlwbnQxWFfSAd4BQVVfeXFMTmZKaXFuY21HWDM2X1ctZmpxSjZlenI2QldtdGZnTVBSc080aXhMSjN5d3lEUDV4dEFtMUFCX3MzcDRoZ0ItcVFCdy1tcW1FY25NbTNZckpZQnYxZXlJVkUyQWFtR1JGNzNjLXZjSTJPYllOWFh5VUV5VkRKNjB2OW00eGdwSXRSRWFpbHRJRENITFdBMmYtUWpULW1NcWs2MEtUVEJQZGdIR1hRSTR6M0FqUzNLc3BqdEczODNpaEUwQ3VfMGYzTHJfSmtjOUh6SzBDZWZseG13MVVIWU5B?oc=5"
+        },
+        {
+          "at": "2026-12-29T06:08:08+00:00",
+          "flag": null,
+          "source": "Moneycontrol.com",
+          "title": "Tata Power turns to housing societies, industries to expand battery storage in Mumbai",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTGVWbVhJckd3bHo5RzBDZzhlLTlkcmE1S0RwVVpmbTZGVU8wdHAwRV9UQ0pJNDREdEw3Mnc1Q2Q2QXN2eUlKMXBYRkZFNEZudFNVRHBBamtKNEJta21vVTNBZHVBdEJ3MDhINFM5NjE1TG1kRV9RalhiNXRmMDNkZW43ZTJ1a253VnU1X0hPZl9JZ0ExYWZyUl9XVmRfWlV1ckxHcHl0NU9jVXNheHhvc3dzeG15WXVvTUdGUU1kcHAtTWhUV3RjUTY0cFloWEQtM093dF9ibEJfbEJCWXfSAd4BQVVfeXFMTkxlVm1YSXJHd2x6OUcwQ2c4ZS05ZHJhNUtEcFVaZm02RlVPMHRwMEVfVENKSTQ0RHRMNzJ3NUNkNkFzdnlJSjFwWEZGRTRGbnRTVURwQWprSjRCbWttb1UzQWR1QXRCdzA4SDRTOTYxNUxtZEVfUWpYYjV0ZjAzZGVuN2UydWtud1Z1NV9IT2ZfSWdBMWFmclJfV1ZkX1pVdXJMR3B5dDVPY1VzYXh4b3N3c3hteVl1b01HRlFNZHBwLU1oVFd0Y1E2NHBZaFhELTNPd3RfYmxCX2xCQll3?oc=5"
+        },
+        {
           "at": "2026-12-28T14:14:00+00:00",
           "flag": null,
           "source": "The Times of India",
@@ -2439,20 +2453,6 @@
           "source": "BusinessLine",
           "title": "Tata Power deploys first BESS-integrated EV charging station under EZ Charge network on NH48",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWDBrMUdjU081ZE4zVHpRbFhMOThseDNKWTBaaFUzMlpoMmk0N196NFFfNWJGclNYSlBFSEdXeVoxVHJDcTVKM2NDNTlIRE55eWVJRml5SVBYQ0NIVUVCVEJtQTJRRzYySTBHeHNSc091aWI2dk1OX0FwTks4OUVlOUJZRnA4VU1lbG1PZFBYcjVqWWdzSEZYTGltV1VyM3E3cXo0cUJIWjE1N0ZKcmxzeTZpMFFiZTN5OTFLR0VoZnhmaHNMMGdEVmJQZ1F1Tld2ay1DX3l4VHl4alBrTGFB0gHmAUFVX3lxTE10b2M3R3dkN1doSWo3VjZrdXNLNUt3R0FmZWFlcl92NjF0RGxtSDl5bThfYmNkQUM4RjlmODNnNWVNZlMxc3dfbmphQklsd21RYTVOSXVteXdwdHVXMEZTOGRNcGNFaWNzUkN3RGxIZDNQQjl4c2lyYm00LVVISmtmcnhleWhlVTZsSXdyOGpCOTBIS1A3dllMRWQ4ZjVhNXVfZHlkRThLV3dhbjNxS2Qzem9MZEZPcWFnZnpkQTgyT1phcmI5bDVMWkNTZ2thb0FGc0Y0ZWlHdVpNdFJ2RkI4RUF6empR?oc=5"
-        },
-        {
-          "at": "2026-12-24T20:52:02+00:00",
-          "flag": null,
-          "source": "The Economic Times",
-          "title": "Tata Power Company - Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTWdONDVkMktTQko0WVVRSVRoZGlEMGRlUGhTSVFqLUp1bE1hdnNPZzJwNmJVLTcyV3YyYVhHRUx6NXJFbHRtXzBKaU1CV0RjanJ5eUdlRE9RbU1IUk81UnlDbHBNZ0twWmFYcklEOXVnRDhkWDlSeGE3V1BCNzFEWjNkUk9XSGpZckRzVTRKdWNKRU16V3JzSnYwdHA4Skl1UW8yajlRMl9pcXN4VUNFUk5xWjBkdkFwVjJiUDg2SHNQQktRUU1MaEJ0TUVyamt0b3ZGWGFZcGlCMWNRNlQwZC03TnVnMlNtaXpOY01BdjVFY3lhX2MxMnR6emlMNUNSNUhKUFFSNDFzblpW?oc=5"
-        },
-        {
-          "at": "2026-12-24T03:47:38+00:00",
-          "flag": null,
-          "source": "CNBC TV18",
-          "title": "Analysts recommend Titan, Oracle Financial, Cyient; Tata Power, Mphasis among sell calls",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVU1pbU9mN2FuQnc4TVhjN2NlNkk3UnZldTB6Tk9jYjZxcGlRdGNLeGl1czhfcjVMV3lhWXlvalh2QXoyWXR6bVdHUk5HYjlfNXdXdjJMOEduTnFNdGs0VG81c3prbDB5aE9qUWgwcENSQW1kN09QZWVfYUhvazQxVzBVeDYtUzhYTDVGVHlYNERIM19yRG5WMkw1VzBwSm9keHhTcjhJby1NbS02cldNZzh0Ym5OenRrV1JDX2FUVy1jc2NZVjJ4ZzNISk1ONW5Pa0tpdER1UWvSAd4BQVVfeXFMTTRkejd0dEhubjVmSEw0WmNhX3MzOVVJTlhmcDlEOEQ2eU05V3QzaG9ZV3dSd1hxVVRFdDlVTmEtbzB2VERYclNFbFhHN0pQZ0FLd0didlBRQVFlZXpPTlNlVGpMOTBTR1VwRVA3aExHX0dmZ0tjcFFGMVJTcDZJNW96a1paSFRKUTVUdHA0U1JlWl8tWjh4TGZPT3c3dFhlRmxjY3BHUUtsWHN3dWpQdjVZeV9QQ1VTT21xM29DbmNpMTJQMzFmN2FkX2JSWlRYTXU5NEFrbDYyTy12b0V3?oc=5"
         }
       ],
       "next_event": null,
@@ -2515,11 +2515,11 @@
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYkhWallSR1lYd2llcGVHX1ZhVHQtWGxubTZUcmFMZEhNQTFnNU1iUmhyN2ZfWFp2bmUzYnFYQnBqOXl1M3VfRGdFV1d5YU92R1NvQjJXRGlDSGdNU2RtTDJjRVVqOVFZd21lb2VXOEpkcFVkcEpDNWlscF9La0RGNEliNTllN0lqM1hCbFdNbHh2YU0zZkllUkw4TjVhU3BDRmhRYVF3ajl6RDh2cjhMbllXRkRrc1luQV9zWjFRY29YelZlY2xz0gHMAUFVX3lxTE95cDZtVFZpSGktVEV3dkVsY0RwSHQ3RS1BbjR1V3NMNG9DY3FRQXVXMlhSYzhwTmVyT1J3RE43REN3bU1SazJmZTNEeWVJUHRTMXpyX3BTY0ZEcVhmZElBMk5ULVJhak51T0R1dFhYVVdIMHFqcHU1Ny1BX1JlSER5MkNiR195a0FUQzlJRnFWbDJDQUZkUm1heEVlWDV5U2hrMmtoTDVRZ3dsVFRBMW9IdUlEYzA4eEd0U2pIU0c4UEFISmZPcklUT3FUZA?oc=5"
         },
         {
-          "at": "2026-12-17T08:00:00+00:00",
+          "at": "2026-12-19T08:00:00+00:00",
           "flag": null,
           "source": "NDTV Profit",
-          "title": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5"
+          "title": "Trent Share Price, Stock Price Today - NSE/BSE Live",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yVllBUmVFWk9TZ1hSSENZWE5BaWJjZ1VCUzlzMS11MmcyZ2F5SG5jYUF1emNuTTExUUFhOHowYWUxU3N3NnpiMEdiNllacVpRaEY1XzktUU8yT3V0cmhaQWVUbktLcmg5VXRLR3dn?oc=5"
         }
       ],
       "next_event": null,

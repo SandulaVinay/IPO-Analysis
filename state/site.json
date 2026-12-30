@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:06:03+00:00",
+  "generated_at": "2026-12-30T18:36:06+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -11,14 +11,14 @@
       "listed_on": null,
       "name": "Transline Technologies Limited",
       "opens": "2026-12-28",
-      "phase": "open",
+      "phase": "closed",
       "price_high": 265.0,
       "price_low": 252.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 8.99x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 300.35,
       "subscription": 8.99,
-      "subscription_both": 12.2,
+      "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "TRANSLINE",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -34,14 +34,14 @@
       "listed_on": null,
       "name": "Shriram Food Industry Limited",
       "opens": "2026-12-28",
-      "phase": "open",
+      "phase": "closed",
       "price_high": 57.0,
       "price_low": 52.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 9.14x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 150.48,
       "subscription": 9.14,
-      "subscription_both": 12.51,
+      "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SFIL",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -57,14 +57,14 @@
       "listed_on": null,
       "name": "Oswal Cables Limited",
       "opens": "2026-12-28",
-      "phase": "open",
+      "phase": "closed",
       "price_high": 106.0,
       "price_low": 100.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 3.65x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 314.67,
       "subscription": 3.65,
-      "subscription_both": 5.89,
+      "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "OSWALCABLE",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -80,11 +80,11 @@
       "listed_on": null,
       "name": "Conceptia Technologies Limited",
       "opens": "2026-12-28",
-      "phase": "open",
+      "phase": "closed",
       "price_high": 81.0,
       "price_low": 77.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 965.23x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 15.11,
       "subscription": 965.23,
       "subscription_both": null,
@@ -172,18 +172,18 @@
       "listed_on": "2026-12-30",
       "name": "Maharaja Polyfab Limited",
       "opens": "2026-12-22",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 84.0,
       "price_low": 84.0,
-      "price_now": null,
+      "price_now": 83.88,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8167.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=5011&type=FPO&idtype=1&status=H&IPONo=8167&startdt=22/12/2026",
-      "vs_issue_pct": null
+      "symbol": "MAHARAJA.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545091/",
+      "vs_issue_pct": -0.1
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -218,18 +218,18 @@
       "listed_on": "2026-12-29",
       "name": "Neptune Holidays Limited",
       "opens": "2026-12-21",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 72.0,
       "price_low": 68.0,
-      "price_now": null,
+      "price_now": 73.71,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8162.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=5005&type=IPO&idtype=1&status=H&IPONo=8162&startdt=21/12/2026",
-      "vs_issue_pct": null
+      "symbol": "NEP.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545090/",
+      "vs_issue_pct": 2.4
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -287,18 +287,18 @@
       "listed_on": "2026-12-28",
       "name": "Apar Advertisers Limited",
       "opens": "2026-12-18",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 75.0,
       "price_low": 71.0,
-      "price_now": null,
+      "price_now": 73.01,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8156.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=5000&type=IPO&idtype=1&status=H&IPONo=8156&startdt=18/12/2026",
-      "vs_issue_pct": null
+      "symbol": "APARADVT.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545084/",
+      "vs_issue_pct": -2.7
     },
     {
       "call": "APPLY",
@@ -494,18 +494,18 @@
       "listed_on": "2026-12-22",
       "name": "Paptech Corp Limited",
       "opens": "2026-12-15",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 100.0,
       "price_low": 95.0,
-      "price_now": null,
+      "price_now": 102.6,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8143.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4987&type=IPO&idtype=1&status=H&IPONo=8143&startdt=15/12/2026",
-      "vs_issue_pct": null
+      "symbol": "PAPTECH.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545072/",
+      "vs_issue_pct": 2.6
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -517,18 +517,18 @@
       "listed_on": "2026-12-22",
       "name": "Meta Tech Ventures Limited",
       "opens": "2026-12-15",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 77.0,
       "price_low": 77.0,
-      "price_now": null,
+      "price_now": 63.84,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8144.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4989&type=FPO&idtype=1&status=H&IPONo=8144&startdt=15/12/2026",
-      "vs_issue_pct": null
+      "symbol": "METATECH.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545071/",
+      "vs_issue_pct": -17.1
     },
     {
       "call": "NEUTRAL",
@@ -609,18 +609,18 @@
       "listed_on": "2026-12-18",
       "name": "Govindah Nutrition Limited",
       "opens": "2026-12-11",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 178.0,
       "price_low": 169.0,
-      "price_now": null,
+      "price_now": 94.6,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8137.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4981&type=IPO&idtype=1&status=H&IPONo=8137&startdt=11/12/2026",
-      "vs_issue_pct": null
+      "symbol": "GOVIN.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545068/",
+      "vs_issue_pct": -46.9
     },
     {
       "call": "APPLY",
@@ -724,18 +724,18 @@
       "listed_on": "2026-12-16",
       "name": "Sobo Films Holding Limited",
       "opens": "2026-12-09",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 81.0,
       "price_low": 81.0,
-      "price_now": null,
+      "price_now": 61.15,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8133.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4977&type=FPO&idtype=1&status=H&IPONo=8133&startdt=09/12/2026",
-      "vs_issue_pct": null
+      "symbol": "SOBO.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545064/",
+      "vs_issue_pct": -24.5
     },
     {
       "call": "NEUTRAL",
@@ -793,18 +793,18 @@
       "listed_on": "2026-12-15",
       "name": "Mother Agri Food Limited",
       "opens": "2026-12-08",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 42.0,
       "price_low": 40.0,
-      "price_now": null,
+      "price_now": 47.4,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8128.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4972&type=IPO&idtype=1&status=H&IPONo=8128&startdt=08/12/2026",
-      "vs_issue_pct": null
+      "symbol": "MOTHERAGRI.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545054/",
+      "vs_issue_pct": 12.9
     },
     {
       "call": "NEUTRAL",
@@ -931,18 +931,18 @@
       "listed_on": "2026-12-14",
       "name": "Cloud Interiors Limited",
       "opens": "2026-12-07",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 66.0,
       "price_low": 64.0,
-      "price_now": null,
+      "price_now": 32.85,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8120.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4966&type=IPO&idtype=1&status=H&IPONo=8120&startdt=07/12/2026",
-      "vs_issue_pct": null
+      "symbol": "CLOUD.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545053/",
+      "vs_issue_pct": -50.2
     },
     {
       "call": "NEUTRAL",
@@ -1046,18 +1046,18 @@
       "listed_on": "2026-12-10",
       "name": "Vishwas Refoils & Consumer Limited",
       "opens": "2026-12-03",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 90.0,
       "price_low": 85.0,
-      "price_now": null,
+      "price_now": 123.32,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8111.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4957&type=IPO&idtype=1&status=H&IPONo=8111&startdt=03/12/2026",
-      "vs_issue_pct": null
+      "symbol": "VRCL.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545048/",
+      "vs_issue_pct": 37.0
     },
     {
       "call": "APPLY",
@@ -1322,18 +1322,18 @@
       "listed_on": "2026-11-11",
       "name": "Antala Industries Limited",
       "opens": "2026-10-29",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 66.0,
       "price_low": 62.0,
-      "price_now": null,
+      "price_now": 22.48,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8070.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4916&type=IPO&idtype=1&status=H&IPONo=8070&startdt=29/10/2026",
-      "vs_issue_pct": null
+      "symbol": "ANTALA.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545024/",
+      "vs_issue_pct": -65.9
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1345,18 +1345,18 @@
       "listed_on": "2026-11-06",
       "name": "Vectras Enprocon Limited",
       "opens": "2026-10-30",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 105.0,
       "price_low": 99.0,
-      "price_now": null,
+      "price_now": 105.0,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8072.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4918&type=IPO&idtype=1&status=H&IPONo=8072&startdt=30/10/2026",
-      "vs_issue_pct": null
+      "symbol": "VECTRAS.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545020/",
+      "vs_issue_pct": 0.0
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1368,28 +1368,24 @@
       "listed_on": "2026-11-06",
       "name": "Johnsoncab Electricals Limited",
       "opens": "2026-10-30",
-      "phase": "closed",
+      "phase": "listed",
       "price_high": 200.0,
       "price_low": 190.0,
-      "price_now": null,
+      "price_now": 259.0,
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
       "size_cr": null,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
-      "symbol": "ISSUE8071.BSE",
-      "url": "https://www.bseindia.com/markets/publicIssues/DisplayIPO?id=4917&type=IPO&idtype=1&status=H&IPONo=8071&startdt=30/10/2026",
-      "vs_issue_pct": null
+      "symbol": "JOHNSONCAB.BSE",
+      "url": "https://www.bseindia.com/stock-share-price/x/y/545021/",
+      "vs_issue_pct": 29.5
     }
   ],
   "price_date": "2026-12-30",
   "problems": [
-    "ADANIGREEN: news could not be refreshed",
-    "BSE company list could not be refreshed",
-    "MCX: results could not be refreshed",
-    "RELIANCE: news could not be refreshed",
-    "RNITAI: results could not be refreshed",
-    "SWISSMLTRY: results could not be refreshed"
+    "BALUFORGE: news could not be refreshed",
+    "RNITAI: results could not be refreshed"
   ],
   "rules": {
     "apply_min_gain_pct": 10.0,
@@ -1411,9 +1407,9 @@
       "count": 17
     },
     "UNABLE_TO_ASSESS": {
-      "above_issue": 5,
-      "average_pct": -8.0,
-      "count": 20
+      "above_issue": 10,
+      "average_pct": -8.5,
+      "count": 33
     }
   },
   "watchlist": [
@@ -1581,6 +1577,13 @@
       "name": "Tata Consultancy Services",
       "news": [
         {
+          "at": "2026-12-30T17:46:15+00:00",
+          "flag": null,
+          "source": "The Economic Times",
+          "title": "Infosys' cybersecurity business crosses $1 billion, overtakes TCS as cyber threats drive IT spending",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcHNaT3pyM2xBOXd1TjRXaHJQMThiSDNoa1lhdzhoS2hJZWhDNHMzM0RVdlNIekRreWVKSUt1QXRlNTEzTzRYYWEzWFhjb1V1WHAzVXc3Zlk4ZURMa2RRMUU3RlNQX0hLaDVudE9CNUkwWmxYVDFaYXBTc0FXX0xVcS1FQnRib01FenNDR0k4YnpwdzRvQ0JlQmJLSHpiellEWHNWczc3b1Fpam5EWFZVRjNvLUpkVEx4Tnl1N04yNXQ1dE13anhPal9QcDktNmFuS18tZ25VVmU3S1pGN05EWlljYlpsS0haWXhnSjJjZmdyTUVmb1BNallQTzZXM3VkQ1BHODRQcUhXRTRLMXfSAZMCQVVfeXFMTjNEM3NhMGdrS1J2aHhkVjZ4TTZJLWY0NjZoQldCS3AySjZUUTY5SUZGRUxZRDJaMlpzUm5xYUhUMVc1ZktfZ0Z6Y3p3d05lWTdtWjA4RW1qLVBWQTRwMkFRdTFxWEFmUG1NZXROTEFRU3hUR0piU1hia0h4U3VvQVF4c2NqVnQzWU9xTkZXTTI5NEx6NW5tNEdzSThiM2ZQeng0MUt1MXFkUFNpT3ZfLW55cjVxUzd4UlI1ZHdmXy1xeC1GUF9uNy1sYUxTV3ZLbVItZnBIZC1qX2FfY1MtNjI1Rzc1UkhfMkxiLUxvb2FHUjJyU013czdIbE4tdkp3WTlGVzQxam1PbnF4QXhOMmFyeEE?oc=5"
+        },
+        {
           "at": "2026-12-30T14:11:11+00:00",
           "flag": null,
           "source": "NDTV Profit",
@@ -1614,13 +1617,6 @@
           "source": "NDTV Profit",
           "title": "TCS, Infosys, Wipro: Trump Turns Focus To Offshoring Of US Jobs, Kotak Warns Of Fresh Policy Risk",
           "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNS3dTX2VPcHJ6NEk2eGtPQnFmVjFCRU92b0Q5U0JGdGt3ekZjXzdCSHM2OTgtajAydVpUZ01CZWxCQzJwSnNhZG14UjhULVZCVDdrNlRaYmVSNDJxWG5Nd0hBaEttODE0OWpHZGdiZ1RfRl9YNUVJd0JiVHkzNWZMRHVKYi1zb1RrUmo5Z3RwSVVMWDk3V3dVN0ZRZGdIVnRFM1oya01PeVV0bGkyQzFzQnU1N1ZfWUZiSFd2ZzFhWDNCS2dXMVpoYnJQNWZGckxwaGNVWl9KSEtiNkcwV1J4UGlEUlFFcTl2U3NPVVM1ejVSaDQ4Z05vZ1NDQkozWUhJREJNeFhtQkxlZDBXUHBWQzdJNkZ4NWpxU0tzaFFHc9IBpwJBVV95cUxNb2hkOTFhV0hneFJmbU9jdU9kc0F6M0FOeU83WXN1bFJyUE9EOUVrbFRNUjhFb0VxbEdrOVZZTXF6MERJVnVhSFdlTkM5ZHNaN3QyWVZ3UWJTLUZUQ01SZGoxaUNxOVFjcS1RakRJejZuSWhlY0ViUDJHVkFOUGVpMlU2VVhxRWNrYUxRQk1oNHVzdDNIWjF1WlA5ODhhRHk1R25zN0ozbW40djd1MWVsWkFDYkJ2NVQyc1NKdXdtYzJmTEdiVXNaa24zdkNlajRUWm92ZVNJUFFqRWt6YzNjOGtNeWtkSUVXM3ZYZG5WQ19pa2M4SmxvRGctbFJlZDA5czFqdDVNQ25yd253RUh4aERYUlk2M0pVa1RBYV9fRzg4dzhnNlhr?oc=5"
-        },
-        {
-          "at": "2026-12-28T14:01:00+00:00",
-          "flag": null,
-          "source": "The Times of India",
-          "title": "TCS and Infosys see sharpest drop in H-1B visa registrations amid US curbs: 2026 vs 2027 numbers compared",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQeGRYbEFCUWMxUGV4aC1kbDZQZEtVODUydWlrNHdzYlp0eWk3TDBFS0ZPSkY1b01oVldORHZBcnRZeVdmcjZfZTFNaFZtcGotRzFzUm5wWElwOFJOOERQNklyTVFLbnRrMUJJdUVJcmJ4ZTBNLWRRVnY1T1h6M2tONThBWVphZk9BblVBOHlSUU1PMmVYOWFNVWpiM2FUMkg5WFotZDRXNUtkd0oyTGJMWGJMRTdrOWFOTVlqN3gtRF9jUHFSSTlQeXVTaGIwS2lOdkFwMXl6REprTXBfemRRckttQ0x5eWlDdWIyTkRBT09vRVExSkJDQnAzdGk1TVozVUwxRVBtTFhMa1lCZ3MwS3F6MzdvUdIBmwJBVV95cUxQdExFWDVzT3RYSkJGd3lCcGpEVGRjRksyQUc4VTZTb1V6c3c4OW1yOWtCaWE5YkFGYy1wVHNBaTctZ04xOHJMZmdzbkd4WS1nUGMxYUp1RzcxT2ZhMUJrZTEyN1Z3OUNqTTZoSEl6dkxmaGVDbThPQlNCSzdDcUdOenZkZ0ROYXpIMEpfaHpVekJDQ0RiUEhGNXV3bXVPU0hHc0ZGRVhlOEQxdUlBMVEwUnMzS3V5VGNnb0k4RmhTYUV5THE5WUVrVEZaXzN2WGZoN3FlV0NZQl9pNG9jZWJqdW10emJNLUJiUmtCbGJwNVBmTmgyU2loS085bVd1RFM1UnZoZEJULUh1Q1dQTHhxLVZDcW43VHFyR1dv?oc=5"
         }
       ],
       "next_event": {
@@ -2113,15 +2109,7 @@
       "bse_code": "534091",
       "change_pct": -0.2,
       "exchange": "BSE",
-      "filings": [
-        {
-          "at": "2026-11-30T18:27:10+05:30",
-          "detail": "Diclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure requirements) Regulations, 2015",
-          "flag": null,
-          "title": "General",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cefcb49-58f7-43c8-8dfa-0f144e5d71bc.pdf"
-        }
-      ],
+      "filings": [],
       "name": "Multi Commodity Exchange of India",
       "news": [
         {
@@ -2437,11 +2425,11 @@
           "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNa3Q2RThHVnNRODRPSGNXOWJtR3I4cHdIMkNQWnNYNVZzLTc4NVh2dHZ5aXhmc0dGV1VGVFRuZzBnR05tVXcyX0VUUkU0X2w3b0ljTmhILVlsYUZCVEJOQkdTclh0X3JobXZHSGktT195YXJ1eFhJMDZTRDhyeUtyWW1LWXkycEwwRjUxaHpOUTBzdFhhTGxjMExBclJPRVhSbmlxQ18yRm5DZFoxb1VPc2Q5eW5SemdUelViRjExTG5pSW1aRVN3bUtZU1pZRThXQnFWUG1Lck9XeFlqenlkeFVRNFhqdUo0MG9pbFhvZEYyY1dZZDRfaklfMElHQW4ydnAxV1RYVm0zdXBvcWdDY0JEUdIBmAJBVV95cUxNYU01N0lrVDJhcTNHYXVKMUY1UzVoRnZHREZ5ZG9ieDZKaEtRR0FXbTMyVS1xNW9FVjVNWTBPR2lYSTBKc2E4a0VZZFJwVFdzTlJKWHBhaDlfc3N6SHFmRGp3emRQalcySWV5cTFVS0pKMGsyS25WbGRmalNCa0dETkkxbGpRQ196aXFsWk1ma1dRYlZDWE1GbXBmeGd5Rk9WRmkxb1htZXpqVGs3Wl84aUlmZTlzWGxLQ2RUeEo1RXVRZnZSZnktMGdJRHJsdzJ0c2lFd0lEVzRSWHJkbDdFTUVCc09KalBPcGJjM0ZCc1NYcVhUX3JabkZHSTc2YVpJQVQ4Nm9vTk5zc2RRYkxBanhYcktBS3A4?oc=5"
         },
         {
-          "at": "2026-12-29T12:14:00+00:00",
+          "at": "2026-12-29T22:23:07+00:00",
           "flag": null,
           "source": "The Economic Times",
           "title": "Trent, Bajaj Auto, BEL, Tata Consumer top gainers and losers on Nifty and Sensex on Tuesday",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRDFJNmk4V3ZOZjlMdlpmSk9OdWdvQjZIY3A1a1M5WTBUU2sxSWJocV95MkY4aUNjTWNkRmhqbzRieEFtWV9nRWpQU1E2LVJlYTdySzdsMVQ3NTN3RUM4Q3ZTcEN6Vl85UG1ROHZpSGd2cXgtZFo4RXhUSGlHdlVBQjJPODRVcjhyN3F4Y0FPV1d0T3hsSzA3b21lS0RyUndPM0RZME5obGdaVXJkOFNLN3RZaURvUDhXRXozTkpaZ2RMWlI1bTJrdzJjU3RFeWtEMFRpQVU2VE5MT281NVFOdXA5WkZ2MTFELVJ5cXY5ellQdGJ3bEpEa1h30gH6AUFVX3lxTE9EMUk2aThXdk5mOUx2WmZKT051Z29CNkhjcDVrUzlZMFRTazFJYmhxX3kyRjhpQ2NNY2RGaGpvNGJ4QW1ZX2dFalBTUTYtUmVhN3JLN2wxVDc1M3dFQzhDdlNwQ3pWXzlQbVE4dmlIZ3ZxeC1kWjhFeFRIaUd2VUFCMk84NFVyOHI3cXhjQU9XV3RPeGxLMDdvbWVLRHJSd08zRFkwTmhsZ1pVcmQ4U0s3dFlpRG9QOFdFejNOSlpnZExaUjVtMmt3MmNTdEV5a0QwVGlBVTZUTkxPbzU1UU51cDlaRnYxMUQtUnlxdjl6WVB0YndsSkRrWHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LTFc0aHZGcXR3SHlMbFp5dnl2RkJSQk1uQmJISEtxVzVvYjNSRFZSX19mN2cxOXBYRGNhZTM2SUxGN081dHhnaWc0czRzVlpmbmxrZmpFZGswdTdWNmtiUU9B?oc=5"
         },
         {
           "at": "2026-12-25T09:09:07+00:00",

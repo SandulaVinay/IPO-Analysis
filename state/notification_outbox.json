@@ -967,8 +967,18 @@
       "status": "ACCEPTED",
       "symbol": "ALL",
       "updated_at": "2026-12-29T09:41:33.422296+00:00"
+    },
+    {
+      "channel": null,
+      "event_date": "2026-12-30",
+      "event_key": "IPO_DAILY_DIGEST_2026-12-30_PRE_OPEN",
+      "event_type": "DAILY_IPO_DIGEST",
+      "processing_status": null,
+      "status": "FAILED",
+      "symbol": "ALL",
+      "updated_at": "2026-12-30T09:24:40.823651+00:00"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-29T09:41:33.422305+00:00"
+  "updated_at": "2026-12-30T09:24:40.823661+00:00"
 }

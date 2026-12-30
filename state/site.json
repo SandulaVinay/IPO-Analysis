@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:25:24+00:00",
+  "generated_at": "2026-12-30T10:58:48+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -15,10 +15,10 @@
       "price_high": 265.0,
       "price_low": 252.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 6.70x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 8.84x of the shares.",
       "size_cr": 300.35,
-      "subscription": 6.7,
-      "subscription_both": 9.24,
+      "subscription": 8.84,
+      "subscription_both": 11.97,
       "subscription_on": "NSE",
       "symbol": "TRANSLINE",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -38,10 +38,10 @@
       "price_high": 57.0,
       "price_low": 52.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 7.84x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 9.00x of the shares.",
       "size_cr": 150.48,
-      "subscription": 7.84,
-      "subscription_both": 10.57,
+      "subscription": 9.0,
+      "subscription_both": 12.27,
       "subscription_on": "NSE",
       "symbol": "SFIL",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -61,10 +61,10 @@
       "price_high": 106.0,
       "price_low": 100.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 2.51x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 3.56x of the shares.",
       "size_cr": 314.67,
-      "subscription": 2.51,
-      "subscription_both": 4.12,
+      "subscription": 3.56,
+      "subscription_both": 5.76,
       "subscription_on": "NSE",
       "symbol": "OSWALCABLE",
       "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
@@ -84,9 +84,9 @@
       "price_high": 81.0,
       "price_low": 77.0,
       "price_now": null,
-      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 766.76x of the shares.",
+      "reason": "There was no usable grey-market price, so there is no basis for a call. Bids on NSE so far cover 959.44x of the shares.",
       "size_cr": 15.11,
-      "subscription": 766.76,
+      "subscription": 959.44,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "CONCEPTIA",
@@ -1496,11 +1496,11 @@
           "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPM3g1OGhnZjFTOWFuZ284cXEwSUtrNmk0cksyZ0EyaTJ5Z2hTWW1JLXBPbTFGNmNtcUNqZ1gtNl9xVGVFVnNKYnlRM2ZuVDZkLW1hR3lDZTBTWXNzTjhpbFlGUkNfQ1JMOHYzMU5WY1VfMklCN1VPN3U3TVBRZmpMc1lIOE4wVzhEMElvMzZYM1k0NW1wLVRQZWtMdXRMOEhEaHF2X01UTHN4NjhxR1Rva3J3WHJ6Q2ZUZlRCSUZMQkZONXNXczVFcFBtMi15NENwdHhTVXc0d1RBZXFYeHJLbS1vdzZzN0FIRGlLZTN4NVRRM1owR3RoQ2t4eXlPR3dMU0lISjB1akRsdVhoOHFEUGZMYlBrYU9CeUsyZGtfR1RLa3NpQ0xVbGJtZ2s4VDZkSW40Qlk3N3BINmRzcDRUeEhWbmEwQjJzMkxqY2tyY0phZF9fY2lxOS1vQmRKXy1xVVRrR9IB6gJBVV95cUxNV2hNTTBjTmhaZ0FlUndjU29vVjc4azFodEJWeE94R1dsRk1qT2R5WWxCakIxbkpCakJ1R0J2WFU0b043cDhfeW43TWhPdXdySDg1ZndjOVpEdm9qS2dfWXBrSE5VRGFQUktpVjlZdjVNd0dRNlp3QVRLLUZKZklQMmNhUjd0cTdET00zdDJ2MDc4a0JQMi15bk1rV3NHZnk3VjU3M2lvN2s4ZHJnUWlwZFRfYzMxcWdrSnZyNDJNOXI3R1o5cF9yOFN6QlZMRlRMSHh0VVRnTFdVbHYwWG4wZEV0SmxWZDNmcGRLY3M1aXRDNHZxZlpXNzhIbU9GbFdJcUZ5Q1pITWJIdElaSGlTRllwYnBLR3p2Z3lub2ZaSklxUHVsUmZWX2FCSGp6TENVdHZGNTRraF8tOGxpMk4wNVp5dlFpUXo5UGFWWHZSNFRicF93dXNvT3EtTUdwNDJnUlh5SmZUcGhudw?oc=5"
         },
         {
-          "at": "2026-12-26T11:21:48+00:00",
+          "at": "2026-12-25T16:46:51+00:00",
           "flag": null,
-          "source": "Livemint",
-          "title": "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNTmRMb0Y4X0NpaFJ4OHAwWnl1UzMtM1NWN3NDOUsteXFMWUFtRlBXNDBvbEs3X3RhZGRRa0lJdm9ZczhsWG0wcXN3dDNycUZYYVFMMzJZWkRPeU1UMnZaR1V4OFVGYkdMd1dpdWhKelptdlZGVmgydzhCbDlZeUJwRnZabUVnR09jR0sxYVJzdXFKRjRfS1VLYjVnZFlESkJSM0hUREE0aUNTTTZwN1NUU25HMlJ2QVlPQ3pCM3E3SFJHbXo0RGpSWDR0aWI3OTdwVENNeUpWd0pPaDhDYWRxTEJpMzFQeGV2VzIwaFFpTVNzZ0I1U09qWlBTVTJ6X1FXbDJSUm1NWTJFU09pVGFDVXRValTSAZQCQVVfeXFMTU5kTG9GOF9DaWhSeDhwMFp5dVMzLTNTVjdzQzlLLXlxTFlBbUZQVzQwb2xLN190YWRkUWtJSXZvWXM4bFhtMHFzd3QzcnFGWGFRTDMyWVpET3lNVDJ2WkdVeDhVRmJHTHdXaXVoSnpabXZWRlZoMnc4Qmw5WXlCcEZ2Wm1FZ0dPY0dLMWFSc3VxSkY0X0tVS2I1Z2RZREpCUjNIVERBNGlDU002cDdTVFNuRzJSdkFZT0N6QjNxN0hSR216NERqUlg0dGliNzk3cFRDTXlKVndKT2g4Q2FkcUxCaTMxUHhldlcyMGhRaU1Tc2dCNVNPalpQU1Uyel9RV2wyUlJtTVkyRVNPaVRhQ1V0VWpU?oc=5"
+          "source": "CNBC TV18",
+          "title": "LCC Projects bags ₹46.97 crore order from Reliance Industries",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHhNWktpekcyMVZXcENUSWtCVTREOVlUQzYzR05aZ0xIYTg3Y3VxODF4aGdXekZFZXY4TXNrcDVWSUFMSlJxSWRLYXBxRTNLbXlYdnZXaVpYa3BmcEhSZmZvZHlpM3pPTm85U3dpUFFvWjFOOVcwSHBldkM1aVd3cVozdC1zdEJoSHlRUk9FVWI4eDdmTEN5MkJOVVVUSUlVSmVTY2FNajdiOXEzcTFfX0Ntb29QZmluUnRobW12X3TSAcYBQVVfeXFMUDBUVUVwcjNJRGw2bE9OQ2Z5dmRvV2hiaGEtOHRTQjVLZktQdkhjTUhkcFR5b3RNVHlEaTdTMHpmS01hSExqZ2w4d3RVMWd1LUQ4b0w4QWc2Nzhhd0JsNUxQQ3h4VUhMaHRJVVRfZmFzbGI2RktDWmJfeWVjMG8wdHU0bXpWb0hfZlNWQS1GQTEwMENzc3Z3ZklEb3JKcVpIaVdmb0RoeVNhaGI2Y3N0NEdDNFJDU0ltN2ZCVnlidVh0eVlkSmVn?oc=5"
         }
       ],
       "next_event": null,
@@ -2356,6 +2356,13 @@
       "name": "Tata Power Company",
       "news": [
         {
+          "at": "2026-12-30T10:25:37+00:00",
+          "flag": null,
+          "source": "Business Standard",
+          "title": "Tata Power eyes 3,800 MW in tenders from global and local data centre firms",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMEU2S3k2TVRWcDBfR0t5RTNNUlB1V2pJSlJDWG5pQTN4WmlNT285S0dHYi1FNTBJd3dMSHAyN3I1NnpQQlpoaTZpaGZmdG9HajR4S1lXMFA0RDhiWDBKREV1T1JNVHNYZkNnNUxQdGZuSUZFT3FZajhxNVUyVk9XTXlrVTZCT0U5RTB1eGtSczctX2lnU3pPX0RPcXY0SzhXdjJsWGJKQnBVcVlHR3Rha2t2elBmSmFmMG05TUdJMWpMbmlNVFo5ZlFCWFIxNUpiQmRCdmZFZE9yNlp2ckVIaWF4N1pHUGp4TmxnRW5n0gHzAUFVX3lxTE1ZWmFUOXlmaDRQWnNWRGFuYVN0cF9RZl85UDVNR0VwWmEzVFlwd3NkT3NRV2FkcVVOWmpZYjdUQ0lCbnVBWGpnTHZjZ25sakRNTzJaMVBkcnBTZGt6czV5cmU5RE54TER1cUMyd2NSOHc4TEdxdzJyR2ZxOGlIU1lTQU9WSndfSFc2NkpGdG1GMGMzWkpock1peTQ4U3U2X3FfY2tMQ29MZzg2c21GOGNfZS00ellmSXB4SmM0Q0g0OW9TNkFEQUpEMWpobUthVzc3ckQySWRZZWNpN3JFU2llSThXLUJQZjNMc1FIOUR3ME5tRQ?oc=5"
+        },
+        {
           "at": "2026-12-30T08:04:22+00:00",
           "flag": null,
           "source": "The Economic Times",
@@ -2389,13 +2396,6 @@
           "source": "ET EnergyWorld",
           "title": "Tata Power's Mundra plant to run at full capacity till May 2027",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkxPcjBtUXVqS2VkOXV4ZmVSR0puQ29SMTVTeEdTSFBFLUJ2MDdtcTBEbWNvMEc2Q2lTYjM3SlBHV1Z2THJwRTJMTDhoSm5CNmNJU0ctUnczeTdJcXpfZWlpZGlPN1pJM1M3Y0EzM2NZZ0ItV0RBQmt3REJyeEQwQmI3TkQ4V19URld0ZHBrMkxJeE9hcnYwV2xOalBUYnRzZnBMTTV4M2ZFTFVoQUdpdGdYLWotOTBwSS1aNkkzSGtqWlJl0gHKAUFVX3lxTFA5WF9RY1c1cW1qWGJyOTk3RG5qTUhpLWJaR0pIRlVBUlEzNzBTQ1l5X1lvQUxyTUUzbURYbGRFSU55dWhFQU84bjBrSWVGazZnMGJrRXNOVGNuYklvam1SRkdmRjB3aTl1X0JKcF81U2UycUNhSXVaMTI1WFFjbEtORTJEZFFPdURpN2J2UFdYdE9TdXVidDVYUkJ5dnpPcFhMWnVyNkUtVkxoOTZFczNBVFZSTVBzZ0luT1d2aVVLS2s2cGNSeERKelE?oc=5"
-        },
-        {
-          "at": "2026-12-25T07:50:18+00:00",
-          "flag": null,
-          "source": "Livemint",
-          "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZ2I1SnFReE9xNkhFaEstU2VjVmdUU3cxRDlWYmxtNXNxLUhHWl96QjRLUE81ekY2UEJqRXRwcnNhQUpsSEE0TkVheHZhNU5COGdRNzRwSEpiaHlvbmgxUk1tMnpNSG5JQjdUUlRpa0VaTEdfX2YwbnFmNTZ3a0lEVW1vTTlyR2hxd3VmRHlndUs1akRNa29xLW5zWkFRMkJVdzFtQXd0NnBjY2JOUFhaRTZFN09VQXlGdXY4a2c3aXhVMHdydUtPYURQa1BvcFV5RUxHQUxnNW52MGJfMnZCZ3JIMWNiWWU1WURpQnI1VEd2V08zZVFrSE1PdUtGa29rRDZNaFhKWndXQdIBjwJBVV95cUxNNjczYjZWbU5lYUd4N3c3eDhYYlpMV1JhSllzcWdndi1YUkdneXVFV2ZjZEJrb1NWaWpYekhRNnhkLU5oaVBJR0pUUTFMTFFmTWZPajdnWFNkS3MtdlRwaGtoR3JaSU5qMTZrVjRJSXRHazNQaVFaeEFEZDczYWxyLXkwT0o4eUd4RUw4T3JvazF5V0Z2TlQ1RmQ5N1cwTmV1WmEtWmdST2E0QURna1pyVjVRZ2ZyZDVKUjB4dlBVemJpNlprVkpWRWFkWlVKa1ExU2l0MkxTWWJ4MkZQTzhyU3FmcHItUExMckk4eVlDa19zTkVKd3d4MTJoSmZaTmdpbmhGYnNyaXZvWXRucFRB?oc=5"
         }
       ],
       "next_event": null,

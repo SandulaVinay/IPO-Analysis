@@ -50,6 +50,8 @@ async function load(name) {
 }
 
 let site = null;
+let loadedAt = 0;
+const expanded = { feed: false, bars: false };  // kept when newer data arrives
 
 // NSE and BSE each count their own bids. BSE also publishes the total of both, for main-board issues.
 function bidsText(ipo) {
@@ -89,7 +91,8 @@ function renderTop() {
 }
 
 // ---------- what's new
-const GENERIC_TITLES = /^(general )?updates?$|^press release$/i;
+// Headings that name a type of form. The filing's own words are more useful when it has any.
+const GENERIC_TITLES = /^(general )?updates?$|^general$|^others$|^press release( \/ media release)?$|^award of order|^awarding of order|^bagging\/receiving of order/i;
 const filingTitle = (filing) => (filing.detail && GENERIC_TITLES.test(filing.title) ? filing.detail : filing.title);
 
 function feedItems() {
@@ -116,7 +119,7 @@ function feedItems() {
   return items.sort((a, b) => b.at - a.at);
 }
 
-function renderFeed(all = false) {
+function renderFeed(all = expanded.feed) {
   // "New" is measured from the previous visit. A reload in the same tab does not reset it.
   let since = null;
   try { since = sessionStorage.getItem("since"); } catch { /* storage blocked */ }
@@ -140,7 +143,7 @@ function renderFeed(all = false) {
 }
 
 // ---------- recent IPOs
-function renderBars(all = false) {
+function renderBars(all = expanded.bars) {
   const listed = site.ipos.filter((ipo) => isNumber(ipo.vs_issue_pct))
     .sort((a, b) => (b.listed_on || b.closes).localeCompare(a.listed_on || a.closes));
   const shown = all ? listed : listed.slice(0, 12);
@@ -303,8 +306,8 @@ $("search").addEventListener("keydown", (event) => {
     showMatches($("search").value.trim());
   }
 });
-$("feed-more").addEventListener("click", () => renderFeed(true));
-$("bars-more").addEventListener("click", () => renderBars(true));
+$("feed-more").addEventListener("click", () => { expanded.feed = true; renderFeed(); });
+$("bars-more").addEventListener("click", () => { expanded.bars = true; renderBars(); });
 
 // ---------- rules
 function renderRules() {
@@ -326,7 +329,10 @@ function renderRules() {
 }
 
 async function refresh() {
-  site = await load("site.json");
+  const latest = await load("site.json");
+  loadedAt = Date.now();
+  if (site?.generated_at === latest.generated_at) return;
+  site = latest;
   renderTop();
   renderFeed();
   renderBars();
@@ -339,5 +345,11 @@ refresh().catch(() => {
   $("headline").textContent = "The data could not be loaded";
   $("updated").textContent = "Check your connection and reload the page. If it keeps failing, the last update on GitHub may not have finished.";
 });
-// While a watchlist change is on its way, look for it once a minute.
-setInterval(() => { if (pending.sentAt && !document.hidden) refresh().catch(() => {}); }, 60000);
+// An open page looks for newer data every 5 minutes and when you return to it.
+// While a watchlist change is on its way, it looks once a minute.
+function lookForUpdates() {
+  const wait = pending.sentAt ? 55000 : 290000;
+  if (!document.hidden && Date.now() - loadedAt > wait) refresh().catch(() => {});
+}
+setInterval(lookForUpdates, 60000);
+document.addEventListener("visibilitychange", lookForUpdates);

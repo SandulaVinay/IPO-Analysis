@@ -9,7 +9,8 @@ from src.cli.website import symbol_list
 from src.ingestion import bse_ipos, scrapers
 from src.ingestion.bse_ipos import parse_bids, parse_issue_list, parse_issue_symbol
 from src.website.bse import BseData, name_key, parse_bse_price_file, parse_listing_dates
-from src.website.build import build_ipo, build_site, untracked_issues, watchlist_price
+from src.website.build import build_ipo, build_site, recent_filings, untracked_issues, watchlist_price
+from src.website.sources import bse_filing_title
 from src.website.watchlist import apply_requests
 
 NOW = datetime(2026, 12, 28, 12, 0, tzinfo=timezone.utc)
@@ -175,6 +176,18 @@ def test_issues_missed_before_bse_was_tracked_are_added_without_a_call():
     assert result["call"] == "UNABLE_TO_ASSESS" and "not tracking BSE-only IPOs" in result["reason"]
 
 
+def test_a_new_nse_ipo_shows_before_the_twice_daily_check_stores_it():
+    row = {"company_name": "New Sme Limited", "symbol": "NEWSME", "issue_type": "SME", "verified_open_date": "28-Dec-2026",
+           "verified_close_date": "30-Dec-2026", "min_price": 77.0, "max_price": 81.0, "issue_size_cr": 15.1}
+    rows = [row, {**row, "company_name": "Acme Ltd", "symbol": "ACME"}, {**row, "company_name": "Old Limited", "verified_close_date": "24-Dec-2026"},
+            {**row, "company_name": "No Dates Limited", "verified_open_date": None}]
+    both = BseData(issues={name_key("New Sme Limited"): issue(Scrip_Name="New Sme Ltd", eXCHANGE_PLATFORM="MainBoard")})
+    added = untracked_issues([stored()], both, today=TODAY, nse_issues=rows)
+    assert [item.symbol for item in added] == ["NEWSME"]  # once, although BSE lists it too
+    result = ipo_record(added[0], BseData(), live={"NEWSME": {"overall_times": 3.0}})
+    assert (result["phase"], result["exchange"], result["subscription"], result["call"]) == ("open", "NSE", 3.0, "UNABLE_TO_ASSESS")
+
+
 def test_site_lists_an_open_bse_ipo_with_its_bids():
     key = name_key("Neptune Holidays Limited")
     site = build_site(ipos=[], watchlist=[], client=None, previous={}, companies={}, live_subscription={}, price_date=TODAY,
@@ -236,3 +249,54 @@ def test_two_companies_sharing_a_symbol_cannot_both_be_listed():
     after, replies = ask("watchlist: +543312", entries)
     assert after == entries
     assert "another company with the symbol FOCUS" in replies[0]["comment"]
+
+
+# ---------------------------------------------------------------- filings (wording taken from real BSE filings, 29-31 December 2026)
+def filing(title, detail):
+    rows = [{"an_dt": "28-Dec-2026 17:09:25", "desc": title, "attchmntText": detail, "attchmntFile": "https://x/f.pdf"}]
+    return recent_filings(rows, today=TODAY)[0]
+
+
+def test_a_blank_bse_category_takes_its_title_from_the_subject():
+    row = {"SUBCATNAME": None, "CATEGORYNAME": "Others",
+           "NEWSSUB": "Announcement under Regulation 30 (LODR) - Awarding of order(s) or contract(s)"}
+    assert bse_filing_title(row) == "Awarding of order(s) or contract(s)"
+    assert bse_filing_title({**row, "SUBCATNAME": "Press Release / Media Release"}) == "Press Release / Media Release"
+    assert bse_filing_title({**row, "NEWSSUB": ""}) == "Others"
+
+
+ORDER_HEADING = "Award of Order / Receipt of Order"
+
+
+@pytest.mark.parametrize("title, detail", [
+    ("Awarding of order(s) or contract(s)", "Receipt of Paid Pilot Work Order from the Department of Skill Development, Government of Andhra Pradesh"),
+    (ORDER_HEADING, "Company has received order worth Rs. 11.7 Crore from Maharastra State Electricity Distribution Company Limited"),
+    (ORDER_HEADING, "Received an order worth Rs 90 crore (excluding GST and taxes) from NHAI"),
+    ("Press Release / Media Release", "Press release of the company on securing an order from state forensic science laboratory"),
+])
+def test_order_wins_are_tagged(title, detail):
+    assert filing(title, detail)["flag"] == {"tone": "good", "label": "Order win"}
+
+
+@pytest.mark.parametrize("detail", [
+    "Intimation of Order Received from GST Authority",
+    "Receipt of Final GST Adjudication Order dated 29.12.2026 from Directorate of Revenue Intelligence",
+    "Intimation regarding receipt of the orders from the Goods and Services Tax Department",
+    "Receipt of order under section 143(3)", "Received letter for termination of contract", "Intimation", "As per attached intimation letter.",
+])
+def test_official_orders_and_unclear_filings_are_not_called_order_wins(detail):
+    assert filing(ORDER_HEADING, detail)["flag"] is None
+
+
+def test_the_routine_default_form_is_not_called_a_default():
+    form = "Quarterly Disclosures by listed entities of defaults on payment of interest/ repayment of principal amount on loans"
+    assert filing(form, form)["flag"] is None
+    assert filing("General", "The company has defaulted on its loan repayment")["flag"]["label"] == "Debt default"
+
+
+def test_filing_text_starts_with_the_news_not_the_regulation():
+    result = filing(ORDER_HEADING, "Pursuant to Regulation 30 of SEBI (LODR) Regulation, 2015, this is to inform you that the company has received an order valued at INR 9.75 Crores")
+    assert result["detail"] == "The company has received an order valued at INR 9.75 Crores"
+    law = "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015"
+    assert filing("Change in Management", f"{law}- Change in Senior Management")["detail"] == "Change in Senior Management"
+    assert filing("Change in Management", f"{law}.")["detail"] == ""

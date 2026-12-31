@@ -55,6 +55,44 @@ FLAGS = (
     ("good", r"\bbonus (issue|shares?)|(declare|announce|interim|final|special|record date).{0,40}\bdividend\b", "Dividend or bonus"),
 )
 
+# Companies also file tax, court and regulator orders under the exchange's "receipt of order" heading.
+# Tax wording about the price of an order ("Rs 90 crore excluding GST") is removed before this check.
+PRICE_TAX = re.compile(
+    r"\b(excluding|exclusive of|including|inclusive of|plus|net of|before|without)( of)?( all| the)?( applicable)? (gst|tax(es)?|duties)\b( (and|&) (gst|tax(es)?|duties)\b)?",
+    re.IGNORECASE,
+)
+OFFICIAL_ORDER = re.compile(
+    r"\b(gst|c?gst act|tax|customs|excise|commissioner(ate)?|assessment|adjudicat\w+|penalty|demand (order|notice)|"
+    r"tribunal|court|nclt|nclat|sebi|appeal|appellate|arbitra\w+|show cause|under section|cancel\w*|terminat\w+)\b",
+    re.IGNORECASE,
+)
+# Only for a company's own filings: in news, the order may be one it gave to somebody else.
+FILED_ORDER = re.compile(
+    r"\b(receipts?|rec(ei|ie)v\w+|secur\w+|bag(s|ged|ging)|w[io]ns?|winning|new)\b.{0,80}?\b(orders?|contracts?|letters? of (award|intent|acceptance))\b",
+    re.IGNORECASE,
+)
+# Form names that mention an order or a default whatever the filing itself says. They are never evidence for a tag.
+FORM_NAMES = re.compile(
+    r"award of order ?/ ?receipt of order|(quarterly )?disclosures? by listed entities of defaults?\b[^.]*",
+    re.IGNORECASE,
+)
+# Openings and whole texts that tell the reader nothing.
+FILING_PREFIX = re.compile(
+    r"^(announcement under regulation 30 ?\(lodr\) ?-? ?|"
+    r"(announcement|intimation|discl?o?s?ure) (under|pursuant to) reg(ulation)?\.? ?30 of\b.{0,90}?\bregulations?,? ?2015\W*|"
+    r"(pursuant to|in terms of|in compliance with|in accordance with|with reference to)\b.{0,220}?\binform(ed)?\b.{0,40}?\bthat )",
+    re.IGNORECASE,
+)
+EMPTY_DETAIL = re.compile(
+    r"^((an )?(intimation|announcement|disclosure)|(as per |please find )?(the )?(attached|enclosed)\b.{0,60}|"
+    r"(announcement|intimation|discl?o?s?ure) (under|pursuant to) reg(ulation)?\.? ?30\b.{0,60})$",
+    re.IGNORECASE,
+)
+
+
+def is_official_order(text: str) -> bool:
+    return bool(OFFICIAL_ORDER.search(PRICE_TAX.sub("", text)))
+
 
 def classify_flag(text: str, is_subject: Callable[[str], bool] = lambda before: True) -> Optional[Dict[str, str]]:
     """First matching flag. `is_subject` checks the words before the match, so that
@@ -62,6 +100,8 @@ def classify_flag(text: str, is_subject: Callable[[str], bool] = lambda before: 
     for tone, pattern, label in FLAGS:
         match = re.search(pattern, text, re.IGNORECASE)
         if match and is_subject(text[: match.start()]):
+            if label == "Order win" and is_official_order(text):
+                continue
             return {"tone": tone, "label": label}
     return None
 
@@ -197,11 +237,26 @@ def build_ipo(
     return record
 
 
-def untracked_issues(ipos: Iterable[Any], bse: BseData, *, today: date) -> List[Any]:
-    """BSE issues that discovery has not stored: ones it has yet to pick up, and SME ones that closed before
-    BSE was tracked. Main-board issues list on both exchanges, so an old one missing here is left out."""
+def untracked_issues(
+    ipos: Iterable[Any], bse: BseData, *, today: date, nse_issues: Iterable[Dict[str, Any]] = (),
+) -> List[Any]:
+    """Issues that discovery has not stored: ones on either exchange it has yet to pick up, and BSE SME ones that
+    closed before BSE was tracked. Main-board issues list on both exchanges, so an old one missing here is left out."""
     known = {name_key(ipo.company_name) for ipo in ipos}
     found = []
+    for row in nse_issues:
+        key, opens, closes = name_key(row["company_name"]), *(_nse_datetime(row.get(f"verified_{end}_date")) for end in ("open", "close"))
+        if key in known or not row.get("symbol") or not opens or not closes or closes.date() < today:
+            continue
+        known.add(key)
+        found.append(SimpleNamespace(
+            symbol=row["symbol"], company_name=row["company_name"], issue_type=row["issue_type"],
+            status="IPO_DISCOVERED", untracked=True,
+            verified_open_date=opens.date(), verified_close_date=closes.date(),
+            announced_open_date=opens.date(), announced_close_date=closes.date(),
+            min_price=row["min_price"], max_price=row["max_price"], issue_size_cr=row["issue_size_cr"],
+            gmp_snapshots=[], subscription_snapshots=[],
+        ))
     for key, issue in bse.issues.items():
         sme = issue["issue_type"] == "SME"
         if key in known or (issue["closes"] < today and not sme):
@@ -353,19 +408,22 @@ def recent_filings(rows: List[Dict[str, Any]], *, today: date, days: int = 30, l
         detail = re.sub(r"^.{0,90}? has (informed|submitted to) the Exchange (regarding |about |that )?", "", detail, flags=re.IGNORECASE)
         detail = re.sub(r"\s+", " ", detail).strip(" '\".")
         titled = re.match(r"^a press release dated .{5,30}?, titled \"?(.+)$", detail, re.IGNORECASE)
-        detail = titled.group(1) if titled else detail
-        if detail.lower() == title.lower():
-            detail = ""
-        if re.match(r"^discl?o?s?ure under reg(ulation)?\.? ?30\b", detail, re.IGNORECASE) and len(detail) < 120:
+        detail = text = titled.group(1) if titled else detail
+        detail = FILING_PREFIX.sub("", detail)
+        detail = detail[:1].upper() + detail[1:] if detail != text else detail
+        if detail.lower() == title.lower() or EMPTY_DETAIL.match(detail):
             detail = ""
         if not detail and re.fullmatch(r"(general )?updates?|general|press release|announcement", title, re.IGNORECASE):
             continue  # nothing to tell the reader
+        flag = classify_flag(FORM_NAMES.sub("", f"{title}. {detail}"))
+        if not flag and FILED_ORDER.search(detail) and not is_official_order(detail):
+            flag = {"tone": "good", "label": "Order win"}
         filings.append({
             "title": title,
             "detail": detail if len(detail) <= 200 else detail[:200].rsplit(" ", 1)[0] + "…",
             "url": url,
             "at": at.isoformat(),
-            "flag": classify_flag(f"{title}. {detail}"),
+            "flag": flag,
         })
     filings.sort(key=lambda item: item["at"], reverse=True)
     return filings[:limit]
@@ -494,6 +552,7 @@ def build_site(
     price_date: Optional[date],
     prices: Dict[str, Dict[str, float]],
     bse: Optional[BseData] = None,
+    nse_issues: Iterable[Dict[str, Any]] = (),
     problems: Optional[List[str]] = None,
     now: Optional[datetime] = None,
 ) -> Dict[str, Any]:
@@ -501,7 +560,7 @@ def build_site(
     problems, bse, ipos = list(problems or []), bse or BseData(), list(ipos)
     today = now.astimezone(IST).date()
     records = [
-        record for ipo in [*ipos, *untracked_issues(ipos, bse, today=today)]
+        record for ipo in [*ipos, *untracked_issues(ipos, bse, today=today, nse_issues=nse_issues)]
         if (record := build_ipo(
             ipo, now=now, live_subscription=live_subscription, prices=prices, companies=companies, bse=bse,
         ))

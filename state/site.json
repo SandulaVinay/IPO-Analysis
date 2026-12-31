@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:17:32+00:00",
+  "generated_at": "2026-12-31T22:09:48+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -123,21 +123,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-12-30",
+      "listed_on": null,
       "name": "Supreet Chemicals Limited",
       "opens": "2026-12-22",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 142.0,
       "price_low": 134.0,
-      "price_now": 149.73,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 296.72,
       "subscription": 28.58,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SUPREET",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SUPREET",
-      "vs_issue_pct": 5.4
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -146,21 +146,21 @@
       "expected_gain_pct": 27.6,
       "gmp": 27.0,
       "kind": "Main board",
-      "listed_on": "2026-12-30",
+      "listed_on": null,
       "name": "Sagar Defence Engineering Limited",
       "opens": "2026-12-22",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 98.0,
       "price_low": 93.0,
-      "price_now": 94.99,
+      "price_now": null,
       "reason": "Bids cover 1.3x of the shares (needs 10x).",
       "size_cr": 2003.7,
       "subscription": 1.3,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SDE",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SDE",
-      "vs_issue_pct": -3.1
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -192,21 +192,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-12-30",
+      "listed_on": null,
       "name": "Krishna Buildspace Limited",
       "opens": "2026-12-22",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 136.0,
       "price_low": 129.0,
-      "price_now": 127.41,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 94.25,
       "subscription": 4.15,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "KBUILD",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=KBUILD",
-      "vs_issue_pct": -6.3
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -238,21 +238,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-29",
+      "listed_on": null,
       "name": "Eco Fuel Systems (India) Limited",
       "opens": "2026-12-21",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 108.0,
       "price_low": 102.0,
-      "price_now": 77.2,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 64.83,
       "subscription": 3.75,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "ECOFUEL",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ECOFUEL",
-      "vs_issue_pct": -28.5
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -264,18 +264,18 @@
       "listed_on": null,
       "name": "NDR InvIT Trust",
       "opens": "2026-12-18",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 145.0,
       "price_low": 144.0,
-      "price_now": 145.8,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 415.36,
       "subscription": 0.55,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "NDRINVIT",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=NDRINVIT",
-      "vs_issue_pct": 0.6
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -307,21 +307,21 @@
       "expected_gain_pct": 56.2,
       "gmp": 303.0,
       "kind": "Main board",
-      "listed_on": "2026-12-28",
+      "listed_on": null,
       "name": "Anjali Labtech Limited",
       "opens": "2026-12-18",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 539.0,
       "price_low": 512.0,
-      "price_now": 821.95,
+      "price_now": null,
       "reason": "The grey market pointed to a 56.2% listing gain and bids covered 61.9x of the shares.",
       "size_cr": 810.61,
       "subscription": 61.91,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "ANJALILAB",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ANJALILAB",
-      "vs_issue_pct": 52.5
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -330,21 +330,21 @@
       "expected_gain_pct": 3.3,
       "gmp": 5.0,
       "kind": "Main board",
-      "listed_on": "2026-12-24",
+      "listed_on": null,
       "name": "Ujin Pharma Limited",
       "opens": "2026-12-17",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 153.0,
       "price_low": 145.0,
-      "price_now": 190.45,
+      "price_now": null,
       "reason": "Expected gain is 3.3% (needs 10%) and bids cover 2.6x of the shares (needs 10x).",
       "size_cr": 205.11,
       "subscription": 2.6,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "UJINPHARMA",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=UJINPHARMA",
-      "vs_issue_pct": 24.5
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -353,21 +353,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-12-24",
+      "listed_on": null,
       "name": "Hotel Polo Towers Limited",
       "opens": "2026-12-17",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 268.0,
       "price_low": 255.0,
-      "price_now": 234.95,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 298.95,
       "subscription": 0.53,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "HOTELPOLO",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=HOTELPOLO",
-      "vs_issue_pct": -12.3
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -376,21 +376,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-24",
+      "listed_on": null,
       "name": "Harit Industries Limited",
       "opens": "2026-12-17",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 120.0,
       "price_low": 114.0,
-      "price_now": 89.3,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 73.67,
       "subscription": 2.93,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "HARITIND",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=HARITIND",
-      "vs_issue_pct": -25.6
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "APPLY",
@@ -399,21 +399,21 @@
       "expected_gain_pct": 21.2,
       "gmp": 90.0,
       "kind": "Main board",
-      "listed_on": "2026-12-24",
+      "listed_on": null,
       "name": "Carlsberg India Limited",
       "opens": "2026-12-17",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 425.0,
       "price_low": 404.0,
-      "price_now": 511.25,
+      "price_now": null,
       "reason": "The grey market pointed to a 21.2% listing gain and bids covered 13.4x of the shares.",
       "size_cr": 2570.96,
       "subscription": 13.39,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "CARLINDIA",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=CARLINDIA",
-      "vs_issue_pct": 20.3
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -422,21 +422,21 @@
       "expected_gain_pct": 3.2,
       "gmp": 26.0,
       "kind": "Main board",
-      "listed_on": "2026-12-24",
+      "listed_on": null,
       "name": "APPL Containers Limited",
       "opens": "2026-12-17",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 819.0,
       "price_low": 774.0,
-      "price_now": 856.95,
+      "price_now": null,
       "reason": "Expected gain is 3.2% (needs 10%) and bids cover 3.1x of the shares (needs 10x).",
       "size_cr": 214.7,
       "subscription": 3.1,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "APPLCONTNR",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=APPLCONTNR",
-      "vs_issue_pct": 4.6
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -445,21 +445,21 @@
       "expected_gain_pct": 0.9,
       "gmp": 1.0,
       "kind": "Main board",
-      "listed_on": "2026-12-23",
+      "listed_on": null,
       "name": "Svatantra Microfin Limited",
       "opens": "2026-12-16",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 110.0,
       "price_low": 104.0,
-      "price_now": 106.93,
+      "price_now": null,
       "reason": "Expected gain is 0.9% (needs 10%) and bids cover 1.0x of the shares (needs 10x).",
       "size_cr": 1571.11,
       "subscription": 1.0,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SVATANTRA",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SVATANTRA",
-      "vs_issue_pct": -2.8
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -468,21 +468,21 @@
       "expected_gain_pct": 8.3,
       "gmp": 6.0,
       "kind": "Main board",
-      "listed_on": "2026-12-23",
+      "listed_on": null,
       "name": "Sillverton Industries Limited",
       "opens": "2026-12-16",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 72.0,
       "price_low": 68.0,
-      "price_now": 67.01,
+      "price_now": null,
       "reason": "Expected gain is 8.3% (needs 10%) and bids cover 5.3x of the shares (needs 10x).",
       "size_cr": 305.05,
       "subscription": 5.32,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SILLVERTON",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SILLVERTON",
-      "vs_issue_pct": -6.9
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -537,21 +537,21 @@
       "expected_gain_pct": 18.0,
       "gmp": 35.0,
       "kind": "SME",
-      "listed_on": "2026-12-22",
+      "listed_on": null,
       "name": "Dasra Healthcare Limited",
       "opens": "2026-12-15",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 194.0,
       "price_low": 184.0,
-      "price_now": 125.8,
+      "price_now": null,
       "reason": "Bids cover 2.1x of the shares (needs 10x).",
       "size_cr": 72.75,
       "subscription": 2.08,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "DASRA",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=DASRA",
-      "vs_issue_pct": -35.2
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -560,21 +560,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-22",
+      "listed_on": null,
       "name": "Alps Digital Devices Limited",
       "opens": "2026-12-15",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 118.0,
       "price_low": 112.0,
-      "price_now": 111.6,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 40.65,
       "subscription": 20.44,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "ADD",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ADD",
-      "vs_issue_pct": -5.4
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -583,21 +583,21 @@
       "expected_gain_pct": 7.7,
       "gmp": 1.0,
       "kind": "Main board",
-      "listed_on": "2026-12-18",
+      "listed_on": null,
       "name": "Oravel Stays Limited",
       "opens": "2026-12-11",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 13.0,
       "price_low": 12.0,
-      "price_now": 16.91,
+      "price_now": null,
       "reason": "Expected gain is 7.7% (needs 10%) and bids cover 1.0x of the shares (needs 10x).",
       "size_cr": 1996.63,
       "subscription": 0.98,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "PRISMOYO",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=PRISMOYO",
-      "vs_issue_pct": 30.1
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -629,21 +629,21 @@
       "expected_gain_pct": 40.9,
       "gmp": 52.0,
       "kind": "Main board",
-      "listed_on": "2026-12-18",
+      "listed_on": null,
       "name": "Atomberg Technologies Limited",
       "opens": "2026-12-11",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 127.0,
       "price_low": 120.0,
-      "price_now": 172.9,
+      "price_now": null,
       "reason": "The grey market pointed to a 40.9% listing gain and bids covered 26.2x of the shares.",
       "size_cr": 733.25,
       "subscription": 26.16,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "ATOMBERG",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ATOMBERG",
-      "vs_issue_pct": 36.1
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -652,21 +652,21 @@
       "expected_gain_pct": 2.8,
       "gmp": 5.0,
       "kind": "Main board",
-      "listed_on": "2026-12-17",
+      "listed_on": null,
       "name": "Social Worth Technologies Limited",
       "opens": "2026-12-10",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 179.0,
       "price_low": 170.0,
-      "price_now": 220.86,
+      "price_now": null,
       "reason": "Expected gain is 2.8% (needs 10%) and bids cover 1.7x of the shares (needs 10x).",
       "size_cr": 1011.79,
       "subscription": 1.7,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "FIBE",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=FIBE",
-      "vs_issue_pct": 23.4
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "APPLY",
@@ -675,21 +675,21 @@
       "expected_gain_pct": 19.4,
       "gmp": 82.0,
       "kind": "Main board",
-      "listed_on": "2026-12-17",
+      "listed_on": null,
       "name": "Lalbaba Engineering Limited",
       "opens": "2026-12-10",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 422.0,
       "price_low": 400.0,
-      "price_now": 550.8,
+      "price_now": null,
       "reason": "The grey market pointed to a 19.4% listing gain and bids covered 38.7x of the shares.",
       "size_cr": 714.13,
       "subscription": 38.66,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "LALBABA",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=LALBABA",
-      "vs_issue_pct": 30.5
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -698,21 +698,21 @@
       "expected_gain_pct": 0.6,
       "gmp": 2.0,
       "kind": "Main board",
-      "listed_on": "2026-12-16",
+      "listed_on": null,
       "name": "Veritas Finance Limited",
       "opens": "2026-12-09",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 351.0,
       "price_low": 333.0,
-      "price_now": 295.85,
+      "price_now": null,
       "reason": "Expected gain is 0.6% (needs 10%) and bids cover 0.6x of the shares (needs 10x).",
       "size_cr": 857.96,
       "subscription": 0.56,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "VERITASFIN",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=VERITASFIN",
-      "vs_issue_pct": -15.7
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -744,21 +744,21 @@
       "expected_gain_pct": 1.5,
       "gmp": 2.0,
       "kind": "Main board",
-      "listed_on": "2026-12-16",
+      "listed_on": null,
       "name": "InCred Holdings Limited",
       "opens": "2026-12-09",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 130.0,
       "price_low": 123.0,
-      "price_now": 148.37,
+      "price_now": null,
       "reason": "Expected gain is 1.5% (needs 10%) and bids cover 1.9x of the shares (needs 10x).",
       "size_cr": 1067.32,
       "subscription": 1.91,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "INCRDFIN",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=INCRDFIN",
-      "vs_issue_pct": 14.1
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -767,21 +767,21 @@
       "expected_gain_pct": 1.9,
       "gmp": 2.0,
       "kind": "SME",
-      "listed_on": "2026-12-16",
+      "listed_on": null,
       "name": "Aditya Creative Ornaments Limited",
       "opens": "2026-12-09",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 106.0,
       "price_low": 101.0,
-      "price_now": 102.0,
+      "price_now": null,
       "reason": "Expected gain is 1.9% (needs 10%) and bids cover 1.4x of the shares (needs 10x).",
       "size_cr": 48.81,
       "subscription": 1.4,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "ACOL",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ACOL",
-      "vs_issue_pct": -3.8
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -813,21 +813,21 @@
       "expected_gain_pct": 0.9,
       "gmp": 2.0,
       "kind": "Main board",
-      "listed_on": "2026-12-15",
+      "listed_on": null,
       "name": "Milestone Gears Limited",
       "opens": "2026-12-08",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 222.0,
       "price_low": 211.0,
-      "price_now": 267.16,
+      "price_now": null,
       "reason": "Expected gain is 0.9% (needs 10%) and bids cover 0.5x of the shares (needs 10x).",
       "size_cr": 718.08,
       "subscription": 0.45,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "MILEGEARS",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MILEGEARS",
-      "vs_issue_pct": 20.3
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -836,21 +836,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-12-15",
+      "listed_on": null,
       "name": "Mehta Hitech Industries Limited",
       "opens": "2026-12-08",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 240.0,
       "price_low": 225.0,
-      "price_now": 232.87,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 108.32,
       "subscription": 51.3,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "MEHTAHITEC",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MEHTAHITEC",
-      "vs_issue_pct": -3.0
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -859,21 +859,21 @@
       "expected_gain_pct": 14.8,
       "gmp": 12.0,
       "kind": "SME",
-      "listed_on": "2026-12-14",
+      "listed_on": null,
       "name": "Yogiraj Powertech Limited",
       "opens": "2026-12-07",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 81.0,
       "price_low": 81.0,
-      "price_now": 39.5,
+      "price_now": null,
       "reason": "Bids cover 1.7x of the shares (needs 10x).",
       "size_cr": 52.73,
       "subscription": 1.71,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "YOGIRAJ",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=YOGIRAJ",
-      "vs_issue_pct": -51.2
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -882,21 +882,21 @@
       "expected_gain_pct": 4.3,
       "gmp": 3.0,
       "kind": "SME",
-      "listed_on": "2026-12-14",
+      "listed_on": null,
       "name": "Shreyas Fabtech Limited",
       "opens": "2026-12-07",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 70.0,
       "price_low": 66.0,
-      "price_now": 83.45,
+      "price_now": null,
       "reason": "Expected gain is 4.3% (needs 10%) and bids cover 7.2x of the shares (needs 10x).",
       "size_cr": 28.94,
       "subscription": 7.22,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SFABTECH",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SFABTECH",
-      "vs_issue_pct": 19.2
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -905,21 +905,21 @@
       "expected_gain_pct": 3.3,
       "gmp": 5.0,
       "kind": "Main board",
-      "listed_on": "2026-12-14",
+      "listed_on": null,
       "name": "Gujarat Victory Forgings Limited",
       "opens": "2026-12-07",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 152.0,
       "price_low": 142.0,
-      "price_now": 164.55,
+      "price_now": null,
       "reason": "Expected gain is 3.3% (needs 10%) and bids cover 1.8x of the shares (needs 10x).",
       "size_cr": 196.84,
       "subscription": 1.79,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "GUJVICTORY",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=GUJVICTORY",
-      "vs_issue_pct": 8.3
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -951,21 +951,21 @@
       "expected_gain_pct": 1.1,
       "gmp": 2.0,
       "kind": "Main board",
-      "listed_on": "2026-12-11",
+      "listed_on": null,
       "name": "Travelstack Tech Limited",
       "opens": "2026-12-04",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 175.0,
       "price_low": 166.0,
-      "price_now": 141.35,
+      "price_now": null,
       "reason": "Expected gain is 1.1% (needs 10%) and bids cover 0.6x of the shares (needs 10x).",
       "size_cr": 364.46,
       "subscription": 0.6,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "TRAVELPLUS",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=TRAVELPLUS",
-      "vs_issue_pct": -19.2
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -974,21 +974,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-12-11",
+      "listed_on": null,
       "name": "TMC Transformers (India) Limited",
       "opens": "2026-12-04",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 642.0,
       "price_low": 611.0,
-      "price_now": 788.2,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 319.03,
       "subscription": 1.85,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "TMCINDIA",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=TMCINDIA",
-      "vs_issue_pct": 22.8
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -997,21 +997,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-11",
+      "listed_on": null,
       "name": "Shree Balajee Tapes and Packaging Limited",
       "opens": "2026-12-04",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 114.0,
       "price_low": 114.0,
-      "price_now": 135.0,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 16.54,
       "subscription": 2.54,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SBTAPES",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SBTAPES",
-      "vs_issue_pct": 18.4
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "NEUTRAL",
@@ -1020,21 +1020,21 @@
       "expected_gain_pct": 1.3,
       "gmp": 6.0,
       "kind": "Main board",
-      "listed_on": "2026-12-11",
+      "listed_on": null,
       "name": "Integris Medtech Limited",
       "opens": "2026-12-04",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 473.0,
       "price_low": 450.0,
-      "price_now": 567.35,
+      "price_now": null,
       "reason": "Expected gain is 1.3% (needs 10%) and bids cover 1.4x of the shares (needs 10x).",
       "size_cr": 617.01,
       "subscription": 1.43,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "INTEGRIS",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=INTEGRIS",
-      "vs_issue_pct": 19.9
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1066,21 +1066,21 @@
       "expected_gain_pct": 35.0,
       "gmp": 230.0,
       "kind": "Main board",
-      "listed_on": "2026-12-10",
+      "listed_on": null,
       "name": "Encube Ethicals Limited",
       "opens": "2026-12-03",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 657.0,
       "price_low": 625.0,
-      "price_now": 1084.35,
+      "price_now": null,
       "reason": "The grey market pointed to a 35.0% listing gain and bids covered 49.6x of the shares.",
       "size_cr": 2085.83,
       "subscription": 49.56,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "ENCUBE",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=ENCUBE",
-      "vs_issue_pct": 65.0
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1089,21 +1089,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-12-09",
+      "listed_on": null,
       "name": "Swara Baby Products Limited",
       "opens": "2026-12-02",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 111.0,
       "price_low": 105.0,
-      "price_now": 110.02,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 592.54,
       "subscription": 0.15,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SWARA",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SWARA",
-      "vs_issue_pct": -0.9
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1112,21 +1112,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-12-09",
+      "listed_on": null,
       "name": "Monomark Engineering (India) Limited",
       "opens": "2026-12-02",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 65.0,
       "price_low": 60.0,
-      "price_now": 100.54,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 122.91,
       "subscription": 4.59,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "MONOMARK",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MONOMARK",
-      "vs_issue_pct": 54.7
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1135,21 +1135,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-12-08",
+      "listed_on": null,
       "name": "Matangi Rubber Limited",
       "opens": "2026-12-01",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 172.0,
       "price_low": 163.0,
-      "price_now": 129.6,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 87.61,
       "subscription": 17.97,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "MATANGI",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MATANGI",
-      "vs_issue_pct": -24.7
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1158,21 +1158,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-08",
+      "listed_on": null,
       "name": "A J Packaging Limited",
       "opens": "2026-12-01",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 180.0,
       "price_low": 175.0,
-      "price_now": 202.5,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 38.88,
       "subscription": 7.79,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "AJPACK",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=AJPACK",
-      "vs_issue_pct": 12.5
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1181,21 +1181,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-04",
+      "listed_on": null,
       "name": "Airpro Technology India Limited",
       "opens": "2026-11-27",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 99.0,
       "price_low": 99.0,
-      "price_now": 73.05,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 35.64,
       "subscription": 1.03,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "AIRPRO",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=AIRPRO",
-      "vs_issue_pct": -26.2
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1204,21 +1204,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-12-03",
+      "listed_on": null,
       "name": "Foodlink F&B Holdings (India) Limited",
       "opens": "2026-11-26",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 191.0,
       "price_low": 181.0,
-      "price_now": 140.53,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 200.05,
       "subscription": 2.01,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "FOODLINK",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=FOODLINK",
-      "vs_issue_pct": -26.4
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1227,21 +1227,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-02",
+      "listed_on": null,
       "name": "Shree Siddhivinayak Greentech Industries Limited",
       "opens": "2026-11-25",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 142.0,
       "price_low": 130.0,
-      "price_now": 50.15,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 93.66,
       "subscription": 1.65,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SHREESIDHI",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SHREESIDHI",
-      "vs_issue_pct": -64.7
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1250,21 +1250,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-11-27",
+      "listed_on": null,
       "name": "Watrana Rentals Limited",
       "opens": "2026-11-19",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 245.0,
       "price_low": 232.0,
-      "price_now": 221.6,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 86.14,
       "subscription": 139.76,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "WATRANA",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=WATRANA",
-      "vs_issue_pct": -9.6
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1273,21 +1273,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-11-27",
+      "listed_on": null,
       "name": "Mahanadi Coalfields Limited",
       "opens": "2026-11-19",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 136.0,
       "price_low": 129.0,
-      "price_now": 128.35,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 6705.73,
       "subscription": 0.63,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "MAHACOAL",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MAHACOAL",
-      "vs_issue_pct": -5.6
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1296,21 +1296,21 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "Main board",
-      "listed_on": "2026-11-26",
+      "listed_on": null,
       "name": "Crystal Crop Protection Limited",
       "opens": "2026-11-18",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 272.0,
       "price_low": 259.0,
-      "price_now": 192.92,
+      "price_now": null,
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
       "size_cr": 331.03,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "CRYSTALCP",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=CRYSTALCP",
-      "vs_issue_pct": -29.1
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null
     },
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1382,8 +1382,10 @@
       "vs_issue_pct": 33.0
     }
   ],
-  "price_date": "2026-12-31",
-  "problems": [],
+  "price_date": null,
+  "problems": [
+    "NSE could not be refreshed"
+  ],
   "rules": {
     "apply_min_gain_pct": 10.0,
     "apply_min_subscription_times": 10.0,
@@ -1393,26 +1395,16 @@
   },
   "schema_version": 1,
   "track_record": {
-    "APPLY": {
-      "above_issue": 5,
-      "average_pct": 40.9,
-      "count": 5
-    },
-    "NEUTRAL": {
-      "above_issue": 9,
-      "average_pct": 1.6,
-      "count": 17
-    },
     "UNABLE_TO_ASSESS": {
-      "above_issue": 13,
-      "average_pct": -9.1,
-      "count": 33
+      "above_issue": 7,
+      "average_pct": -11.3,
+      "count": 13
     }
   },
   "watchlist": [
     {
       "bse_code": null,
-      "change_pct": 0.8,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -1504,7 +1496,7 @@
         }
       ],
       "next_event": null,
-      "price": 1231.0,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-30T21:32:55+05:30",
@@ -1522,7 +1514,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 3.6,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -1595,6 +1587,13 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOallsZ3lJZzRBQnFjRzBJYlQ2QXNhRmhJVmZWOUxIdkVzUEVXSGU2RGI4UkNYWVpYWk5YbTlYclpwRmRBN05lTkZHUTZlOF9kUU1WWHQyYnNpS2dSWW5ObVktRTFqMGMwNWExN3JuVjRLeVo3eEtucTdyVkxfUUJqYnpWWVJqOTk4a1dTbEJMb2FnR0hpVEVRaDVyTkNpVjFZUmJGTFRDZUFvSVBKa0xRVtIBtgFBVV95cUxQbGVtSHJxZkxVcVBSemppUVVUZy1TejdDcFN5UDE0cXRQQ3VUY3g0S0lXMnpwa0pyRXpDSXdnRnpQVEZZamp2amNaWU9fTFFkRFYtZmlUUzNoLWs3N296YmpSRGM1S2xpNERsdmItTVg3Z0VCaXRaNV81X2F5TGNoZVpQMm5yamF3X2FleUhKb2dnSTdPNmphNjgwRGh6c2UtZ1k5SS0yeWxQZUtzTkNmRGNkS1lIZw?oc=5"
         },
         {
+          "at": "2026-12-31T09:42:13+00:00",
+          "flag": null,
+          "source": "Business Today",
+          "title": "TCS, Wipro, Infosys: How IT shares performed in 2026 and what lies ahead?",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY19BVXU0UmFKcy1NN0haMEk2MlRwRXN0WmRiYWllWllwTTU4OWRIQkpxRWdyMHZQNUJaVFdwNDNpcmZpZnpyVGRzX2xKaUphYWtjZEktTWNyQzViRlpDdWZuVDRmRTlBa0w4QUZrTVllY3p0dEhERXJXZ0VnZk1LVHdiYUtjVWZLR1BXWlIwSmg5M2prV2s3SFM0TnhGaUxnNWpPcGt4ZFpSX3lwTmp6Rk15Y3NCeDlfa0hsam1laGFWZW9GQ1MtSV9rZFIxejJ4akNV0gHYAUFVX3lxTE5vODA1ZGNWbXc2TFFVMmZkRWMycWpCTEVueU5hbHBseVVYRC13NWZncmNPOUVETm5Gakd0MTM2aklwaE55RDZaYzAwaWpzUFVkbWJncDN0ZHJ0TENYQ245R0JiWTlNNUhYZjFMek5ZN3VGRk9EWWZzOW4zRTZMWGtIYm5BRVdRaVZPWE5qQmlPTklXa3hGalcyYmlBVjhUQkFCOXRIVGFuOWF4M3hrODMwYTdDZGZFTlFnWDBHLTdUWWNLSnJUcm1UREpWUjJXZzJqVFo3VkFzQg?oc=5"
+        },
+        {
           "at": "2026-12-31T09:30:54+00:00",
           "flag": null,
           "source": "Livemint",
@@ -1602,25 +1601,18 @@
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYVI5b19RWWxDRmxpdWpoVUVtTEJiOUtWZk9IV3BZTlRBQ1MyVURCSThaQ2hnZFhJTVJpeGR1b2hUOEU2UHgzcllGVzBCdkhXMExBOHJ5OUx2ZEpzSldCdk1MWjBOVGlIZ1k5cXR5anhqRk1ONVh4U1JnTVVSSV81VGxMeWw2ak9Nd3NyZXhmVm44WmhLVUpyUmpHQUJwbVNMOUlrVXItbVJvSFNPalhDelZmanB2dXREeklLN29sQ2thenBGdDZ3dnlCZ25xQ2lFZ1VVQkFfbHpGUkFoRkRPRXo3SC1pRjVjc1B6dUREM0pKbGJUa3dFMnI4ZWNUOEZmcnJ3cldSVVlHazDSAZACQVVfeXFMUEVDZWx4RnJEdmFYcXhqbWYwRzRTN0NwdXM2dkhqcmIxV0ZHYnRfd0hISkFtX0tuNnBUWlhscVBQLVhpUG1LMWJsQzB2V0dnVFZlZGZxeUVpQ2NZSE5zNXBWZHRkSk5sMUhNYnVucm5hb1JZMDlLNExuMVMtRk5WNEloWi11N0JHSVZsanpmQ20zRng3WkgtUG1IOW5RMEFHZUd3NXZJOUEzUkY0LTNtT29hQjNXbFVUcDVRUm8wcDB1OHRUbFVqV2JYWFcwWG1ENDFJYTF0UGxtRzVyc0dyT1A5OGM5YzRKTlE1bF9Ob0lKZTZlcU42OGQtVG15cVBUUXllcGtfZTA5X0dHNzV6aXg?oc=5"
         },
         {
-          "at": "2026-12-31T08:25:21+00:00",
-          "flag": null,
-          "source": "BusinessLine",
-          "title": "TCS shares gain 3% ahead of Jan 12 results",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckpuSHZOZFNsVEhvYnRKTEt3TmdZSklQdGFDMGJhOHZCcnl0UXNFT1ozMXRqRjNibHZOYmdJV3REdV9xMXBxYlVRRmNvQnN1d1ZkdDJ6OUZHaURIZ3FqVm9VVk1hQVFYQW1TZkZvVXFDbE81RE1Sdm1LSzFkcGw3ZGVoRW9ZVi03ak5MZi1LbG13RDY0elVNODA3dVl0dlBiS1RBSGcxQi13M0tTeEU5NUV0NXd6TlRrUDZNdDFNLUNCQdIByAFBVV95cUxQNmxSTGJtNVg5LVdXVkhidGtnakJFUW1RZjZ4SjdITW1DaEtUcDV3RmlWa2lXb041N2lVdzBVMXdIRlN2dUZKYUZCQUFMOTZwaWc3MU51MHlNYTY0TjBIQlhndDlOZDU5VEFBNWxhYURuc2tHNkdIZDE0R2ozc3VvdW5wNW9HNTFBRUxfcm01QTdmWDdzYnE0ajdxN3dOd2dpbDBrVnp4aEkwTi1JTVhUV2VacHgwa3ZZVG5xOEFidG5HZ3NTWm11NQ?oc=5"
-        },
-        {
-          "at": "2026-12-31T02:49:38+00:00",
+          "at": "2026-12-31T02:14:28+00:00",
           "flag": null,
           "source": "NDTV Profit",
-          "title": "IT Q3 Earnings Preview: Nomura Expects Persistent, Coforge To Outpace TCS, Infosys; Rupee May Squeeze Margins",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNd1NHd3h1OTMyME1aTzBaSkZsdlRSODZncFNYNS15ZGdLTEFuckh1cjMxUHF0NEFmZHp1VVA1aEV5SjZFbENuVEEyRGJESElNbWQyclNkb0lENEJGSENBa1JiNkRXb1NuY3hXUDJoODdvNlFsYzd3T1BnR1JpU2tBVHNwaklDMC13Q0x6aGxjdm56eU1LcUdnWE1RQVRueEo5d2hzeEJGREY0aDVuOEZTMXczUVpiMkp2bXphUVVDb2xRQlhYRlRBM0hUdGcwR284bkphb1pIZ1NuX2JzVHEwTC1MbWo1SnRsWEhFTzMzOXMyV2Q2VjhiNG5kaDVwTXJSMWNoT3d3OGVqSWt2cGwwTldKS3BITEVaSG1OdXVWMNIBpwJBVV95cUxQeVJjUExUR2pCOGdPVkRqTlNpaUxKRFhzNjZVcWZwa2ptNmxGRHlNMGw5cGtXdGtEVnpqN0VZQ1BRMHdzNFYtMkFRVkNibkgzQVo3RHpiRmtlZGIzdU5hNWlkY2tsSWItZUEyNHlhLVJTS3haZ3gtVVRfOHdRUFotYzY0WjRvQVQ3dXNPWWIxSngxdndpWWdaUXBsLVdXeFk4b0E2TXJIcElpSEVQSkRhYUJQSl9YNFBSRjROcThmeWdUVmlSZl9HQVpraGpZN2FOTDBGTktVTlFJLXlwaV9tcWhIZjFRVnY2SG5EWTlwcXRSaTBIaFJQcU1oMGlkOFNTNExQMlRNangxWWE1eUllMkRiS2U5N0RaQWxGcXJ5VFllZUpYeXM4?oc=5"
+          "title": "TCS, Infosys, Wipro, HCLTech: Citi Stays Bearish On IT Stocks, Sees Muted Earnings Growth Through FY29",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWHduc3NhcHdLTzEzdV94aHVfRU9RVHRGcmdkczlCUkM1YXAtWnFvSTdLaC1JZnpCQXFtVlpwa3ZETmVhQzVoQWs3NUNDVEoxOFpxdk85eDVlVGJLbUJfVEh4a2cyYmN3bDhzU3JnRmVRdEJJZW1aLTFqTWV0UzZPdVNXNVVyOHFwTy1CbWVaN1JScTV0WTI1TWFoS0YwX1hRcHBxTFp4YmJ0Y1U1N0VVQ2ZCVXVvaWt2RXY5NHdQN1JNRkx0dzZVUlhSZUZudUg5ekNrU0dqdUlVUmd1VlFzWHVnZHpmdDBxaC1qM2RJTWFpcm9CMF9sdFNCOVh1ZFUxellDcG4yeVdsUlJldGRHWm0tcjFOOElsdnFuTHFGWdIBpwJBVV95cUxPbE9sMVNXUm9xY3Jja0lSSTh6MXE1WHJGa1BEOWdaVXhfZUV3eTJpazZWeUVLUlBoQjd4c19lYlJNSHBxZk5GcDUtWV8yNmxUUU1lQ2xvR1F3SXJiQ3JOcGdRaXpCVmlRTVdOemFUQkxhSXJmODJMcWYwRnhOUUpZU3dtbWEwZW5rMVkwZ1NrN3E5MUsyZ0N6REtzYjlwc0kzN0RHYVBPOUZ1TlpGRXNrVi1yUUYzVlRnTWhhQU9xXzBjdFlYQktULWRNVld0WmdZcGV3LTdlQjc0MGZqUWFrS09BQlZaN2Q1aVU4aXE1MHNxR3dPVExaTzdTZ1Z6LUYyTl9iSTZQQ01hOGttMG8zek96NkI5OWtkZ0dxWGZOYlRQWDRINmxV?oc=5"
         }
       ],
       "next_event": {
         "on": "2027-01-12",
         "purpose": "Financial Results/Dividend"
       },
-      "price": 2518.9,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-08T22:07:33+05:30",
@@ -1673,7 +1665,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 0.4,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -1687,7 +1679,7 @@
       "name": "Clean Science and Technology",
       "news": [],
       "next_event": null,
-      "price": 607.1,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-31T16:56:16+05:30",
@@ -1705,7 +1697,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 2.1,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -1722,7 +1714,7 @@
       "name": "Godavari Biorefineries",
       "news": [],
       "next_event": null,
-      "price": 163.33,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-04T19:48:26+05:30",
@@ -1740,7 +1732,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 2.5,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -1818,7 +1810,7 @@
         }
       ],
       "next_event": null,
-      "price": 1061.4,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-21T17:12:44+05:30",
@@ -1836,7 +1828,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": -2.0,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [],
       "name": "Balu Forge Industries",
@@ -1850,7 +1842,7 @@
         }
       ],
       "next_event": null,
-      "price": 432.15,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-14T23:48:16+05:30",
@@ -1868,7 +1860,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 0.5,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -1923,6 +1915,13 @@
       "name": "Coal India",
       "news": [
         {
+          "at": "2026-12-31T18:24:44+00:00",
+          "flag": null,
+          "source": "Livemint",
+          "title": "Who is Anand? Meet Mahanadi Coalfields’ new Director (Technical), former Coal India executive",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeDBFNFU5RENiQjFLZUdJNGZEdzFJZmZFQ1FBclMxM0lxcHA5RTBQSG53QkN5UlFUWjJFajZwSzVoMEI5TjB4ODlhQlVQZkozdS1HT1JBaW9sMTd4a0xXWjgyVFA0MmI3TGI2SExhcnU2MmxpMGsxdXVnMzhCRC1wQXFUcUdpTllEVzBsb3hHeGxqZGg2LUk0ZmxkQjhaYURMZHY1ZkQ2Qm5YTm5lZWFxbWlpd1ZWMHRCLXZTYUUxYm1nZ2hiN0VTVmNKWkdDdU9pREllYmltZjVqcUhXWjVTdjB30gHnAUFVX3lxTE9mWE5JSkhZYjVOVjM2Q0UxM00wMndBWWI5ZDV5UmU1WUVpM25TLXM5RGZYRElSNU5EVFZScHc5TDh3aFNhaVpZaW5zYlhrRFdMY0dZcjVtdXptSUJLX05LU2J2cXhWdGdBNDlXaTliMXFyZzhlQjh0YmhKdWRfUG1IUXhwVjM0MWtpZEhZaks4a05xSVFTcC1wMWlOVG9YLWk1X2pIczhSbXZNczd6bzM1QWZOSzJYd0h4RXFKSkhXeUpKYTdJLVpjWm40NHptY2l1T3NmY3l2cmdYdzl3d2hZVEVpX0lRUQ?oc=5"
+        },
+        {
           "at": "2026-12-30T11:39:25+00:00",
           "flag": null,
           "source": "The Economic Times",
@@ -1959,17 +1958,10 @@
           "source": "Business Standard",
           "title": "At five of seven Coal India arms, 80% of output is from private miners",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlVZZDVVNURabE14SXVQUml5Y2xOUkxvSFlZTEt5ZE9aTDdoWXJWTnc4em5wTVo1c3g0b1VUR2Z5Tm94U0RlWURXeUZrcHhmWEVEQjZFSUc0OE5EMkxJbWNpMndYSDZJdTNaSzZMTlNTekh2WWNmNVpvRkZ1ZGV5cy1KRzdrZDVPWnFhbi1HS2wxTEdfVVp1STlYT3VVUE9ELWI2V3VoOWtTN2FiVW85ZUd6eFpZNEdtSUNQV0NTWFFQN3haSFotLXhwTEhUUE9nSlHSAdcBQVVfeXFMTXl3akUtN2dnVVFwV2xlYWJqaHM4MTBiLWRxQXhYWDh3c3NEc0tSeVV4ZTgyWEFaa29ucVZfWHg5RGM0QkIydGxraVlXTFJYSGd2Y2VKb2ZDT1poVFZDaXllRGYxM0RVY0x1eGpmME85SFlyMkgtODNpeUZ5bzdrd0Z2ckwwX2lmLWREQWxaS3BsazlXdlRxLWFNM2ltVVd5c0dla1hYNnA3b3N4dGJmdDB3VEdXZjhQaVEtRXI0SVF5MGpZSmdDN0N0UkFrQm1DV2NCWllhb2s?oc=5"
-        },
-        {
-          "at": "2026-12-27T13:33:16+00:00",
-          "flag": null,
-          "source": "Livemint",
-          "title": "PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVk1oQm5MZ2lmUmZwbmROX1hkWVdRa1pIRmhrUjVIVURQODlzd0xHclBkODhKVnRuRlhTRFdYU3ozdE8zbGFhR3NNU3FsYURVRFE4UkwzN2hmbVVXbTlhSnhBMWtubU1uSk5SbTQ0THBRYVZ0VUN4clBJdlMzV29sR2dVaWJNOFFsQ2oydU5WUWhRY3ZWZC1jc2R3cGRPOXBRMlJMZWFaSzBQQk9XWEc5QW1hWHFkOXdLY0JlclJJU2VocjBTVHNfV0I1anY2YjZNSXBqUnZ0cnU2dnJkTDNYRlhiNzhPYi1PTFJyRy1WaW1QVkHSAfgBQVVfeXFMUHBrNVpnVFBrUXUtUDNpaE12aUhWbkYzeTRXNjlDM3dhVmVySHpBdjE5RTVjTmV6SS1wVUJNVURXdnFRVjI4b1NoV2ZlYjFpSWV2ZE9UYUlINzZmWGpQc09zNklmbU8wMlBzUDFndEhCZ0R4dUx3Q3dxZWhTZTNLVTE5NDFQNWNRSWxlQURKM2NnZTBlM3J1UHRRSHhjVWhVa2RVVy1HRGQxS0ZRMzF0NXE5Rlo2NzVTckthM0VtU1FDeS1CUkJBTXdiZ20yVmFpc05hbGtKdkdwNEE4UmtTcFQ1eE1oVUliQXZMRnBCcFBUb0ZBQ1NKN0k?oc=5"
         }
       ],
       "next_event": null,
-      "price": 387.0,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-29T18:23:19+05:30",
@@ -1987,7 +1979,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": -1.7,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -2016,7 +2008,7 @@
         }
       ],
       "next_event": null,
-      "price": 5.34,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-14T22:21:08+05:30",
@@ -2034,13 +2026,13 @@
     },
     {
       "bse_code": null,
-      "change_pct": 5.1,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [],
       "name": "Electrosteel Castings",
       "news": [],
       "next_event": null,
-      "price": 54.32,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-13T17:37:51+05:30",
@@ -2058,7 +2050,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 1.1,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -2097,7 +2089,7 @@
         }
       ],
       "next_event": null,
-      "price": 477.8,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-30T16:32:12+05:30",
@@ -2182,7 +2174,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": -0.4,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -2239,7 +2231,7 @@
         }
       ],
       "next_event": null,
-      "price": 27.14,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-12T19:52:31+05:30",
@@ -2257,7 +2249,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": -0.6,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -2278,13 +2270,6 @@
       "name": "PG Electroplast",
       "news": [
         {
-          "at": "2026-12-29T03:12:50+00:00",
-          "flag": null,
-          "source": "The Economic Times",
-          "title": "PG Electroplast - Positive Breakout: These 4 stocks closed above their 200-DMAs",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRDRvNEF6Q29oYTFCckFhSEVYUzdLU2NtQVVHdVA2NWdjYzdoMFdPXzdieGFpR2Z1eFBKNmhOT2xScm03UG1ibjJtS0ZCNzYwbG5qQXoyUE1ZTzBtV2N4dVFwLUVEVldoYjAwc0p4WjlVOXJBcDFua3VwZTg5OW1veUgxSUV6b2lBVzV2Z290OU9WNFdFNzItb0FJdlp2VTFnODJRWHUyVXJWNEdzbXl5NkN1V0NrQzVyNGVET0dLeHNoQlpWNDE5aWc1N243eTg2M1VScmhpZ1NxbHFYdEhDNWZR?oc=5"
-        },
-        {
           "at": "2026-12-26T12:08:10+00:00",
           "flag": null,
           "source": "CNBC TV18",
@@ -2300,7 +2285,7 @@
         }
       ],
       "next_event": null,
-      "price": 517.95,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-27T20:35:10+05:30",
@@ -2342,7 +2327,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": -1.5,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [
         {
@@ -2409,7 +2394,7 @@
         }
       ],
       "next_event": null,
-      "price": 321.0,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-11T19:03:41+05:30",
@@ -2427,7 +2412,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 2.1,
+      "change_pct": null,
       "exchange": "NSE",
       "filings": [],
       "name": "Trent",
@@ -2476,7 +2461,7 @@
         }
       ],
       "next_event": null,
-      "price": 3378.0,
+      "price": null,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-29T19:45:09+05:30",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:36:06+00:00",
+  "generated_at": "2026-12-31T09:31:15+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1384,8 +1384,11 @@
   ],
   "price_date": "2026-12-30",
   "problems": [
-    "BALUFORGE: news could not be refreshed",
-    "RNITAI: results could not be refreshed"
+    "COALINDIA: news could not be refreshed",
+    "INTELLECT: news could not be refreshed",
+    "PGEL: news could not be refreshed",
+    "TATAPOWER: news could not be refreshed",
+    "TCS: news could not be refreshed"
   ],
   "rules": {
     "apply_min_gain_pct": 10.0,
@@ -1499,11 +1502,11 @@
           "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPM3g1OGhnZjFTOWFuZ284cXEwSUtrNmk0cksyZ0EyaTJ5Z2hTWW1JLXBPbTFGNmNtcUNqZ1gtNl9xVGVFVnNKYnlRM2ZuVDZkLW1hR3lDZTBTWXNzTjhpbFlGUkNfQ1JMOHYzMU5WY1VfMklCN1VPN3U3TVBRZmpMc1lIOE4wVzhEMElvMzZYM1k0NW1wLVRQZWtMdXRMOEhEaHF2X01UTHN4NjhxR1Rva3J3WHJ6Q2ZUZlRCSUZMQkZONXNXczVFcFBtMi15NENwdHhTVXc0d1RBZXFYeHJLbS1vdzZzN0FIRGlLZTN4NVRRM1owR3RoQ2t4eXlPR3dMU0lISjB1akRsdVhoOHFEUGZMYlBrYU9CeUsyZGtfR1RLa3NpQ0xVbGJtZ2s4VDZkSW40Qlk3N3BINmRzcDRUeEhWbmEwQjJzMkxqY2tyY0phZF9fY2lxOS1vQmRKXy1xVVRrR9IB6gJBVV95cUxNV2hNTTBjTmhaZ0FlUndjU29vVjc4azFodEJWeE94R1dsRk1qT2R5WWxCakIxbkpCakJ1R0J2WFU0b043cDhfeW43TWhPdXdySDg1ZndjOVpEdm9qS2dfWXBrSE5VRGFQUktpVjlZdjVNd0dRNlp3QVRLLUZKZklQMmNhUjd0cTdET00zdDJ2MDc4a0JQMi15bk1rV3NHZnk3VjU3M2lvN2s4ZHJnUWlwZFRfYzMxcWdrSnZyNDJNOXI3R1o5cF9yOFN6QlZMRlRMSHh0VVRnTFdVbHYwWG4wZEV0SmxWZDNmcGRLY3M1aXRDNHZxZlpXNzhIbU9GbFdJcUZ5Q1pITWJIdElaSGlTRllwYnBLR3p2Z3lub2ZaSklxUHVsUmZWX2FCSGp6TENVdHZGNTRraF8tOGxpMk4wNVp5dlFpUXo5UGFWWHZSNFRicF93dXNvT3EtTUdwNDJnUlh5SmZUcGhudw?oc=5"
         },
         {
-          "at": "2026-12-25T16:46:51+00:00",
+          "at": "2026-12-26T11:21:48+00:00",
           "flag": null,
-          "source": "CNBC TV18",
-          "title": "LCC Projects bags ₹46.97 crore order from Reliance Industries",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHhNWktpekcyMVZXcENUSWtCVTREOVlUQzYzR05aZ0xIYTg3Y3VxODF4aGdXekZFZXY4TXNrcDVWSUFMSlJxSWRLYXBxRTNLbXlYdnZXaVpYa3BmcEhSZmZvZHlpM3pPTm85U3dpUFFvWjFOOVcwSHBldkM1aVd3cVozdC1zdEJoSHlRUk9FVWI4eDdmTEN5MkJOVVVUSUlVSmVTY2FNajdiOXEzcTFfX0Ntb29QZmluUnRobW12X3TSAcYBQVVfeXFMUDBUVUVwcjNJRGw2bE9OQ2Z5dmRvV2hiaGEtOHRTQjVLZktQdkhjTUhkcFR5b3RNVHlEaTdTMHpmS01hSExqZ2w4d3RVMWd1LUQ4b0w4QWc2Nzhhd0JsNUxQQ3h4VUhMaHRJVVRfZmFzbGI2RktDWmJfeWVjMG8wdHU0bXpWb0hfZlNWQS1GQTEwMENzc3Z3ZklEb3JKcVpIaVdmb0RoeVNhaGI2Y3N0NEdDNFJDU0ltN2ZCVnlidVh0eVlkSmVn?oc=5"
+          "source": "Livemint",
+          "title": "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZVJwVE9qajRxRWlfTkxkV0lFaFNXb3E4cExCQU1uN0tudnQ2dm9KMWNHOGEtdGlPNmQ1d2NWMWZhUDZDWjBlUWlaSFJBUl9Hc3B2RHVOeVhRZmlpWUtZWUxCQkU4bnh1OWRvYzlESVZIQkZmTkdnTndpMi1rVjFEQ1RFWHRVSDk3OVY4TE44MzBsTEdaSENjOUJWN1lLUHl6TDJMWVpFUFU5NlNrVEJtdVRQWUR3aEtxazByUHhLNENPTGRIakVHVktNYUlaUzNsd3VvZXpsVGRtZ0JHTWFETUNJX1l2SmNaWVlNbDU4SWJKX1JPMG51VVJhTFgzUFl4TElYMVMtTDdvNVRNSU5N0gGUAkFVX3lxTE1OZExvRjhfQ2loUng4cDBaeXVTMy0zU1Y3c0M5Sy15cUxZQW1GUFc0MG9sSzdfdGFkZFFrSUl2b1lzOGxYbTBxc3d0M3JxRlhhUUwzMllaRE95TVQydlpHVXg4VUZiR0x3V2l1aEp6Wm12VkZWaDJ3OEJsOVl5QnBGdlptRWdHT2NHSzFhUnN1cUpGNF9LVUtiNWdkWURKQlIzSFREQTRpQ1NNNnA3U1RTbkcyUnZBWU9DekIzcTdIUkdtejREalJYNHRpYjc5N3BUQ015SlZ3Sk9oOENhZHFMQmkzMVB4ZXZXMjBoUWlNU3NnQjVTT2paUFNVMnpfUVdsMlJSbU1ZMkVTT2lUYUNVdFVqVA?oc=5"
         }
       ],
       "next_event": null,
@@ -1800,13 +1803,6 @@
           "source": "Livemint",
           "title": "Adani Green, Adani Energy, Adani Enterprises shares: Group stocks soar up to 3.6% despite weakness on D-Street - Buy?",
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPc0IyaDduczZueDh5cHhMSU9MdjY1dTg3eFY1Mm1XMnozR1RuNjgtODNEclo4b2p5b2ptdW5wbkRGZklwQjQwbXZFZW81bE1hUlBnemJ5ZmFUNEloeDZDMlA1c21ZR1E5TjFJeG8tc0J2SnNmLTMxd0JBM1B4WkVKYTlOOHpTRm1iQnFTU0VQZmxxcTh5c0pYb0xjdFVhNUJuR1IwRDBDMFZqYXhOOHNUUDY1V2F3Nm9GbjhmMXQzaVpiT0U0b0U3dFdqUkVrTjlaSy1JSkg2TUw0MkFIMmxsZHdlbHJhYzAtSXhwMDlVZnZTaC1Qa1dKMGFkZVFRTXIwbjNvakc4VFNGcnhU0gGSAkFVX3lxTFB3dVZzN09sbUlMOEdLcVR5SkVsaXMwYWFaY1huU1Npcnh1d1Y1SllpNjdHY1R4eG5ucWJfRDc2XzBlRWlHekxuSlROMDEzWTRVamNaMDBOMU9nTTQtdFJ1MlduNXNaWTAzSEZReW9uLV90YkZXV1BzLTRjenpwZ3dySFhWY0NxbjI4QXhvM2wyTGFhdUVvNERwcHIzM0JZSnBKZVdmeGdzc21hVHRicEJ1ZkplZmFIR293S2NHT18tdm1LXzFsRFZxUk4yYUxYcVVyUFgzYTVEVFJIVVZrOTJ2QlZub2t4N28tQWFtcWxGTDVrejZnRFlzVG51M3ZzVHo3RkZpS0dNaFh4MmU1Ykg1eGc?oc=5"
-        },
-        {
-          "at": "2026-12-17T08:00:00+00:00",
-          "flag": null,
-          "source": "The Economic Times",
-          "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOa3RDdmZNYVpXMzVOR1F4VjRDdzJZNzhiOXNza3ZsTnAxRDQ2TThBR2l0VWhvRk1zZDJUQmttS3ByWVRQeERhM3lRU1pHV1VWZzhHU2hBMVJDMHc2M2dLWWdqUExWMFJaTE9HZllNTTVDd0x0WlFRUFI3eXl3bF9nTndkSXM3Mmw4SzFLVm1lTS1DenBjRFFXaC03enEwV0Z2SWN4bVlfV1YzeVh3VHJESTdVQmx1UXF2NWJEdFpUZ29wWkZaOURRLWJ3RGYxSkRjUnI1VTVHUmhEY3lKR21reEt0X3RnSW9rTkRXTldQX2RUOVVYYnFsQmFJVDM3RGdXMnp4QQ?oc=5"
         }
       ],
       "next_event": null,
@@ -2113,6 +2109,13 @@
       "name": "Multi Commodity Exchange of India",
       "news": [
         {
+          "at": "2026-12-31T05:48:39+00:00",
+          "flag": null,
+          "source": "BusinessLine",
+          "title": "MCX Zinc: Bullish. Can rise more",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWJpbm9YbDJMbXZvSWdsb1FWQy1EMTg0bDVXLUhZbEVHM1hsUnI3UDNjLXAtWHoyTnlnMVluc0l2dHBfVU9FN0RtQks1LUIxbDlCVTdWYXBoTU1DR2J6WHpJWTJ3SmVXWUd1cXlCT0hQTlVjcE85SGpWbEFOdm9MRjR5SjI3THI3X0s3MjVXdUlzX0VCODZvSDdkcHlqQ2ZSY0E1S2twdzNKdVRmM2lJNldiRm9LSVpDNlNiaVFMVkJId3labFJSUE1SMnLSAdMBQVVfeXFMT2VCMkZ6dW9iT0ZiMkgteDB0ZUdSYmQ0N1d0dU9lamVBelpOQXdGM2tHYW9UZzJ4Vl9FNkRKemd6UmpQLURxa2p1QVFtLUZ6SXVWdllmeEVtc0ZwZjJ5eGZIOWNHVWZ0V05xTFo5OWhYTUptZUtPOXAwbEYyR2pJb3JncERmOENtQnlPemZRZGZCYWFnM2JCVF85RFF4M0JoWmF6cDk5aEx4Y1ZiaU5yMGx1VDB1cC1Fd3JDNWpnbERSckJydl80UUhvQ0tENDVETmNTcw?oc=5"
+        },
+        {
           "at": "2026-12-24T12:21:25+00:00",
           "flag": null,
           "source": "The Financial Express",
@@ -2127,14 +2130,14 @@
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd2ZQaTF0SmxiYUxwMXpGZjhUZmUzT3hRS19SVUVRUlZpa19KdWNhZnVJNm1fc3NZM0ZjQXUxeUR2Q1MySzRUM1lNM0FhVldkcUlBblZxazhMUHRvRHYyYkw4VEY5VDB6RmVnUjdYUWNDV0lSNmJXdmh4Z1dKZVBtZlphRU5rbzM0X0xIQXVVT2lRcjgtV2xKb0tmR1lDVnFtckpMX0lEZ2lpakJyWDUyXzU5RXh5NXZfVkF3Ymx1c3h1ejB4N0d2ZDVRc0HSAdMBQVVfeXFMTkE1N3VGdFFxYU5tMHEwNUpUZEpCamRzYzctWWtUdUhUVjVVZ294VXdKWktKUkhrMmozVWZFNkpLUTlweTU5MHBKRU1KbWhaWHktc0tGRWl3VkNqSHZjMlZVdlRFdjJCc2dKVUV2OWlYakRieUdHeXJ1ZFA0a0g4YVpUdnpVeF9ZVS03ZVJCS2xaUGhtOEJNdmU4Yy14cUF5TWpEV05lM1poTG5hb1NQcEl3QWN3S19udmNtaVhSNVBjSDZtdWFocjBDT0RqdVV2d19JWQ?oc=5"
         },
         {
-          "at": "2026-12-22T05:48:51+00:00",
+          "at": "2026-12-22T08:00:00+00:00",
           "flag": null,
           "source": "BusinessLine",
           "title": "MCX Aluminium: Downtrend intact. More fall likely",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGZ5RUExMGVOcng5amt1bGVmUWJBV21wTTFGMmsyUmJyZVl5a1RnblVRcW1xS0lfeFBCWnVlSWdGalViMHlDcmk3MEtzQ2tldE9Sb0w5MER5VERtUW5wLWQ4SHBIckZpM1NncERZNHJFS2VXQll4cEtJMXI0cm5uQXZYUE1DR01iTHg1UEJwbUlkYXQxNkd3SHR0VWVqVjJKRDA1OXFTNXNtcEhfYUptY3RlQVd6aVpxejdDakgza0w5S3lQMjNrTUdia1Jpc2pvVngzU3VaZFJ3cjEwMzBmOWlxd9IB6gFBVV95cUxON1N5NGU3d2tOZkM3VGJXdUFtNDhZZWdWanZLbk4tYnpmVkt4SEFnTlRKM2JPZHJnSVdkbnVVT0xKV05ubXY0OXRDVWtBOUtkbk9HYWFBdDNpc3FYWGQ5YTJ6ZVN3WWhrVDhiV29vMV9udEtUUlZqckE4b0JqeDFaeXJUWWF2UE9wcnZmMFdkVVF5Umt6LUVqSkozeEhNYXQ0YmxGUFZwVkthcnl0d2xsdVRqbnBlNUl4cEtmTFR6eG0zcHNjcER5cm5NTzlwWDNUUlMxTWpxZUpNYXVNRWFSRURVdk1XaGxaV1E?oc=5"
         },
         {
-          "at": "2026-12-21T05:21:41+00:00",
+          "at": "2026-12-21T08:00:00+00:00",
           "flag": null,
           "source": "CNBC TV18",
           "title": "Buy BSE, NSE and MCX on dips; hold IndiGo, says Chola Securities",
@@ -2146,13 +2149,6 @@
           "source": "Livemint",
           "title": "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQWlUT2p1ZUdOVHp1VFpmaUR4dFJybkRJeU5XQjVFYlpxZlk1bGZFZHRBSmhoalo4T0hsZWlXMl93bnBUaUJJc2lXNDFRc3U0UVluUlVWZ2ItdlhpaFNob1NRUWdTUk9vYS1TVzM4QnpSNmE1V0s1OTY4TU1qY1paY0FVeU9kYVRObnR2RUlzbE55R3B6dDBlR2p1SnNDNWkxRUpSdzdMWEdFV1hpMWRIcHNCNEx0YVBNeXIyWmNhNHBTUVFjV3Bxbko4Q0tOaE1iWi0ybXMwQ0xoU09BeHc4N2h5eGdUbDBNU2FXZ2dmTXI0WThiVzlfcEFXUkJ0b3pkdUZ6WFZOS3VjY3JzSEHSAZMCQVVfeXFMTzczZGx3SUtDczVVdWlOZXZ4c1VFelVYV1E3Q2VPRUUyaGtvR2FfTWQzTjVuX3V0TEY2SnYzRVdlamRIMmRVdmRHWF9LRzFGRjNzY19DQWM1ZDF1WmQ1VDdSMnNkdlJGUkNVU25udk5XcjV2Vk9WcXp0b3RpVWQ1M2Jncjd3N1R1RTBSRVg2RzFLeVlsZmR5QUR3Wk5yRDVqaUFXUjhZZTYyUXBRNnQwc1JNUmo2c0t0SG1vNmFoa0lqX2QwWUZzLUozc0F2a3pTWGpnRmExNV9JRjRNTjB4amltNUxuYU9neElSaWRvaDNLOVZwbmh0c1BoTU96SzM0dUxvNjc0SThYdTB3ZUpZWnJXWHc?oc=5"
-        },
-        {
-          "at": "2026-12-18T08:00:00+00:00",
-          "flag": null,
-          "source": "Livemint",
-          "title": "MCX, Lupin, Eternal shares: Top 3 stocks to buy on 18 Dec; check expected returns, stop loss, target price",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTnpGMGx0VkFxNUkxNGM4ZWN6b1FyUUJvOF9EcFhxVWkxSlRzb1JCXzhoaDVCMEFWVzlpSGVBWjczam9pTnRNRVI1aGF2NUdfM1EyTFQ4UDh2VGkwa2p5Z1lCX2RIS19rZTdoUUJ4UERuSmVBZ2hRNXRmbVE3X1VfT2tJX1dBZnNCMndlRDhGRGEweWQ5R2w5MjE2Q1dOcVZEX0NOcXN0OG5GeWgxTldIMFI0SC0yOEx1SjZfUXh4T0xhNzllaVBIMDJzY2Rna0pJQVcxaUg4X3BYcngtc05jS2dNWVRadzJoLWdFaXl5cUZyQjhVRm1jalI0WG83eEHSAYQCQVVfeXFMUGFRZ0QyTENpcVZLeDVsVEc2UTNEVGV3OHhEWXA2UkRqTkRFc1BVazBMdWQ0eENIQV81cnJ1Z196YXlUUWh6cUFWSGFaYkF5WnFsYkxhZDFULUFzcVBfR2NZdUxEOTZvMFE5bk51d3ltZG10dFRieGFoSmRrbVBlR0tELXBCMWQ4YzhEdWJaVk0zNk9aaHlKVVowazlXU1AwV0tiY0MxdjlRdzhvc0NsXzd5XzR2TDJHVFpVMkUxdWtNUFRXSjZBVmZqNXJNbUdkN1otendoQnZ4czhsX0VCeVFRT2ZMZzhwcjMxemVnUzl6N2laNlFqai04MTdYM2YyYjYtM3o?oc=5"
         }
       ],
       "next_event": null,
@@ -2199,7 +2195,7 @@
           "flag": null,
           "source": "Business Today",
           "title": "Ola Electric, Meesho, Welspun Corp, TMCV to enter F&O segment; stocks rally up to 190% in 2026",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMVNxTHhNOEhzZWxzcE9TU1RTd0diZXdBN0RRN25oVnBPWjRmMlZUSEh5bFpWaVRKaFZyM0puU1RRZS10b0VGYVQ2QkxtVHFOc200WmFYWnc4TzAxZEZuYlY5X3IwMlZGeE9wU0xkUTVHb3FvR0xjemxfNFV3TFppZHB1S2g2ZlhzblZjMHVZclcybWpObGtERTY0Ukxoamx2ZDZjbUJfYVNCNVkxbGtIWEtNcXFsc2Q5X1JmYWpvNkhHUlFDRk4xWFltU1NFMnpEV2FzMG9PQlJ5OS0zd1dNMzdUREtCNFBSWUZnOHhtdVR3dzdreElVMg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMVNxTHhNOEhzZWxzcE9TU1RTd0diZXdBN0RRN25oVnBPWjRmMlZUSEh5bFpWaVRKaFZyM0puU1RRZS10b0VGYVQ2QkxtVHFOc200WmFYWnc4TzAxZEZuYlY5X3IwMlZGeE9wU0xkUTVHb3FvR0xjemxfNFV3TFppZHB1S2g2ZlhzblZjMHVZclcybWpObGtERTY0Ukxoamx2ZDZjbUJfYVNCNVkxbGtIWEtNcXFsc2Q5X1JmYWpvNkhHUlFDRk4xWFltU1NFMnpEV2FzMG9PQlJ5OS0zd1dNMzdUREtCNFBSWUZnOHhtdVR3dzdreElVMtIB_gFBVV95cUxQMlN2OWxFUWJJT1BpVURlOE1KUXo2OGxRdUtsVWIwekRHYVZfaGE2YWZrR2pjSXF6Ykc4Y1gwNXpzNzcxNHhQMkQ4d0Z3Z1RkNURwc1dEOUZOck5uVm9pUkZJbWlsTG1mZ3RFTTVtMTh0eFF3TXBrbU03bDlZQVRFdUdBVnVhd3liZUcybEgyYUMySkt3WGFqeG9Za3BUTTNuZXh0Yy1Xa1hqLUJjZy1QajhQYTFkOWpvVzVNOW9CdVZWa3VBbDhhODk1VWtZc0Z5UF9BSktNaGNlaWJRVlBfdTM1LUpqOU5pT0tZX0FZMVFxSnJrYnUtU2RucF9mdw?oc=5"
         },
         {
           "at": "2026-12-29T04:13:50+00:00",
@@ -2226,8 +2222,8 @@
           "at": "2026-12-22T15:00:00+00:00",
           "flag": null,
           "source": "The Times of India",
-          "title": "Scooter marked delivered but never received: Odisha Consumer Commission orders Ola Electric to pay Rs 50,",
-          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOelludVZwS1BaLVRrOXowZFF0ZWM3c0NEcFZPVXdZWGlJNXBrNTlIVkc5aWxldzVPSVNTd1R0clBBaEV2LVR2d3UxV2pxTnZQXzg5WjZ2RDZyUEhBQ24yZmx0SUluUnpPcUhwVjRod3RSdDFVanJ1aDhzOTIyWjhvNV92Yldha3Q5amhkVkZqTWFFOXI5eDhfTjl6V2ktN0RSZnV1cWpZeEdaRVJEMmNMTXhvaFlibVd1N3hQVEJLcWZ5ek11VEpCM0I2R21iUVI0QUN5X19XWndSRExXMHRmdi1FeTFkaWdBQmpFWWZLRVZLZjc1MXVYMEU2dzlxeW1yRy12RlNOZHRRUXZ5VVdQYTJlcG1MZWoyNUVwOGNzQWdzZFhhTWVpTHJzcG1VNXN4Z2FiM2hjTWtPdEdOMHNzU3JRZWpHRVd1YVVFQzkxXzJZbFdIQU5jNk1IdXNGNVJLeWpUclRHX0RCdUU4ZmZ2bFBnSzNhUEE3dVJWSWpVRHpwUkxWd0FVOTZ1cnhjaEVWVGpxaFZyWkY3SEE2UDZDMEhLVzIySDlmbHc3aFJRQ1k3cDDSAbgDQVVfeXFMTWJWZU44d2FmdkZmVkcxbkNuaUI5VEFMN0JvMDlqUTYyYzBvR1I5alAtcHdLbC01M0hONmFiT2pidHN0VGxyYmlfX2RnVlBoNlg0MkJINXhaelhkT3kzeUhOUE1yUnZiNEQ0STVhaG5feXNOOHZja1RvSFhJallCYVdhQnFJNDNMUG0wT0FtRzBiR1pBek1XRGZIV2Q3VDFHcTZ2UHRsVlMteDFNWlY3eVFhbXFRckdiTXdGZzN2LXczMG9iZnB4dVFLVWowaFZTNmQyN3VmcVdYbTRkS1AxWHZmdk8yNTVKYTdJZjBubjQwQnNWMXNxMWJLY3pvU0pKNE1uOVpiSGxNLXZxclhGbnlkT1FjRFBNdWVGOUhUMEpyQlI5ekZVWlJVaTc4bkVlNkNwaFotbzh3M0w5Zko4RWFfS3BRb09MQjZTSUJRRHBaWnoyM0NmYlVpVnRRZUFkV2UwRUsxXzJRYTRWWC15MFJDZVJDZjhSYVNXM2xFQ2RmaXotUXhPOW5BNlZtUmlIYW9sZVRMNmgwZUNRVzU3RkotYlBoV09Wcm9SQlNZZEJfbUVlbTJmR04?oc=5"
+          "title": "Scooter marked delivered but never received: Odisha Consumer Commission orders Ola Electric to pay Rs 50,000 compensation and Rs 10,000 litigation cost, and deliver the vehicle within a month or refund Rs 96,246 with 16.45% interest",
+          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOelludVZwS1BaLVRrOXowZFF0ZWM3c0NEcFZPVXdZWGlJNXBrNTlIVkc5aWxldzVPSVNTd1R0clBBaEV2LVR2d3UxV2pxTnZQXzg5WjZ2RDZyUEhBQ24yZmx0SUluUnpPcUhwVjRod3RSdDFVanJ1aDhzOTIyWjhvNV92Yldha3Q5amhkVkZqTWFFOXI5eDhfTjl6V2ktN0RSZnV1cWpZeEdaRVJEMmNMTXhvaFlibVd1N3hQVEJLcWZ5ek11VEpCM0I2R21iUVI0QUN5X19XWndSRExXMHRmdi1FeTFkaWdBQmpFWWZLRVZLZjc1MXVYMEU2dzlxeW1yRy12RlNOZHRRUXZ5VVdQYTJlcG1MZWoyNUVwOGNzQWdzZFhhTWVpTHJzcG1VNXN4Z2FiM2hjTWtPdEdOMHNzU3JRZWpHRVd1YVVFQzkxXzJZbFdIQU5jNk1IdXNGNVJLeWpUclRHX0RCdUU4ZmZ2bFBnSzNhUEE3dVJWSWpVRHpwUkxWd0FVOTZ1cnhjaEVWVGpxaFZyWkY3SEE2UDZDMEhLVzIySDlmbHc3aFJRQ1k3cDA?oc=5"
         }
       ],
       "next_event": null,
@@ -2446,7 +2442,7 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnVjSzBLUk4xQmgzRHFVbnptQ2drTDdLNDZYNlVfR05pNFFQTWlZaUtiWjQ3amRVdDhCenFpejVCNlJVa01qcldpMU9IWWJwdmwtem5XUXVqblloRF9HYWFYU1ZBUlluX2xrQ1pSVkN3QjVOSkd4Sm5lQWx3QmlGZzRiWVB3YTduMEZlTHNYc1I4SjFyOVNCemF4V29rOUk4MlBHODQwMzJlOXNVZTlEeTJsemF1YzdDNmNmQjBFUldkeHF3UTJ3N2RyU2xXdkJE0gHYAUFVX3lxTE5Bc3hsM3A2RFJlSnB4LS1QNDFDel9tZGEtN2xOSVZRdjJvNllxT1NYeTN6UmZHUnNhYmZsclZ3WkN2RjN2RlhLU3p0MDBYVGtiX2VyaTdwa3E4dlQzMTZtTVdSZmpvTjNSOFc0YjljaXdUTDQ0c1FSUGczUUdjUGhwMjViRW9HMUdKRzdRNEZmV2gyTG9YV3IyVkxNd09vUjVoN2o5MHFoUzBPV2w5bjFxY1p6WkdYMVNRZk50dmptLUFSeE1tNS1vTjNfVHA5bVp4UGZqRS04cQ?oc=5"
         },
         {
-          "at": "2026-12-22T05:01:16+00:00",
+          "at": "2026-12-22T08:00:00+00:00",
           "flag": null,
           "source": "Business Standard",
           "title": "Tata stks strong on charts: Jatin Gedia picks Trent, Voltas, Indian Hotels",

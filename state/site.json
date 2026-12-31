@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:04:30+00:00",
+  "generated_at": "2026-12-31T16:32:07+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1383,9 +1383,7 @@
     }
   ],
   "price_date": "2026-12-31",
-  "problems": [
-    "SWISSMLTRY: filings could not be refreshed"
-  ],
+  "problems": [],
   "rules": {
     "apply_min_gain_pct": 10.0,
     "apply_min_subscription_times": 10.0,
@@ -1646,8 +1644,11 @@
         {
           "at": "2026-12-31T17:09:25+05:30",
           "detail": "Receipt of Paid Pilot Work Order from the Department of Skill Development, Employment & Training, Government of Andhra Pradesh for AI-based Facial Recognition Attendance Management System",
-          "flag": null,
-          "title": "Others",
+          "flag": {
+            "label": "Order win",
+            "tone": "good"
+          },
+          "title": "Awarding of order(s) or contract(s)",
           "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/724aeba0-2bb6-4e26-9444-2e9719ffdee1.pdf"
         }
       ],
@@ -1865,7 +1866,7 @@
       "filings": [
         {
           "at": "2026-12-29T17:22:43+05:30",
-          "detail": "Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Change in Senior Management",
+          "detail": "Change in Senior Management",
           "flag": null,
           "title": "Change in Management",
           "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_29122026172233_CISM.pdf"

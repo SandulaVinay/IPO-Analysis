@@ -246,6 +246,15 @@ def fetch_bse_summary(code: str) -> Optional[Dict[str, Any]]:
     return parse_bse_summary(payload) if isinstance(payload, dict) else None
 
 
+def bse_filing_title(row: Dict[str, Any]) -> str:
+    """BSE leaves the sub-category blank on some filings. The subject line then says what kind it is."""
+    title = str(row.get("SUBCATNAME") or "").strip()
+    if not title:
+        subject = re.sub(r"\s+", " ", str(row.get("NEWSSUB") or "")).strip()
+        title = re.sub(r"^announcement under regulation 30 ?\(lodr\) ?-? ?", "", subject, flags=re.IGNORECASE)
+    return title or str(row.get("CATEGORYNAME") or "Announcement").strip()
+
+
 def fetch_bse_filings(code: str, *, today: date, days: int = 30) -> List[Dict[str, Any]]:
     """BSE announcements in the shape of NSE's feed, so both go through the same filter."""
     payload = bse_get("AnnSubCategoryGetData", {
@@ -261,7 +270,7 @@ def fetch_bse_filings(code: str, *, today: date, days: int = 30) -> List[Dict[st
         attachment = str(row.get("ATTACHMENTNAME") or "")
         rows.append({
             "an_dt": f"{at:%d-%b-%Y %H:%M:%S}",
-            "desc": str(row.get("SUBCATNAME") or row.get("CATEGORYNAME") or "Announcement"),
+            "desc": bse_filing_title(row),
             "attchmntText": re.sub(r"\s+", " ", str(row.get("HEADLINE") or row.get("NEWSSUB") or "")),
             "attchmntFile": BSE_ATTACHMENT_BASE_URL + attachment if attachment else "",
         })

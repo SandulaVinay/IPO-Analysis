@@ -5,4 +5,8 @@ name = "ipo-analysis"
 main = "relay/src/worker.js"
 compatibility_date = "2026-01-01"
 
+# Refresh the website every 30 minutes from 08:30 to 23:00 India time. Cron times are UTC.
+[triggers]
+crons = ["*/30 3-17 * * *"]
+
 [previews]

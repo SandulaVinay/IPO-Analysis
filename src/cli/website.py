@@ -13,6 +13,7 @@ from src.common.logging import logger
 from src.database.connection import AsyncSessionLocal, init_db
 from src.database.repository import IPORepository
 from src.ingestion.nse_subscription import parse_nse_subscription_payload
+from src.ingestion.scrapers import parse_nse_current_issues_payload
 from src.state.store import StateStore
 from src.website.bse import load_bse_data
 from src.website.build import IST, RECENT_IPO_DAYS, build_site
@@ -54,10 +55,10 @@ async def build() -> None:
 
         client: Optional[NseClient] = _attempt(problems, "NSE", NseClient, None)
         today = datetime.now(timezone.utc).astimezone(IST).date()
-        companies, live, price_date, prices = {}, {}, None, {}
+        companies, issues, price_date, prices = {}, [], None, {}
         if client:
             companies = _attempt(problems, "Company list", client.listed_companies, {})
-            live = _attempt(problems, "Live bids", lambda: parse_nse_subscription_payload(client.current_issues()), {})
+            issues = _attempt(problems, "NSE open IPOs and bids", client.current_issues, [])
             price_date, prices = _attempt(problems, "Closing prices", lambda: client.closing_prices(today), (None, {}))
         bse, bse_by_isin = load_bse_data(
             lambda label, read, empty: _attempt(problems, label, read, empty),
@@ -71,7 +72,8 @@ async def build() -> None:
             client=client,
             previous=store._read("site.json", {"schema_version": 1}),
             companies=companies,
-            live_subscription=live,
+            live_subscription=parse_nse_subscription_payload(issues),
+            nse_issues=parse_nse_current_issues_payload(issues),
             price_date=price_date,
             prices=prices,
             bse=bse,

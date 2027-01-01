@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:35:15+00:00",
+  "generated_at": "2027-01-01T14:04:11+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -15472,7 +15472,8 @@
   ],
   "price_date": "2027-01-01",
   "problems": [
-    "SWISSMLTRY: results could not be refreshed"
+    "MCX: news could not be refreshed",
+    "MCX: results could not be refreshed"
   ],
   "rating_record": [
     {

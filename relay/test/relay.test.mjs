@@ -1,8 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { classifyIpos, formatReply, formatDate, formatCheckedAt, istDate } from "../src/listing.js";
-import { readFileSync } from "node:fs";
-import { handleUpdate, startWebsiteRefresh } from "../src/worker.js";
+import { handleUpdate } from "../src/worker.js";
 
 // Mirrors the three entries in state/ipo_registry.json on 22 Nov 2026.
 const registry = {
@@ -147,34 +146,12 @@ test("GET is a health check and returns ok", async () => {
   assert.equal(await res.text(), "ok");
 });
 
-test("the timer starts the website workflow and nothing else", async () => {
-  const calls = [];
-  const status = await startWebsiteRefresh({ GITHUB_REFRESH_TOKEN: "t" }, async (url, init) => {
-    calls.push({ url, init });
-    return new Response(null, { status: 204 });
-  });
-  assert.equal(status, 204);
-  assert.equal(calls.length, 1);
-  assert.match(calls[0].url, /\/actions\/workflows\/website\.yml\/dispatches$/);
-  assert.equal(calls[0].init.method, "POST");
-  assert.equal(calls[0].init.headers.Authorization, "Bearer t");
-  assert.deepEqual(JSON.parse(calls[0].init.body), { ref: "main" });
-});
-
-test("the timer does nothing until its token is set", async () => {
-  assert.equal(await startWebsiteRefresh({}, async () => assert.fail("no request expected")), null);
-});
-
-test("a refused refresh fails without showing the token", async () => {
-  await assert.rejects(
-    startWebsiteRefresh({ GITHUB_REFRESH_TOKEN: "secret-value" }, async () => new Response("bad", { status: 401 })),
-    (err) => /HTTP 401/.test(err.message) && !err.message.includes("secret-value"),
-  );
-});
-
-test("both Cloudflare configs carry the same timer", () => {
-  const crons = ["../../wrangler.toml", "../wrangler.toml"].map(
-    (path) => readFileSync(new URL(path, import.meta.url), "utf8").match(/^crons = (.+)$/m)?.[1],
-  );
-  assert.deepEqual(crons, ['["*/30 3-17 * * *"]', '["*/30 3-17 * * *"]']);
+test("the Worker has no timer, and both configs say so explicitly", async () => {
+  const worker = (await import("../src/worker.js")).default;
+  const { readFile } = await import("node:fs/promises");
+  for (const path of ["../wrangler.toml", "../../wrangler.toml"]) {
+    // Leaving the list out would keep the timer that was deployed on 31 December 2026.
+    assert.match(await readFile(new URL(path, import.meta.url), "utf8"), /^crons = \[\]$/m, path);
+  }
+  assert.equal(worker.scheduled, undefined);
 });

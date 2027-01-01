@@ -100,12 +100,25 @@ nav a:hover { text-decoration: underline; }
 .stock header p { color: var(--soft); font-size: 14px; }
 .stock .price { text-align: right; font-weight: 600; }
 .stock .price span { display: block; font-size: 14px; }
+.brief { display: grid; gap: 8px; padding-left: 14px; border-left: 4px solid var(--soft); line-height: 1.45; overflow-wrap: anywhere; }
+.brief.good { border-color: var(--up-bar); }
+.brief.bad { border-color: var(--down-bar); }
+.brief h4 { margin: 0; font-size: 18px; font-weight: 600; }
+.brief.good h4 { color: var(--up); }
+.brief.bad h4 { color: var(--down); }
+.brief dl { display: grid; gap: 4px; margin: 0; }
+.brief dl div { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; }
+.brief dt { color: var(--soft); }
+.brief dd { margin: 0; }
+.brief small { color: var(--soft); font-size: 13px; }
 .quarter { padding: 12px 14px; border-radius: 10px; background: var(--tint); }
 .quarter strong { font-weight: 600; }
 .items li { padding: 8px 0; border-top: 1px solid var(--line); line-height: 1.4; }
 .items a { text-decoration: none; overflow-wrap: anywhere; }
 .items a:hover { text-decoration: underline; }
-.items small { display: block; color: var(--soft); font-size: 13px; margin-top: 2px; }
+.items small { display: flex; flex-wrap: wrap; gap: 0 10px; color: var(--soft); font-size: 13px; margin-top: 2px; }
+.stock .note { margin: 0; }
+.stock summary { min-height: 44px; display: list-item; align-content: center; cursor: pointer; font-weight: 500; }
 .stock footer { margin-top: auto; }
 .stock footer button { margin: 0; font-weight: 500; }
 

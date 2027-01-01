@@ -21,6 +21,7 @@ from src.results.monitor import (
     bse_results_request_params,
     parse_bse_financial_results_payload,
 )
+from src.website.briefs import MAX_PDF_BYTES, read_pdf
 
 NSE_SITE = "https://www.nseindia.com"
 NSE_WARMUP_URL = f"{NSE_SITE}/market-data/all-upcoming-issues-ipo"
@@ -275,6 +276,23 @@ def fetch_bse_filings(code: str, *, today: date, days: int = 30) -> List[Dict[st
             "attchmntFile": BSE_ATTACHMENT_BASE_URL + attachment if attachment else "",
         })
     return rows
+
+
+def fetch_filing_text(url: str) -> str:
+    """The words of a filing on NSE or BSE, empty for a scanned one. Raises when it cannot be read. Nothing is saved."""
+    host = urlsplit(url).hostname or ""
+    if not host.endswith((".nseindia.com", ".nseindia.in", ".bseindia.com")):  # NSE's feed links its files on .in
+        raise ValueError(f"not an exchange address: {host}")
+    headers = bse_api_headers() if host.endswith("bseindia.com") else {"User-Agent": USER_AGENT, "Accept": "application/pdf,*/*"}
+    for address in dict.fromkeys((url, url.replace("/AttachLive/", "/AttachHis/"))):  # BSE moves older filings
+        with requests.get(address, headers=headers, timeout=(8, 20), stream=True) as response:
+            if response.status_code == 404:
+                continue
+            response.raise_for_status()
+            if int(response.headers.get("Content-Length") or 0) > MAX_PDF_BYTES:
+                raise ValueError("the filing is too large to read")
+            return read_pdf(response.content)
+    raise ValueError("the filing is no longer at its address")
 
 
 def fetch_bse_result_filings(entry: Dict[str, Any], *, today: date, days: int = 150) -> List[Dict[str, Any]]:

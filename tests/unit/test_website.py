@@ -291,3 +291,14 @@ def test_website_workflow_is_owner_only_and_sends_nothing():
     assert "github.event.issue.user.login == github.repository_owner" in text
     assert "github.event.issue.title }}" not in text  # an issue title must never be pasted into a script
     assert 'ENABLE_TELEGRAM: "false"' in text and "TELEGRAM_BOT_TOKEN" not in text
+
+
+def test_refresh_timer_waits_stays_in_hours_and_cannot_run_away():
+    workflows = Path(__file__).resolve().parents[2] / ".github" / "workflows"
+    timer, website = ((workflows / name).read_text(encoding="utf-8") for name in ("refresh_timer.yml", "website.yml"))
+    assert "name: refresh-timer" in timer and "cancel-in-progress: false" in timer
+    # The check that the wait really happened comes before the step that starts the next run.
+    assert timer.index('"$waited" -lt 20') < timer.index("gh workflow run refresh_timer.yml")
+    assert '"$now" -ge 800' in timer and '"$now" -le 2300' in timer
+    assert "secrets." not in timer and "ipo_scheduler" not in timer
+    assert "gh workflow run refresh_timer.yml" in website  # a stopped timer is started again

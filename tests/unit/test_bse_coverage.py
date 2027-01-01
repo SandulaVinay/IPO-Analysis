@@ -285,7 +285,7 @@ def test_order_wins_are_tagged(title, detail):
     "Receipt of order under section 143(3)", "Received letter for termination of contract", "Intimation", "As per attached intimation letter.",
 ])
 def test_official_orders_and_unclear_filings_are_not_called_order_wins(detail):
-    assert filing(ORDER_HEADING, detail)["flag"] is None
+    assert (filing(ORDER_HEADING, detail)["flag"] or {}).get("label") != "Order win"
 
 
 def test_the_routine_default_form_is_not_called_a_default():

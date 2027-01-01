@@ -1,0 +1,52 @@
+name: Website refresh timer
+
+# The clock for the website. GitHub runs its own schedules hours late on this repository, so each run here
+# waits about 30 minutes, starts a refresh, and starts the next wait. The wait is the "refresh-timer"
+# environment's wait timer (29 minutes; starting up takes about one more), which uses no runner.
+# website.yml starts this again if it ever stops. To stop it for good, disable this workflow.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+# One wait at a time. A second start waits behind the first and is replaced by the next one.
+concurrency:
+  group: website-refresh-timer
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: refresh-timer
+      deployment: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # Without the environment's wait timer this workflow would restart itself every few seconds.
+      - name: Stop if the wait did not happen
+        run: |
+          created=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          waited=$(( ($(date +%s) - $(date -d "$created" +%s)) / 60 ))
+          echo "Waited $waited minutes."
+          if [ "$waited" -lt 20 ]; then
+            echo "::error::The refresh-timer environment has no wait timer. Set it to 29 minutes in the repository settings."
+            exit 1
+          fi
+
+      - name: Start the next wait
+        run: gh workflow run refresh_timer.yml --ref main
+
+      # Overnight the clock keeps going without refreshing, so that the first refresh is on time.
+      - name: Refresh the website between 08:00 and 23:00 India time
+        run: |
+          now=$((10#$(TZ=Asia/Kolkata date +%H%M)))
+          if [ "$now" -ge 800 ] && [ "$now" -le 2300 ]; then
+            gh workflow run website.yml --ref main
+          else
+            echo "Outside 08:00 to 23:00 India time. No refresh."
+          fi

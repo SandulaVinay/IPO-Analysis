@@ -11,17 +11,30 @@ from types import SimpleNamespace
 from typing import Any, Callable, Dict, Iterable, List, Optional
 from zoneinfo import ZoneInfo
 
+import requests
+
 from src.analysis.ipo_status import APPLY_MIN_GAIN_PCT, APPLY_MIN_SUBSCRIPTION_TIMES, ipo_status
 from src.common.logging import logger
 from src.ingestion.bse_ipos import BSE_SUFFIX
 from src.results.monitor import extract_xbrl_metrics
 from src.website.bse import BseData, name_key
+from src.website.briefs import (
+    FILED_ORDER,
+    FORM_NAMES,
+    RULES_VERSION,
+    TRIVIAL,
+    classify,
+    filing_brief,
+    is_official_order,
+    pick_news,
+)
 from src.website.sources import (
     NSE_SITE,
     NseClient,
     fetch_bse_filings,
     fetch_bse_result_filings,
     fetch_bse_summary,
+    fetch_filing_text,
     fetch_news,
     mentions_company,
     short_company_name,
@@ -40,42 +53,6 @@ ROUTINE_FILINGS = re.compile(
     r"reg(ulation)?\.? ?74|compliance certificate|machine readable form",
     re.IGNORECASE,
 )
-FLAGS = (
-    ("bad", r"\bdefault(s|ed)?\b|delay in (payment|servicing)", "Debt default"),
-    ("bad", r"insolvency|\bnclt\b", "Insolvency case"),
-    ("bad", r"auditor.{0,40}resign|resign.{0,40}auditor", "Auditor resigned"),
-    ("bad", r"\bfraud|forensic audit", "Fraud concern"),
-    ("bad", r"downgrad", "Downgrade"),
-    ("bad", r"unauthori[sz]ed access|cyber ?(attack|incident|security (incident|breach))|data breach|ransomware", "Cyber incident"),
-    ("bad", r"rescue operations|\bmishap\b|\baccident\b|\bfatal", "Accident"),
-    ("bad", r"search and seizure|\braids?\b|enforcement directorate|show cause", "Regulatory action"),
-    ("bad", r"pendency of litigation|provisional(ly)? attach|tax demand|demand notice", "Legal or tax case"),
-    ("good", r"bags? .{0,40}orders?|order win|letter of award|wins? .{0,30}(order|contract)|receipt of order|bagging", "Order win"),
-    ("good", r"buy ?back", "Buyback"),
-    ("good", r"\bbonus (issue|shares?)|(declare|announce|interim|final|special|record date).{0,40}\bdividend\b", "Dividend or bonus"),
-)
-
-# Companies also file tax, court and regulator orders under the exchange's "receipt of order" heading.
-# Tax wording about the price of an order ("Rs 90 crore excluding GST") is removed before this check.
-PRICE_TAX = re.compile(
-    r"\b(excluding|exclusive of|including|inclusive of|plus|net of|before|without)( of)?( all| the)?( applicable)? (gst|tax(es)?|duties)\b( (and|&) (gst|tax(es)?|duties)\b)?",
-    re.IGNORECASE,
-)
-OFFICIAL_ORDER = re.compile(
-    r"\b(gst|c?gst act|tax|customs|excise|commissioner(ate)?|assessment|adjudicat\w+|penalty|demand (order|notice)|"
-    r"tribunal|court|nclt|nclat|sebi|appeal|appellate|arbitra\w+|show cause|under section|cancel\w*|terminat\w+)\b",
-    re.IGNORECASE,
-)
-# Only for a company's own filings: in news, the order may be one it gave to somebody else.
-FILED_ORDER = re.compile(
-    r"\b(receipts?|rec(ei|ie)v\w+|secur\w+|bag(s|ged|ging)|w[io]ns?|winning|new)\b.{0,80}?\b(orders?|contracts?|letters? of (award|intent|acceptance))\b",
-    re.IGNORECASE,
-)
-# Form names that mention an order or a default whatever the filing itself says. They are never evidence for a tag.
-FORM_NAMES = re.compile(
-    r"award of order ?/ ?receipt of order|(quarterly )?disclosures? by listed entities of defaults?\b[^.]*",
-    re.IGNORECASE,
-)
 # Openings and whole texts that tell the reader nothing.
 FILING_PREFIX = re.compile(
     r"^(announcement under regulation 30 ?\(lodr\) ?-? ?|"
@@ -90,20 +67,10 @@ EMPTY_DETAIL = re.compile(
 )
 
 
-def is_official_order(text: str) -> bool:
-    return bool(OFFICIAL_ORDER.search(PRICE_TAX.sub("", text)))
-
-
 def classify_flag(text: str, is_subject: Callable[[str], bool] = lambda before: True) -> Optional[Dict[str, str]]:
-    """First matching flag. `is_subject` checks the words before the match, so that
-    'LCC bags order from Reliance' is not reported as an order win for Reliance."""
-    for tone, pattern, label in FLAGS:
-        match = re.search(pattern, text, re.IGNORECASE)
-        if match and is_subject(text[: match.start()]):
-            if label == "Order win" and is_official_order(text):
-                continue
-            return {"tone": tone, "label": label}
-    return None
+    """The coloured tag for a good or bad event. Neutral and unclear events get none."""
+    event = classify(text, is_subject)
+    return {"tone": event.tone, "label": event.label} if event.tone in {"good", "bad"} else None
 
 
 def _nse_datetime(value: Any) -> Optional[datetime]:
@@ -429,6 +396,48 @@ def recent_filings(rows: List[Dict[str, Any]], *, today: date, days: int = 30, l
     return filings[:limit]
 
 
+def add_briefs(
+    filings: List[Dict[str, Any]],
+    *,
+    company: str,
+    revenue_cr: Optional[float],
+    previous: Iterable[Dict[str, Any]],
+    read: Callable[[str], str],
+    limit: int = 6,
+) -> tuple[List[Dict[str, Any]], bool]:
+    """Give each filing its brief. Returns the ones worth showing, and whether the exchange answered.
+    A filing is read once: later builds reuse its brief, and retry only what failed."""
+    done = {
+        item["url"]: item["brief"] for item in previous
+        if (item.get("brief") or {}).get("rules") == RULES_VERSION and item["brief"].get("read")
+    }
+    kept, seen, reachable = [], set(), True
+    for filing in filings:
+        title, detail = filing["title"], filing["detail"]
+        if TRIVIAL.search(f"{title}. {detail}") and not filing["flag"]:
+            continue
+        brief = done.get(filing["url"])
+        if not brief:
+            text, was_read = "", False
+            if reachable:
+                try:
+                    text, was_read = read(filing["url"]), True
+                except Exception as exc:
+                    logger.warning("Website: a filing of %s could not be read (%s: %s).", company, type(exc).__name__, exc)
+                    # When the exchange itself is not answering, the rest waits for the next build.
+                    reachable = not isinstance(exc, (requests.Timeout, requests.ConnectionError))
+            brief = filing_brief(title, detail, text, revenue_cr, company)
+            # Without revenue an order's size is unknown, so that brief is written again once results are in.
+            brief["read"] = was_read and (revenue_cr is not None or brief["label"] != "Order win")
+        key = (brief["label"], brief["what"][:80].lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        flag = {"tone": brief["tone"], "label": brief["label"]} if brief["tone"] in {"good", "bad"} else None
+        kept.append({**filing, "flag": flag, "brief": brief})
+    return kept[:limit], reachable
+
+
 def bse_results(entry: Dict[str, Any], *, today: date) -> Optional[Dict[str, Any]]:
     """Companies that file with BSE. Its summary has no year-ago quarter, so no strong or weak view is given."""
     code = str(entry["bse_scrip_code"])
@@ -498,9 +507,6 @@ def build_company(
             problems.append(f"{symbol}: {label} could not be refreshed")
             return (previous or {}).get(key, empty)
 
-    news = part("news", "news", lambda: [
-        {**item, "flag": classify_flag(item["title"], lambda before: mentions_company(before, name, symbol))} for item in fetch_news(name, symbol, today=today)[:6]
-    ], [])
     record: Dict[str, Any] = {
         "symbol": symbol,
         "name": display_name(entry),
@@ -511,20 +517,35 @@ def build_company(
         "results": None,
         "filings": [],
         "next_event": None,
-        "news": news,
+        "news": [],
         "url": f"{NSE_SITE}/get-quotes/equity?symbol={symbol}" if on_nse
         else f"https://www.bseindia.com/stock-share-price/x/y/{entry.get('bse_scrip_code')}/",
     }
+
+    def briefed(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        filings, all_read = add_briefs(
+            recent_filings(rows, today=today, limit=12), company=record["name"],
+            revenue_cr=(record["results"] or {}).get("revenue_cr"),
+            previous=(previous or {}).get("filings") or [], read=fetch_filing_text,
+        )
+        if not all_read:
+            problems.append(f"{symbol}: some filings could not be read")
+        return filings
+
     if on_nse and client:
         record["results"] = part("results", "results", lambda: latest_results(client, symbol), None)
-        record["filings"] = part("filings", "filings", lambda: recent_filings(client.announcements(symbol), today=today), [])
+        record["filings"] = part("filings", "filings", lambda: briefed(client.announcements(symbol)), [])
         record["next_event"] = part("next_event", "event calendar", lambda: next_event(client.events(symbol), today=today), None)
     elif not on_nse:
         record["results"] = part("results", "results", lambda: bse_results(entry, today=today), None)
-        record["filings"] = part("filings", "filings", lambda: recent_filings(
-            fetch_bse_filings(str(entry["bse_scrip_code"]), today=today), today=today), [])
+        record["filings"] = part("filings", "filings", lambda: briefed(
+            fetch_bse_filings(str(entry["bse_scrip_code"]), today=today)), [])
     elif previous:
         record.update({key: previous.get(key) for key in ("results", "filings", "next_event")})
+    record["news"] = part("news", "news", lambda: pick_news(
+        fetch_news(name, symbol, today=today), company=record["name"],
+        is_subject=lambda before: mentions_company(before, name, symbol), filings=record["filings"] or [],
+    ), [])
     return record
 
 

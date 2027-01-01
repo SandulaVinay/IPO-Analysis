@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:43:20+00:00",
+  "generated_at": "2027-01-01T09:12:30+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -2212,6 +2212,16 @@
       "name": "Coal India",
       "news": [
         {
+          "at": "2027-01-01T08:49:48+00:00",
+          "flag": {
+            "label": "Higher output",
+            "tone": "good"
+          },
+          "source": "BusinessLine",
+          "title": "Coal India December 2026 coal production rises 8.6% to 82.2 million tonnes",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdDlfNXlCWTc0NUROOVRpenRuUmRKdzlVdUdJV0l2dWRwV1Nmd2Q3aE82UmpFdzVDb25MeHczOHBpdUx6RS1PVFJxNzk3NDRtd3UyelFjb19RM2UzcURwWE5TbEVoV3k4dm5rZ3hxWno0emtraXZZSnlfS214bDFINlFfOUQ5T3RyMFRNU2d6TWUtRVpnREk4ekNxNnBMMHAzQ1pFY0VhdkVyUm9ueDJLWTYwaGViNWNORGp3Xy1DR3F3d3hUUEFxd19lSGFWYkJSeFptSXBOaXJnNzdy0gHjAUFVX3lxTFB4ZUhvaW1EOXBwVEFQSS11OTdKUnVSelJVYW5VTGNNc3p4emJXWjRZLWg3b2NNRWFabDdfY2UzUnFlZ3JUb3psTFQteHc2cG5WMkhHeWROQUxXVGcxMTBfU3lvOHRpZlRQQnR5VGg0dkNoOUZVRXZyc2F2azh1UnJCeEZzME93QkdVZkhDTUpCd2lJR1RQYkpiWFRuTGJWUXBQN210UGRiNFJNU0ZHRlREekN0RTBaQmVxSTRjcG1LTjg1eVZTNUFvZ2NrVUcxR3JXc1R5YjN4WWtSazd5dWRjejRz?oc=5"
+        },
+        {
           "at": "2026-12-20T09:29:00+00:00",
           "flag": {
             "label": "Accident",
@@ -2394,16 +2404,6 @@
           "source": "Livemint",
           "title": "Ola Electric's dealer bet fails to buoy, sales hit new lows",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzc3NllLQzdmeXh0SE9kOThtblZTd2EtWTdIS25BSVJudU9IclFjc1NHbUFfVnJuOEVvemdZMXZVUl80dWdGNTNodWxEdEN6MngwNC1BakJJWFZnUkFaR1BwRHhibmxqRmZmTkJWa1lKTW1ZSkNsc3B1U3FaVmkzMEVQbndsaFAwaXlWUVZFUDhtajdJOGdjREtRMlFlejJsc2VuR0NzQjNwVWVUU0FmMHZyU3RoeW1fN2fSAb8BQVVfeXFMTTNMaG5FNkxTY2hiTWZMN0c1T0ZaVkpmMmhXOGJoN1JRRHhocklZSWpTWGg4QU83dXBHUkdGVV9VUDBqQ2tEVl9mb2s5Nm1yRGJ6djROdGtsbnZ4aU4zRkhveXZ4NmR6WGtLalYtZ1BfUmtNMmhEQ083WXI0U3IzVzBrUWJsWHhKOWplYXZ4S1l3TDh1OXJtSDNoTHo4X1dybVZoWThOY3hxM29mRzRyWWFuVWs4c3lrcGdMZktnWm8?oc=5"
-        },
-        {
-          "at": "2026-12-31T12:35:42+00:00",
-          "flag": {
-            "label": "Sales falling",
-            "tone": "bad"
-          },
-          "source": "The Financial Express",
-          "title": "Ola Electric slips to eighth in December e2W race as BGauss, River pull ahead",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ0dJZldiOFBTZ3pNcDlRU1VEWmxEVG5ZUDNQdWJqeW85ZTE1UERBYUdieDBXVGJPVm1LVlpnOS15VXN4cGxSOU1DWjNxRnhyTGJHaHBBdFYwbUlvM1ktaHF4Y0JuRDBfSkNMUW5fUGZ6ZWFoMmV4enhEaVVMbjlrWkt4ZTdKRk5Fbk0wOVdXd2lyTFdJZTI5NE1QNGxkbnRYNVF0SGNYSDFxSDRZdjd0RkNUWV9BY01OR0YybU0yMkxSelZVTU5aVmNkVkbSAdMBQVVfeXFMTjZPSGNoUGd5VWttMld4YndTYWJqMWxlYkNnczZHZWF4TG5pMHpyUW16S1hoZDZSLTJUYWRVWG9pM1lUTXhNWUVRUzhWbHI0YklEa2ZMSm1qTlFJR1BHbjJpRWNrcGxTazlNLWhaMWphWmdacHl4LVNRZmN6VXAxemEzMnlNaFQ1Vkh2SThSTjVrUUZvNkZfR2JZQVZPT3VMa0pubGhNTFYzOWwtX29lb0xRVFBjOExKeHUtSVMxb0pkQVBWQ2Etc1lEWENlMFpaQmVoOA?oc=5"
         }
       ],
       "next_event": null,

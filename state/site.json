@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:57:22+00:00",
+  "generated_at": "2027-01-01T11:02:37+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -14237,7 +14237,7 @@
       ]
     },
     {
-      "about": null,
+      "about": "Our Company is the largest single coal producing company in India in terms of production in Fiscal 2026, accounting for 21",
       "call": "UNABLE_TO_ASSESS",
       "closes": "2026-11-23",
       "exchange": "NSE and BSE",
@@ -14251,47 +14251,165 @@
       "price_high": 136.0,
       "price_low": 129.0,
       "price_now": 128.35,
-      "prospectus": null,
+      "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MAHACOAL.zip",
       "rating": {
         "factors": [
           {
             "bars": null,
             "key": "finance",
             "name": "Finance",
-            "page": null,
-            "points": [],
-            "reason": "The figures in the prospectus could not be read safely, so there is no score.",
-            "score": null,
+            "page": 92,
+            "points": [
+              {
+                "good": false,
+                "text": "Revenue fell 1.7% a year, from ₹31,634 crore to ₹30,550 crore"
+              },
+              {
+                "good": false,
+                "text": "Profit fell, from ₹11,842 crore to ₹10,698 crore"
+              },
+              {
+                "good": true,
+                "text": "Keeps ₹35 as profit from every ₹100 of revenue"
+              },
+              {
+                "good": true,
+                "text": "Earned 54% on the owners' money last year"
+              },
+              {
+                "good": true,
+                "text": "Over 3 years it reported ₹33,365 crore of profit, and its business brought in ₹26,508 crore of cash"
+              },
+              {
+                "good": null,
+                "text": "Latest 6 months: profit of ₹4,881 crore on revenue of ₹16,093 crore"
+              }
+            ],
+            "reason": "Revenue fell 1.7% a year but profit fell 5%.",
+            "score": 5,
             "weight": 30
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "This IPO",
+                  8.8,
+                  true
+                ],
+                [
+                  "Similar companies, average",
+                  18.3,
+                  false
+                ],
+                [
+                  "Cheapest of them",
+                  8.1,
+                  false
+                ]
+              ],
+              "title": "Price as a multiple of yearly profit. Lower is cheaper",
+              "unit": "times"
+            },
             "key": "price",
             "name": "Price",
-            "page": null,
-            "points": [],
-            "reason": "The profit or the number of shares could not be read safely, so there is no score.",
-            "score": null,
+            "page": 126,
+            "points": [
+              {
+                "good": null,
+                "text": "At ₹136 a share the whole company is valued at ₹90,010 crore"
+              },
+              {
+                "good": null,
+                "text": "That is 8.4 times last year's profit of ₹10,698 crore"
+              },
+              {
+                "good": null,
+                "text": "At the pace of the latest 6 months it is 9.2 times. The score uses the middle of the two"
+              },
+              {
+                "good": true,
+                "text": "Similar listed companies trade at 8.1 to 18 times, 18 on average"
+              }
+            ],
+            "reason": "Priced at 8.8 times yearly profit, cheaper than similar companies.",
+            "score": 9,
             "weight": 20
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "To the company",
+                  0.0,
+                  true
+                ],
+                [
+                  "To owners who are selling",
+                  9000.97,
+                  false
+                ]
+              ],
+              "title": "Where the money goes",
+              "unit": "crore"
+            },
             "key": "issue",
             "name": "Issue size and use of money",
             "page": null,
-            "points": [],
-            "reason": "The size of the issue is not out yet.",
-            "score": null,
+            "points": [
+              {
+                "good": null,
+                "text": "Issue size ₹9,001 crore"
+              },
+              {
+                "good": false,
+                "text": "All of it goes to owners who are selling. The company gets nothing"
+              }
+            ],
+            "reason": "₹9,001 crore. All the money goes to owners who are selling, none to the company.",
+            "score": 3,
             "weight": 15
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "This company, last years",
+                  -1.7,
+                  true
+                ],
+                [
+                  "Its market, expected",
+                  6.4,
+                  false
+                ]
+              ],
+              "title": "Growth a year",
+              "unit": "%"
+            },
             "key": "sector",
             "name": "Sector",
-            "page": null,
-            "points": [],
-            "reason": "No growth forecast for its Indian market was found in the prospectus.",
-            "score": null,
+            "page": 167,
+            "points": [
+              {
+                "good": null,
+                "text": "Its market in India is expected to grow about 6.4% a year"
+              },
+              {
+                "good": null,
+                "text": "That is the middle of 6 forecasts in the prospectus, from 6% to 7.7%"
+              },
+              {
+                "good": false,
+                "text": "The company's own revenue fell 1.7% a year, slower than that"
+              },
+              {
+                "good": null,
+                "text": "The company paid for this market report, so read the forecast with care"
+              }
+            ],
+            "reason": "Its market is expected to grow about 6.4% a year. The company grew slower.",
+            "score": 4,
             "weight": 10
           },
           {
@@ -14313,10 +14431,31 @@
             "bars": null,
             "key": "risks",
             "name": "Risks",
-            "page": null,
-            "points": [],
-            "reason": "The court case table in the prospectus could not be read safely.",
-            "score": null,
+            "page": 37,
+            "points": [
+              {
+                "good": false,
+                "text": "49 criminal cases against the company"
+              },
+              {
+                "good": false,
+                "text": "2 criminal cases against its promoters or directors"
+              },
+              {
+                "good": false,
+                "text": "52 actions by regulators"
+              },
+              {
+                "good": false,
+                "text": "111 tax cases"
+              },
+              {
+                "good": false,
+                "text": "₹11,813 crore is at stake in cases, against a yearly profit of ₹10,698 crore"
+              }
+            ],
+            "reason": "212 cases against the company, mostly about tax. Its promoters or directors face a criminal case.",
+            "score": 1,
             "weight": 10
           },
           {
@@ -14330,23 +14469,54 @@
             "weight": 5
           }
         ],
-        "reason": "The prospectus has not been read yet.",
-        "score": null,
-        "view": "NO_RATING",
-        "weight": 10
+        "reason": "The company scores low.",
+        "score": 4.6,
+        "summary": "Good: a fair price. Weak: most money going to sellers or no clear plan, a slow market and weak demand.",
+        "view": "AVOID",
+        "weight": 95
       },
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
-      "size_cr": 6705.73,
+      "size_cr": 9000.97,
       "subscription": 0.63,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "MAHACOAL",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=MAHACOAL",
       "vs_issue_pct": -5.6,
-      "years": []
+      "years": [
+        {
+          "cash_cr": 6325.58,
+          "months": 12,
+          "profit_cr": 11841.55,
+          "revenue_cr": 31634.35,
+          "year": 2024
+        },
+        {
+          "cash_cr": 7704.96,
+          "months": 12,
+          "profit_cr": 10825.12,
+          "revenue_cr": 31353.02,
+          "year": 2025
+        },
+        {
+          "cash_cr": 12477.53,
+          "months": 12,
+          "profit_cr": 10698.12,
+          "revenue_cr": 30549.59,
+          "year": 2026
+        },
+        {
+          "cash_cr": null,
+          "month": 9,
+          "months": 6,
+          "profit_cr": 4880.66,
+          "revenue_cr": 16093.04,
+          "year": 2026
+        }
+      ]
     },
     {
-      "about": null,
+      "about": "Our Company is an India-headquartered crop protection products and natural crop solutions and seed manufacturing company with a special focus on research and development (“R&D”)",
       "call": "UNABLE_TO_ASSESS",
       "closes": "2026-11-20",
       "exchange": "NSE and BSE",
@@ -14360,47 +14530,173 @@
       "price_high": 272.0,
       "price_low": 259.0,
       "price_now": 192.92,
-      "prospectus": null,
+      "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_CRYSTALCP.zip",
       "rating": {
         "factors": [
           {
             "bars": null,
             "key": "finance",
             "name": "Finance",
-            "page": null,
-            "points": [],
-            "reason": "The figures in the prospectus could not be read safely, so there is no score.",
-            "score": null,
+            "page": 315,
+            "points": [
+              {
+                "good": true,
+                "text": "Revenue grew 19% a year, from ₹2,230 crore to ₹3,152 crore"
+              },
+              {
+                "good": true,
+                "text": "Profit rose every year, from ₹87.2 crore to ₹145 crore"
+              },
+              {
+                "good": null,
+                "text": "Keeps ₹4.6 as profit from every ₹100 of revenue"
+              },
+              {
+                "good": null,
+                "text": "Earned 7.9% on the owners' money last year"
+              },
+              {
+                "good": true,
+                "text": "Owes ₹0.4 for every ₹1 of the owners' money"
+              },
+              {
+                "good": true,
+                "text": "Over 3 years it reported ₹351 crore of profit, and its business brought in ₹977 crore of cash"
+              },
+              {
+                "good": true,
+                "text": "Latest 3 months: profit of ₹136 crore on revenue of ₹1,197 crore"
+              }
+            ],
+            "reason": "Revenue grew 19% a year and profit grew 29%.",
+            "score": 8,
             "weight": 30
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "This IPO",
+                  30.6,
+                  true
+                ],
+                [
+                  "Similar companies, average",
+                  20.1,
+                  false
+                ],
+                [
+                  "Cheapest of them",
+                  12.1,
+                  false
+                ]
+              ],
+              "title": "Price as a multiple of yearly profit. Lower is cheaper",
+              "unit": "times"
+            },
             "key": "price",
             "name": "Price",
-            "page": null,
-            "points": [],
-            "reason": "The profit or the number of shares could not be read safely, so there is no score.",
-            "score": null,
+            "page": 189,
+            "points": [
+              {
+                "good": null,
+                "text": "At ₹272 a share the whole company is valued at ₹4,438 crore"
+              },
+              {
+                "good": null,
+                "text": "That is 31 times last year's profit of ₹145 crore"
+              },
+              {
+                "good": false,
+                "text": "Similar listed companies trade at 12 to 31 times, 20 on average"
+              }
+            ],
+            "reason": "Priced at 31 times yearly profit, costlier than similar companies.",
+            "score": 2,
             "weight": 20
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "To the company",
+                  355.0,
+                  true
+                ],
+                [
+                  "To owners who are selling",
+                  100.71,
+                  false
+                ]
+              ],
+              "title": "Where the money goes",
+              "unit": "crore"
+            },
             "key": "issue",
             "name": "Issue size and use of money",
-            "page": null,
-            "points": [],
-            "reason": "The size of the issue is not out yet.",
-            "score": null,
+            "page": 165,
+            "points": [
+              {
+                "good": null,
+                "text": "Issue size ₹456 crore"
+              },
+              {
+                "good": true,
+                "text": "₹355 crore is new money for the company and ₹101 crore goes to owners who are selling"
+              },
+              {
+                "good": null,
+                "text": "Repay loans: ₹270 crore"
+              },
+              {
+                "good": null,
+                "text": "General company needs"
+              }
+            ],
+            "reason": "₹456 crore. 78% of the money goes to the company, the rest to owners who are selling, mainly to repay loans.",
+            "score": 8,
             "weight": 15
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "This company, last years",
+                  18.9,
+                  true
+                ],
+                [
+                  "Its market, expected",
+                  6.5,
+                  false
+                ]
+              ],
+              "title": "Growth a year",
+              "unit": "%"
+            },
             "key": "sector",
             "name": "Sector",
-            "page": null,
-            "points": [],
-            "reason": "No growth forecast for its Indian market was found in the prospectus.",
-            "score": null,
+            "page": 284,
+            "points": [
+              {
+                "good": null,
+                "text": "Its market in India is expected to grow about 6.5% a year"
+              },
+              {
+                "good": null,
+                "text": "That is the middle of 6 forecasts in the prospectus, from 5% to 14%"
+              },
+              {
+                "good": true,
+                "text": "The company's own revenue grew 19% a year, faster than that"
+              },
+              {
+                "good": null,
+                "text": "The company paid for this market report, so read the forecast with care"
+              }
+            ],
+            "reason": "Its market is expected to grow about 6.5% a year. The company grew faster.",
+            "score": 6,
             "weight": 10
           },
           {
@@ -14417,10 +14713,31 @@
             "bars": null,
             "key": "risks",
             "name": "Risks",
-            "page": null,
-            "points": [],
-            "reason": "The court case table in the prospectus could not be read safely.",
-            "score": null,
+            "page": 41,
+            "points": [
+              {
+                "good": false,
+                "text": "85 criminal cases against the company"
+              },
+              {
+                "good": false,
+                "text": "4 criminal cases against its promoters or directors"
+              },
+              {
+                "good": false,
+                "text": "3 actions by regulators"
+              },
+              {
+                "good": false,
+                "text": "57 tax cases"
+              },
+              {
+                "good": false,
+                "text": "₹256 crore is at stake in cases, against a yearly profit of ₹145 crore"
+              }
+            ],
+            "reason": "152 cases against the company, mostly criminal. Its promoters or directors face a criminal case.",
+            "score": 1,
             "weight": 10
           },
           {
@@ -14434,20 +14751,51 @@
             "weight": 5
           }
         ],
-        "reason": "The prospectus has not been read yet.",
-        "score": null,
-        "view": "NO_RATING",
-        "weight": 0
+        "reason": "The company is average, so there is no strong reason to apply.",
+        "score": 5.5,
+        "summary": "Good: strong finances and a sensible use of the money. Weak: a high price and legal or other risks.",
+        "view": "NEUTRAL",
+        "weight": 85
       },
       "reason": "There was no usable grey-market price, so there is no basis for a call.",
-      "size_cr": 331.03,
+      "size_cr": 455.71,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "CRYSTALCP",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=CRYSTALCP",
       "vs_issue_pct": -29.1,
-      "years": []
+      "years": [
+        {
+          "cash_cr": 337.79,
+          "months": 12,
+          "profit_cr": 87.24,
+          "revenue_cr": 2229.93,
+          "year": 2024
+        },
+        {
+          "cash_cr": 383.03,
+          "months": 12,
+          "profit_cr": 118.39,
+          "revenue_cr": 2690.51,
+          "year": 2025
+        },
+        {
+          "cash_cr": 256.42,
+          "months": 12,
+          "profit_cr": 144.91,
+          "revenue_cr": 3151.97,
+          "year": 2026
+        },
+        {
+          "cash_cr": null,
+          "month": 6,
+          "months": 3,
+          "profit_cr": 135.78,
+          "revenue_cr": 1197.15,
+          "year": 2026
+        }
+      ]
     },
     {
       "about": null,
@@ -14464,37 +14812,131 @@
       "price_high": 66.0,
       "price_low": 62.0,
       "price_now": 24.2,
-      "prospectus": null,
+      "prospectus": "https://www.bseindia.com/downloads/ipo/RHP_281020261807.zip",
       "rating": {
         "factors": [
           {
             "bars": null,
             "key": "finance",
             "name": "Finance",
-            "page": null,
-            "points": [],
-            "reason": "The figures in the prospectus could not be read safely, so there is no score.",
-            "score": null,
+            "page": 105,
+            "points": [
+              {
+                "good": true,
+                "text": "Revenue grew 95% a year, from ₹12.5 crore to ₹47.4 crore"
+              },
+              {
+                "good": true,
+                "text": "Profit rose every year, from ₹0.9 crore to ₹4.2 crore"
+              },
+              {
+                "good": true,
+                "text": "Keeps ₹8.9 as profit from every ₹100 of revenue"
+              },
+              {
+                "good": true,
+                "text": "Latest 6 months: profit of ₹4.2 crore on revenue of ₹30.1 crore"
+              }
+            ],
+            "reason": "Revenue grew 95% a year and profit grew 118%.",
+            "score": 9,
             "weight": 30
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "This IPO",
+                  14.2,
+                  true
+                ],
+                [
+                  "Similar companies, average",
+                  21.6,
+                  false
+                ],
+                [
+                  "Cheapest of them",
+                  18.5,
+                  false
+                ]
+              ],
+              "title": "Price as a multiple of yearly profit. Lower is cheaper",
+              "unit": "times"
+            },
             "key": "price",
             "name": "Price",
-            "page": null,
-            "points": [],
-            "reason": "The profit or the number of shares could not be read safely, so there is no score.",
-            "score": null,
+            "page": 102,
+            "points": [
+              {
+                "good": null,
+                "text": "At ₹66 a share the whole company is valued at ₹80.2 crore"
+              },
+              {
+                "good": null,
+                "text": "That is 19 times last year's profit of ₹4.2 crore"
+              },
+              {
+                "good": null,
+                "text": "At the pace of the latest 6 months it is 9.6 times. The score uses the middle of the two"
+              },
+              {
+                "good": true,
+                "text": "Similar listed companies trade at 18 to 25 times, 22 on average"
+              }
+            ],
+            "reason": "Priced at 14 times yearly profit, cheaper than similar companies.",
+            "score": 8,
             "weight": 20
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "To the company",
+                  22.98,
+                  true
+                ],
+                [
+                  "To owners who are selling",
+                  0.0,
+                  false
+                ]
+              ],
+              "title": "Where the money goes",
+              "unit": "crore"
+            },
             "key": "issue",
             "name": "Issue size and use of money",
-            "page": null,
-            "points": [],
-            "reason": "The size of the issue is not out yet.",
-            "score": null,
+            "page": 88,
+            "points": [
+              {
+                "good": null,
+                "text": "Issue size ₹23 crore"
+              },
+              {
+                "good": true,
+                "text": "All of it is new money for the company"
+              },
+              {
+                "good": true,
+                "text": "Day-to-day working capital: ₹10.7 crore"
+              },
+              {
+                "good": true,
+                "text": "New plant, machines or outlets: ₹5.9 crore"
+              },
+              {
+                "good": null,
+                "text": "General company needs"
+              },
+              {
+                "good": false,
+                "text": "Very small issue, so the share price can swing sharply after listing"
+              }
+            ],
+            "reason": "₹23 crore. All the money goes to the company, mainly for day-to-day working capital.",
+            "score": 9,
             "weight": 15
           },
           {
@@ -14521,10 +14963,19 @@
             "bars": null,
             "key": "risks",
             "name": "Risks",
-            "page": null,
-            "points": [],
-            "reason": "The court case table in the prospectus could not be read safely.",
-            "score": null,
+            "page": 39,
+            "points": [
+              {
+                "good": false,
+                "text": "₹0.2 crore is at stake in cases, against a yearly profit of ₹4.2 crore"
+              },
+              {
+                "good": false,
+                "text": "SME share: you must buy a large lot, and it can be hard to sell later"
+              }
+            ],
+            "reason": "3 cases against the company, mostly about tax.",
+            "score": 8,
             "weight": 10
           },
           {
@@ -14538,23 +14989,54 @@
             "weight": 5
           }
         ],
-        "reason": "The prospectus has not been read yet.",
-        "score": null,
-        "view": "NO_RATING",
-        "weight": 0
+        "reason": "The company scores well, but no grey-market price was recorded.",
+        "score": 8.6,
+        "summary": "Good: strong finances, a fair price and a sensible use of the money.",
+        "view": "NEUTRAL",
+        "weight": 75
       },
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
-      "size_cr": null,
+      "size_cr": 22.98,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
       "symbol": "ANTALA.BSE",
       "url": "https://www.bseindia.com/stock-share-price/x/y/545024/",
       "vs_issue_pct": -63.3,
-      "years": []
+      "years": [
+        {
+          "cash_cr": null,
+          "months": 12,
+          "profit_cr": 0.89,
+          "revenue_cr": 12.51,
+          "year": 2024
+        },
+        {
+          "cash_cr": null,
+          "months": 12,
+          "profit_cr": 1.82,
+          "revenue_cr": 31.85,
+          "year": 2025
+        },
+        {
+          "cash_cr": null,
+          "months": 12,
+          "profit_cr": 4.24,
+          "revenue_cr": 47.4,
+          "year": 2026
+        },
+        {
+          "cash_cr": null,
+          "month": 9,
+          "months": 6,
+          "profit_cr": 4.19,
+          "revenue_cr": 30.11,
+          "year": 2026
+        }
+      ]
     },
     {
-      "about": null,
+      "about": "We are an Oil & Gas infrastructure service provider having presence in multiple states, focused on laying pipeline networks and combined station works along with construction of associated facilities",
       "call": "UNABLE_TO_ASSESS",
       "closes": "2026-11-03",
       "exchange": "BSE",
@@ -14568,37 +15050,117 @@
       "price_high": 105.0,
       "price_low": 99.0,
       "price_now": 104.0,
-      "prospectus": null,
+      "prospectus": "https://www.bseindia.com/downloads/ipo/VEL_RHP&GID_291020262108.zip",
       "rating": {
         "factors": [
           {
             "bars": null,
             "key": "finance",
             "name": "Finance",
-            "page": null,
-            "points": [],
-            "reason": "The figures in the prospectus could not be read safely, so there is no score.",
-            "score": null,
+            "page": 165,
+            "points": [
+              {
+                "good": true,
+                "text": "Revenue grew 48% a year, from ₹54.3 crore to ₹120 crore"
+              },
+              {
+                "good": true,
+                "text": "Profit rose every year, from ₹5.8 crore to ₹15.4 crore"
+              },
+              {
+                "good": true,
+                "text": "Keeps ₹13 as profit from every ₹100 of revenue"
+              },
+              {
+                "good": true,
+                "text": "Owes ₹0.6 for every ₹1 of the owners' money"
+              },
+              {
+                "good": false,
+                "text": "Over 3 years it reported ₹31.4 crore of profit, and its business used up ₹10.8 crore of cash"
+              }
+            ],
+            "reason": "Revenue grew 48% a year and profit grew 63%. But the profit has not arrived as cash.",
+            "score": 7,
             "weight": 30
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "This IPO",
+                  13.0,
+                  true
+                ]
+              ],
+              "title": "Price as a multiple of yearly profit. Lower is cheaper",
+              "unit": "times"
+            },
             "key": "price",
             "name": "Price",
-            "page": null,
-            "points": [],
-            "reason": "The profit or the number of shares could not be read safely, so there is no score.",
-            "score": null,
+            "page": 165,
+            "points": [
+              {
+                "good": null,
+                "text": "At ₹105 a share the whole company is valued at ₹200 crore"
+              },
+              {
+                "good": null,
+                "text": "That is 13 times last year's profit of ₹15.4 crore"
+              },
+              {
+                "good": null,
+                "text": "No comparison with listed companies was found, so the score looks at the multiple alone"
+              }
+            ],
+            "reason": "Priced at 13 times yearly profit, with no listed company to compare.",
+            "score": 7,
             "weight": 20
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "To the company",
+                  42.59,
+                  true
+                ],
+                [
+                  "To owners who are selling",
+                  10.46,
+                  false
+                ]
+              ],
+              "title": "Where the money goes",
+              "unit": "crore"
+            },
             "key": "issue",
             "name": "Issue size and use of money",
-            "page": null,
-            "points": [],
-            "reason": "The size of the issue is not out yet.",
-            "score": null,
+            "page": 91,
+            "points": [
+              {
+                "good": null,
+                "text": "Issue size ₹53.1 crore"
+              },
+              {
+                "good": true,
+                "text": "₹42.6 crore is new money for the company and ₹10.5 crore goes to owners who are selling"
+              },
+              {
+                "good": null,
+                "text": "Repay loans: ₹14 crore"
+              },
+              {
+                "good": true,
+                "text": "Day-to-day working capital: ₹20 crore"
+              },
+              {
+                "good": null,
+                "text": "General company needs"
+              }
+            ],
+            "reason": "₹53.1 crore. 80% of the money goes to the company, the rest to owners who are selling, mainly for day-to-day working capital.",
+            "score": 9,
             "weight": 15
           },
           {
@@ -14642,23 +15204,46 @@
             "weight": 5
           }
         ],
-        "reason": "The prospectus has not been read yet.",
-        "score": null,
-        "view": "NO_RATING",
-        "weight": 0
+        "reason": "The company scores well, but no grey-market price was recorded.",
+        "score": 7.5,
+        "summary": "Good: strong finances, a fair price and a sensible use of the money.",
+        "view": "NEUTRAL",
+        "weight": 65
       },
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
-      "size_cr": null,
+      "size_cr": 53.05,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
       "symbol": "VECTRAS.BSE",
       "url": "https://www.bseindia.com/stock-share-price/x/y/545020/",
       "vs_issue_pct": -1.0,
-      "years": []
+      "years": [
+        {
+          "cash_cr": -1.29,
+          "months": 12,
+          "profit_cr": 5.81,
+          "revenue_cr": 54.32,
+          "year": 2024
+        },
+        {
+          "cash_cr": -4.44,
+          "months": 12,
+          "profit_cr": 10.17,
+          "revenue_cr": 80.48,
+          "year": 2025
+        },
+        {
+          "cash_cr": -5.1,
+          "months": 12,
+          "profit_cr": 15.43,
+          "revenue_cr": 119.8,
+          "year": 2026
+        }
+      ]
     },
     {
-      "about": null,
+      "about": "Our Company is engaged in business of manufacturing of wires and cables",
       "call": "UNABLE_TO_ASSESS",
       "closes": "2026-11-03",
       "exchange": "BSE",
@@ -14672,37 +15257,129 @@
       "price_high": 200.0,
       "price_low": 190.0,
       "price_now": 256.95,
-      "prospectus": null,
+      "prospectus": "https://www.bseindia.com/downloads/ipo/RHP&GID_291020261815.zip",
       "rating": {
         "factors": [
           {
             "bars": null,
             "key": "finance",
             "name": "Finance",
-            "page": null,
-            "points": [],
-            "reason": "The figures in the prospectus could not be read safely, so there is no score.",
-            "score": null,
+            "page": 174,
+            "points": [
+              {
+                "good": true,
+                "text": "Revenue grew 54% a year, from ₹88.3 crore to ₹210 crore"
+              },
+              {
+                "good": true,
+                "text": "Profit rose every year, from ₹2.5 crore to ₹13.4 crore"
+              },
+              {
+                "good": true,
+                "text": "Keeps ₹6.4 as profit from every ₹100 of revenue"
+              },
+              {
+                "good": true,
+                "text": "Earned 59% on the owners' money last year"
+              },
+              {
+                "good": false,
+                "text": "Owes ₹2.5 for every ₹1 of the owners' money"
+              },
+              {
+                "good": false,
+                "text": "Over 3 years it reported ₹21.4 crore of profit, and its business used up ₹25.7 crore of cash"
+              },
+              {
+                "good": true,
+                "text": "Latest 5 months: profit of ₹8.6 crore on revenue of ₹113 crore"
+              }
+            ],
+            "reason": "Revenue grew 54% a year and profit grew 131%. But the profit has not arrived as cash.",
+            "score": 6,
             "weight": 30
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "This IPO",
+                  13.0,
+                  true
+                ]
+              ],
+              "title": "Price as a multiple of yearly profit. Lower is cheaper",
+              "unit": "times"
+            },
             "key": "price",
             "name": "Price",
-            "page": null,
-            "points": [],
-            "reason": "The profit or the number of shares could not be read safely, so there is no score.",
-            "score": null,
+            "page": 174,
+            "points": [
+              {
+                "good": null,
+                "text": "At ₹200 a share the whole company is valued at ₹211 crore"
+              },
+              {
+                "good": null,
+                "text": "That is 16 times last year's profit of ₹13.4 crore"
+              },
+              {
+                "good": null,
+                "text": "At the pace of the latest 5 months it is 10 times. The score uses the middle of the two"
+              },
+              {
+                "good": null,
+                "text": "No comparison with listed companies was found, so the score looks at the multiple alone"
+              }
+            ],
+            "reason": "Priced at 13 times yearly profit, with no listed company to compare.",
+            "score": 7,
             "weight": 20
           },
           {
-            "bars": null,
+            "bars": {
+              "rows": [
+                [
+                  "To the company",
+                  56.02,
+                  true
+                ],
+                [
+                  "To owners who are selling",
+                  0.0,
+                  false
+                ]
+              ],
+              "title": "Where the money goes",
+              "unit": "crore"
+            },
             "key": "issue",
             "name": "Issue size and use of money",
-            "page": null,
-            "points": [],
-            "reason": "The size of the issue is not out yet.",
-            "score": null,
+            "page": 130,
+            "points": [
+              {
+                "good": null,
+                "text": "Issue size ₹56 crore"
+              },
+              {
+                "good": true,
+                "text": "All of it is new money for the company"
+              },
+              {
+                "good": true,
+                "text": "New plant, machines or outlets"
+              },
+              {
+                "good": true,
+                "text": "Day-to-day working capital"
+              },
+              {
+                "good": null,
+                "text": "General company needs"
+              }
+            ],
+            "reason": "₹56 crore. All the money goes to the company, mainly for new plant, machines or outlets.",
+            "score": 10,
             "weight": 15
           },
           {
@@ -14746,52 +15423,75 @@
             "weight": 5
           }
         ],
-        "reason": "The prospectus has not been read yet.",
-        "score": null,
-        "view": "NO_RATING",
-        "weight": 0
+        "reason": "The company scores well, but no grey-market price was recorded.",
+        "score": 7.2,
+        "summary": "Good: a fair price and a sensible use of the money.",
+        "view": "NEUTRAL",
+        "weight": 65
       },
       "reason": "This site was not tracking BSE-only IPOs while bidding was open, so it made no call.",
-      "size_cr": null,
+      "size_cr": 56.02,
       "subscription": null,
       "subscription_both": null,
       "subscription_on": "BSE",
       "symbol": "JOHNSONCAB.BSE",
       "url": "https://www.bseindia.com/stock-share-price/x/y/545021/",
       "vs_issue_pct": 28.5,
-      "years": []
+      "years": [
+        {
+          "cash_cr": -4.27,
+          "months": 12,
+          "profit_cr": 2.52,
+          "revenue_cr": 88.34,
+          "year": 2024
+        },
+        {
+          "cash_cr": -1.73,
+          "months": 12,
+          "profit_cr": 5.46,
+          "revenue_cr": 139.79,
+          "year": 2025
+        },
+        {
+          "cash_cr": -19.7,
+          "months": 12,
+          "profit_cr": 13.42,
+          "revenue_cr": 210.47,
+          "year": 2026
+        },
+        {
+          "cash_cr": null,
+          "month": 8,
+          "months": 5,
+          "profit_cr": 8.63,
+          "revenue_cr": 113.04,
+          "year": 2026
+        }
+      ]
     }
   ],
   "price_date": "2026-12-31",
   "problems": [
-    "5 IPO prospectuses are still to be read",
-    "BSE prices are the 01 Jan close",
-    "CLEAN: news could not be refreshed",
-    "COALINDIA: news could not be refreshed",
-    "GODAVARIB: news could not be refreshed",
-    "OLAELEC: news could not be refreshed",
-    "PGEL: news could not be refreshed",
-    "RELIANCE: news could not be refreshed",
-    "TCS: news could not be refreshed"
+    "BSE prices are the 01 Jan close"
   ],
   "rating_record": [
     {
-      "above_issue": 11,
-      "average_pct": -3.1,
+      "above_issue": 12,
+      "average_pct": -4.0,
       "band": "7 or more",
-      "count": 27
+      "count": 30
     },
     {
       "above_issue": 10,
-      "average_pct": 7.4,
+      "average_pct": 5.3,
       "band": "5 to 6.9",
-      "count": 16
+      "count": 17
     },
     {
       "above_issue": 1,
-      "average_pct": -24.2,
+      "average_pct": -20.5,
       "band": "under 5",
-      "count": 4
+      "count": 5
     }
   ],
   "rules": {
@@ -15664,14 +16364,14 @@
       "name": "Coal India",
       "news": [
         {
-          "at": "2027-01-01T08:49:48+00:00",
+          "at": "2027-01-01T10:52:05+00:00",
           "flag": {
             "label": "Higher output",
             "tone": "good"
           },
-          "source": "BusinessLine",
-          "title": "Coal India December 2026 coal production rises 8.6% to 82.2 million tonnes",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdDlfNXlCWTc0NUROOVRpenRuUmRKdzlVdUdJV0l2dWRwV1Nmd2Q3aE82UmpFdzVDb25MeHczOHBpdUx6RS1PVFJxNzk3NDRtd3UyelFjb19RM2UzcURwWE5TbEVoV3k4dm5rZ3hxWno0emtraXZZSnlfS214bDFINlFfOUQ5T3RyMFRNU2d6TWUtRVpnREk4ekNxNnBMMHAzQ1pFY0VhdkVyUm9ueDJLWTYwaGViNWNORGp3Xy1DR3F3d3hUUEFxd19lSGFWYkJSeFptSXBOaXJnNzdy0gHjAUFVX3lxTFB4ZUhvaW1EOXBwVEFQSS11OTdKUnVSelJVYW5VTGNNc3p4emJXWjRZLWg3b2NNRWFabDdfY2UzUnFlZ3JUb3psTFQteHc2cG5WMkhHeWROQUxXVGcxMTBfU3lvOHRpZlRQQnR5VGg0dkNoOUZVRXZyc2F2azh1UnJCeEZzME93QkdVZkhDTUpCd2lJR1RQYkpiWFRuTGJWUXBQN210UGRiNFJNU0ZHRlREekN0RTBaQmVxSTRjcG1LTjg1eVZTNUFvZ2NrVUcxR3JXc1R5YjN4WWtSazd5dWRjejRz?oc=5"
+          "source": "NDTV Profit",
+          "title": "Coal India Dec Business Update: Supplies Hit Record 76.6 MT, Production Rises 9%",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVJndXJRSk90LXF5T0N2ajVkNmdoeVU3U29Tcmg0azFlcUFKZWJQdFFLa0VMdlY4d2dxb25kUS1xaWxySFFDaHRWMDNsZHVKNHFBc2Q3Tm5MSHBhcU1tRmxNcDhEX0ZKaFh0TFZFeUk5am40a1JBMG9YT0c0QUswUllPVkJ5WmpBckQ5eG81SEktQ2FsSGRIeU1UX29PYjNaMFZSTWZiQjBEX2NuQTF2Z1VDZnNXOU9uY1cwd0l6TdIBxwFBVV95cUxOclBGX3M4T25fTFlDM0lobEdjMjRLR0ZOZkxOemJ1Yktvc21lVEdncUZXSFF6ak5QUlAybHVCNmdKckcyWjR4dENrVzZHM3d0WWk4a0NjdmpVNU9GY28tUUJWZEQ1M0xTNG1Jc2ZzRURLN05vNGVJcms5QXBkMXU3Y1k1Wms3OTJtRlJnQmZMdEtKM0xfdGllTmNEazZpZGxqM3plcDRUc21KQ3I2bzRKamRhX1N6YW5LNGduTlgxMmdDcldIY2tr?oc=5"
         },
         {
           "at": "2026-12-20T09:29:00+00:00",

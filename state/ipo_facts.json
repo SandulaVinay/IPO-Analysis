@@ -677,7 +677,108 @@
       "size_text": "\"Initial Public offering comprising of Fresh issue aggregating up to Rs. 9,250 million and offer for sale aggregating up to Rs. 1,750 million (Including Anchor reservation portion of 61,22,447 Equity Shares)\"",
       "url": "https://nsearchives.nseindia.com/content/ipo/RHP_ANJALILAB.zip"
     },
-    "ANTALA.BSE": {},
+    "ANTALA.BSE": {
+      "checked_on": "2027-01-01",
+      "facts": {
+        "business": null,
+        "cases": {
+          "amount_cr": 0.22,
+          "civil": 0,
+          "criminal": 0,
+          "page": 39,
+          "people_criminal": 0,
+          "regulatory": 0,
+          "tax": 3
+        },
+        "cash": null,
+        "eps": null,
+        "financials": {
+          "page": 105,
+          "periods": [
+            {
+              "debt_equity": null,
+              "ebitda_cr": null,
+              "month": 3,
+              "profit_cr": 0.89,
+              "profit_margin_pct": 7.1,
+              "revenue_cr": 12.51,
+              "roce_pct": null,
+              "roe_pct": null,
+              "year": 2024
+            },
+            {
+              "debt_equity": null,
+              "ebitda_cr": null,
+              "month": 3,
+              "profit_cr": 1.82,
+              "profit_margin_pct": 5.7,
+              "revenue_cr": 31.85,
+              "roce_pct": null,
+              "roe_pct": null,
+              "year": 2025
+            },
+            {
+              "debt_equity": null,
+              "ebitda_cr": null,
+              "month": 3,
+              "profit_cr": 4.24,
+              "profit_margin_pct": 8.9,
+              "revenue_cr": 47.4,
+              "roce_pct": null,
+              "roe_pct": null,
+              "year": 2026
+            },
+            {
+              "debt_equity": null,
+              "ebitda_cr": null,
+              "month": 9,
+              "profit_cr": 4.19,
+              "profit_margin_pct": 13.9,
+              "revenue_cr": 30.11,
+              "roce_pct": null,
+              "roe_pct": null,
+              "year": 2026
+            }
+          ],
+          "unit": "lakh"
+        },
+        "pages": 332,
+        "parser": 1,
+        "peers": {
+          "average": 21.56,
+          "high": 24.62,
+          "low": 18.5,
+          "page": 102
+        },
+        "ronw": null,
+        "sector": null,
+        "shares": {
+          "fresh_shares": 3482000,
+          "page": 52,
+          "shares_after": 12156736,
+          "shares_before": 8674736
+        },
+        "uses": {
+          "page": 88,
+          "uses": [
+            {
+              "amount_cr": 10.68,
+              "kind": "working"
+            },
+            {
+              "amount_cr": 5.89,
+              "kind": "build"
+            },
+            {
+              "amount_cr": null,
+              "kind": "general"
+            }
+          ]
+        }
+      },
+      "shares": 3482000,
+      "url": "https://www.bseindia.com/downloads/ipo/RHP_281020261807.zip"
+    },
     "APARADVT.BSE": {
       "checked_on": "2027-01-01",
       "facts": {
@@ -1430,7 +1531,142 @@
       "size_text": "\"Initial Public Offer comprising of Fresh issue of up to 26,01,600 Equity Shares (including Market Maker portion of 1,31,200 Equity Shares and Anchor Allocation 7,36,000 Equity Shares)\"",
       "url": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip"
     },
-    "CRYSTALCP": {},
+    "CRYSTALCP": {
+      "checked_on": "2027-01-01",
+      "facts": {
+        "business": {
+          "page": 42,
+          "text": "Our Company is an India-headquartered crop protection products and natural crop solutions and seed manufacturing company with a special focus on research and development (“R&D”)"
+        },
+        "cases": {
+          "amount_cr": 255.94,
+          "civil": 7,
+          "criminal": 85,
+          "page": 41,
+          "people_criminal": 4,
+          "regulatory": 3,
+          "tax": 57
+        },
+        "cash": {
+          "page": 511,
+          "years": {
+            "2024": 337.79,
+            "2025": 383.03,
+            "2026": 256.42
+          }
+        },
+        "eps": {
+          "latest": 11.43,
+          "page": 188,
+          "year": 2026,
+          "years": {
+            "2024": 7.02,
+            "2025": 9.37,
+            "2026": 11.43
+          }
+        },
+        "financials": {
+          "page": 315,
+          "periods": [
+            {
+              "debt_equity": 0.41,
+              "ebitda_cr": 209.06,
+              "month": 3,
+              "profit_cr": 87.24,
+              "profit_margin_pct": 3.9,
+              "revenue_cr": 2229.93,
+              "roce_pct": 10.39,
+              "roe_pct": 6.59,
+              "year": 2024
+            },
+            {
+              "debt_equity": 0.65,
+              "ebitda_cr": 315.28,
+              "month": 3,
+              "profit_cr": 118.39,
+              "profit_margin_pct": 4.4,
+              "revenue_cr": 2690.51,
+              "roce_pct": 16.38,
+              "roe_pct": 8.31,
+              "year": 2025
+            },
+            {
+              "debt_equity": 0.41,
+              "ebitda_cr": 456.23,
+              "month": 3,
+              "profit_cr": 144.91,
+              "profit_margin_pct": 4.6,
+              "revenue_cr": 3151.97,
+              "roce_pct": 16.06,
+              "roe_pct": 7.94,
+              "year": 2026
+            },
+            {
+              "debt_equity": 0.41,
+              "ebitda_cr": 241.78,
+              "month": 6,
+              "profit_cr": 135.78,
+              "profit_margin_pct": 11.3,
+              "revenue_cr": 1197.15,
+              "roce_pct": 9.78,
+              "roe_pct": 6.91,
+              "year": 2026
+            }
+          ],
+          "unit": "million"
+        },
+        "pages": 634,
+        "parser": 1,
+        "peers": {
+          "average": 20.07,
+          "high": 31.2,
+          "low": 12.13,
+          "page": 189
+        },
+        "ronw": {
+          "latest": 7.14,
+          "page": 189,
+          "year": 2026,
+          "years": {
+            "2024": 5.99,
+            "2025": 7.46,
+            "2026": 7.14
+          }
+        },
+        "sector": {
+          "forecasts": 6,
+          "growth_pct": 6.5,
+          "high": 13.64,
+          "low": 5.0,
+          "page": 284
+        },
+        "shares": {
+          "fresh_cr": 355.0,
+          "page": 102,
+          "sale_shares": 3702694,
+          "shares_before": 150116700
+        },
+        "uses": {
+          "page": 165,
+          "uses": [
+            {
+              "amount_cr": 247.94,
+              "kind": "repay"
+            },
+            {
+              "amount_cr": 22.06,
+              "kind": "repay"
+            },
+            {
+              "amount_cr": null,
+              "kind": "general"
+            }
+          ]
+        }
+      },
+      "size_text": "\"Initial Public offer comprising of Fresh issue aggregating up to Rs. 3,550.03 million and Offer for sale of up to 3,702,694 Equity Shares (Including Eligible Employee Reservation of up to Rs. 25 million and Anchor Allocation portion of 49,98,708 Equity Shares)\"",
+      "url": "https://nsearchives.nseindia.com/content/ipo/RHP_CRYSTALCP.zip"
+    },
     "DASRA": {
       "checked_on": "2027-01-01",
       "facts": {
@@ -2748,7 +2984,123 @@
       "checked_on": "2027-01-01",
       "shares": 2776000
     },
-    "JOHNSONCAB.BSE": {},
+    "JOHNSONCAB.BSE": {
+      "checked_on": "2027-01-01",
+      "facts": {
+        "business": {
+          "page": 60,
+          "text": "Our Company is engaged in business of manufacturing of wires and cables"
+        },
+        "cases": null,
+        "cash": {
+          "page": 82,
+          "years": {
+            "2024": -4.27,
+            "2025": -1.73,
+            "2026": -19.7
+          }
+        },
+        "eps": {
+          "latest": 17.81,
+          "page": 170,
+          "year": 2026,
+          "years": {
+            "2024": 8.41,
+            "2025": 18.21,
+            "2026": 17.81
+          }
+        },
+        "financials": {
+          "page": 174,
+          "periods": [
+            {
+              "debt_equity": 3.7,
+              "ebitda_cr": 5.42,
+              "month": 3,
+              "profit_cr": 2.52,
+              "profit_margin_pct": 2.9,
+              "revenue_cr": 88.34,
+              "roce_pct": 19.89,
+              "roe_pct": 32.93,
+              "year": 2024
+            },
+            {
+              "debt_equity": 2.93,
+              "ebitda_cr": 12.13,
+              "month": 3,
+              "profit_cr": 5.46,
+              "profit_margin_pct": 3.9,
+              "revenue_cr": 139.79,
+              "roce_pct": 32.56,
+              "roe_pct": 47.27,
+              "year": 2025
+            },
+            {
+              "debt_equity": 2.54,
+              "ebitda_cr": 24.06,
+              "month": 3,
+              "profit_cr": 13.42,
+              "profit_margin_pct": 6.4,
+              "revenue_cr": 210.47,
+              "roce_pct": 39.68,
+              "roe_pct": 58.75,
+              "year": 2026
+            },
+            {
+              "debt_equity": 1.94,
+              "ebitda_cr": 15.32,
+              "month": 8,
+              "profit_cr": 8.63,
+              "profit_margin_pct": 7.6,
+              "revenue_cr": 113.04,
+              "roce_pct": 21.55,
+              "roe_pct": 24.14,
+              "year": 2026
+            }
+          ],
+          "unit": "lakh"
+        },
+        "pages": 520,
+        "parser": 1,
+        "peers": null,
+        "ronw": {
+          "latest": 42.68,
+          "page": 172,
+          "year": 2026,
+          "years": {
+            "2024": 28.42,
+            "2025": 38.37,
+            "2026": 42.68
+          }
+        },
+        "sector": null,
+        "shares": {
+          "fresh_shares": 2800800,
+          "page": 78,
+          "shares_after": 10570800,
+          "shares_before": 7770000
+        },
+        "uses": {
+          "page": 130,
+          "uses": [
+            {
+              "amount_cr": null,
+              "kind": "build"
+            },
+            {
+              "amount_cr": null,
+              "kind": "working"
+            },
+            {
+              "amount_cr": null,
+              "kind": "general"
+            }
+          ]
+        }
+      },
+      "shares": 2005800,
+      "url": "https://www.bseindia.com/downloads/ipo/RHP&GID_291020261815.zip"
+    },
     "KBUILD": {
       "checked_on": "2027-01-01",
       "facts": {
@@ -2996,7 +3348,137 @@
       "size_text": "\"Initial Public Offering comprising of Fresh Issue aggregating up to Rs. 6,800 million and Offer for Sale aggregating upto Rs. 2,870 million. (Including Anchor allocation portion of 68,74,405 Equity Shares)\"",
       "url": "https://nsearchives.nseindia.com/content/ipo/RHP_LALBABA.zip"
     },
-    "MAHACOAL": {},
+    "MAHACOAL": {
+      "checked_on": "2027-01-01",
+      "facts": {
+        "business": {
+          "page": 229,
+          "text": "Our Company is the largest single coal producing company in India in terms of production in Fiscal 2026, accounting for 21"
+        },
+        "cases": {
+          "amount_cr": 11812.67,
+          "civil": 0,
+          "criminal": 49,
+          "page": 37,
+          "people_criminal": 2,
+          "regulatory": 52,
+          "tax": 111
+        },
+        "cash": {
+          "page": 94,
+          "years": {
+            "2024": 6325.58,
+            "2025": 7704.96,
+            "2026": 12477.53
+          }
+        },
+        "eps": {
+          "latest": 16.13,
+          "page": 125,
+          "year": 2026,
+          "years": {
+            "2024": 17.89,
+            "2025": 16.35,
+            "2026": 16.13
+          }
+        },
+        "financials": {
+          "page": 92,
+          "periods": [
+            {
+              "debt_equity": null,
+              "ebitda_cr": null,
+              "month": 3,
+              "profit_cr": 11841.55,
+              "profit_margin_pct": 37.4,
+              "revenue_cr": 31634.35,
+              "roce_pct": null,
+              "roe_pct": null,
+              "year": 2024
+            },
+            {
+              "debt_equity": null,
+              "ebitda_cr": null,
+              "month": 3,
+              "profit_cr": 10825.12,
+              "profit_margin_pct": 34.5,
+              "revenue_cr": 31353.02,
+              "roce_pct": null,
+              "roe_pct": null,
+              "year": 2025
+            },
+            {
+              "debt_equity": null,
+              "ebitda_cr": null,
+              "month": 9,
+              "profit_cr": 4573.71,
+              "profit_margin_pct": 31.1,
+              "revenue_cr": 14724.54,
+              "roce_pct": null,
+              "roe_pct": null,
+              "year": 2025
+            },
+            {
+              "debt_equity": null,
+              "ebitda_cr": null,
+              "month": 3,
+              "profit_cr": 10698.12,
+              "profit_margin_pct": 35.0,
+              "revenue_cr": 30549.59,
+              "roce_pct": null,
+              "roe_pct": null,
+              "year": 2026
+            },
+            {
+              "debt_equity": null,
+              "ebitda_cr": null,
+              "month": 9,
+              "profit_cr": 4880.66,
+              "profit_margin_pct": 30.3,
+              "revenue_cr": 16093.04,
+              "roce_pct": null,
+              "roe_pct": null,
+              "year": 2026
+            }
+          ],
+          "unit": "million"
+        },
+        "pages": 647,
+        "parser": 1,
+        "peers": {
+          "average": 18.34,
+          "high": 18.34,
+          "low": 8.05,
+          "page": 126
+        },
+        "ronw": {
+          "latest": 53.77,
+          "page": 126,
+          "year": 2026,
+          "years": {
+            "2024": 80.56,
+            "2025": 62.81,
+            "2026": 53.77
+          }
+        },
+        "sector": {
+          "forecasts": 6,
+          "growth_pct": 6.4,
+          "high": 7.67,
+          "low": 6.0,
+          "page": 167
+        },
+        "shares": {
+          "page": 87,
+          "sale_shares": 661836300,
+          "shares_after": 6618363000,
+          "shares_before": 6618363000
+        },
+        "uses": null
+      },
+      "size_text": "\"Initial Public offer comprising of Offer for Sale of up to 661,836,300 Equity Shares (Including Eligible Employee Reservation portion of up to 3,30,91,815 Equity Shares, Shareholders portion of up to 6,61,83,630 Equity Shares and Anchor Allocation portion of 16,87,68,255 Equity Shares)\"",
+      "url": "https://nsearchives.nseindia.com/content/ipo/RHP_MAHACOAL.zip"
+    },
     "MAHARAJA.BSE": {
       "checked_on": "2027-01-01",
       "facts": {
@@ -6125,7 +6607,95 @@
       "size_text": "\"Initial Public offer comprising Fresh Issue of up to 11,869,100 Equity Shares and Offer for Sale up to 7,282,300 Equity Shares (Anchor Allocation portion of 57,45,420 Equity Shares)\"",
       "url": "https://nsearchives.nseindia.com/content/ipo/RHP_UJINPHARMA.zip"
     },
-    "VECTRAS.BSE": {},
+    "VECTRAS.BSE": {
+      "checked_on": "2027-01-01",
+      "facts": {
+        "business": {
+          "page": 93,
+          "text": "We are an Oil & Gas infrastructure service provider having presence in multiple states, focused on laying pipeline networks and combined station works along with construction of associated facilities"
+        },
+        "cases": null,
+        "cash": {
+          "page": 59,
+          "years": {
+            "2024": -1.29,
+            "2025": -4.44,
+            "2026": -5.1
+          }
+        },
+        "eps": null,
+        "financials": {
+          "page": 165,
+          "periods": [
+            {
+              "debt_equity": 0.34,
+              "ebitda_cr": 8.67,
+              "month": 3,
+              "profit_cr": 5.81,
+              "profit_margin_pct": 10.7,
+              "revenue_cr": 54.32,
+              "roce_pct": 79.27,
+              "roe_pct": null,
+              "year": 2024
+            },
+            {
+              "debt_equity": 0.53,
+              "ebitda_cr": 15.05,
+              "month": 3,
+              "profit_cr": 10.17,
+              "profit_margin_pct": 12.6,
+              "revenue_cr": 80.48,
+              "roce_pct": 56.09,
+              "roe_pct": null,
+              "year": 2025
+            },
+            {
+              "debt_equity": 0.59,
+              "ebitda_cr": 24.01,
+              "month": 3,
+              "profit_cr": 15.43,
+              "profit_margin_pct": 12.9,
+              "revenue_cr": 119.8,
+              "roce_pct": 48.37,
+              "roe_pct": null,
+              "year": 2026
+            }
+          ],
+          "unit": "lakh"
+        },
+        "pages": 418,
+        "parser": 1,
+        "peers": null,
+        "ronw": null,
+        "sector": null,
+        "shares": {
+          "fresh_shares": 4056000,
+          "page": 54,
+          "sale_shares": 996000,
+          "shares_after": 19056000,
+          "shares_before": 15000000
+        },
+        "uses": {
+          "page": 91,
+          "uses": [
+            {
+              "amount_cr": 14.0,
+              "kind": "repay"
+            },
+            {
+              "amount_cr": 20.0,
+              "kind": "working"
+            },
+            {
+              "amount_cr": null,
+              "kind": "general"
+            }
+          ]
+        }
+      },
+      "shares": 3613200,
+      "url": "https://www.bseindia.com/downloads/ipo/VEL_RHP&GID_291020262108.zip"
+    },
     "VERITASFIN": {
       "checked_on": "2027-01-01",
       "facts": {

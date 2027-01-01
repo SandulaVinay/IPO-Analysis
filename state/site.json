@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:10:44+00:00",
+  "generated_at": "2027-01-01T10:40:06+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1383,10 +1383,7 @@
     }
   ],
   "price_date": "2026-12-31",
-  "problems": [
-    "SWISSMLTRY: news could not be refreshed",
-    "TATAPOWER: news could not be refreshed"
-  ],
+  "problems": [],
   "rules": {
     "apply_min_gain_pct": 10.0,
     "apply_min_subscription_times": 10.0,
@@ -2009,16 +2006,6 @@
           "source": "ET EnergyWorld",
           "title": "Adani Green, TotalEnergies sign pact for ₹1,550 crore investment",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQXBJSXI1dzFCTFlEcVpZMzZQcjBsQmVjejZReEZTZDV2UV9TTWpLeHZOeWhRYUNhWU5Dcl81bzhiZ0YyMnFVanEtT21RaEZzd054cXNqaGE0N1A0dDNIOTU1WURUWFlzLVJvWUFyOVpfbWtkdWhQTXU5QUxyaGk1Ymc0dF9uRVpzeWZheTJ0R1ljLUluT3djVnI0VWZQS3FfYllUbEJCUDV5bFZ5OW1FYXgtTHFOSmdPcGl4cE9JNGZDX0FWbk9BYW5R0gHPAUFVX3lxTFBpeEgwS000UFpzdFVqQkV5Q0U4RlRRb2RTVXBERzhaZDFjX282OGhQSHE1VGUxMVZHMldKRHEybjJzOEoyNWE3TmxQYkZzOF9zb1ZKTDdNU1hGdFpWY0s2UWxBNWFCUmsxLTBuYXQtV2ZRdk5tYTJXX3J5RXM2X3FnUk1zM3ktSWdFX3U2S0s2M3RUMGdLc3hpVkwybVFlby15ekxUODk2VjJrM3FWb3pwc0txN3NNT053VXp0UW0zSDdaWFpZaVI1Qmg5cjhZUQ?oc=5"
-        },
-        {
-          "at": "2027-01-01T06:19:00+00:00",
-          "flag": {
-            "label": "Partnership",
-            "tone": "neutral"
-          },
-          "source": "Reuters",
-          "title": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5"
         },
         {
           "at": "2026-12-22T16:17:17+00:00",

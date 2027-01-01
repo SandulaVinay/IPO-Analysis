@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:12:30+00:00",
+  "generated_at": "2027-01-01T09:41:41+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -2076,7 +2076,7 @@
       "exchange": "NSE",
       "filings": [
         {
-          "at": "2027-01-01T13:36:23+05:30",
+          "at": "2027-01-01T15:08:02+05:30",
           "brief": {
             "facts": [],
             "from_heading": false,
@@ -2086,13 +2086,13 @@
             "tone": "unclear",
             "verdict": "Unclear",
             "weight": 1,
-            "what": "Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Dec 26 & cumulative for the month of Apr 26-Dec 26 (Provisional)",
+            "what": "Incorporation of CILUP Akshay Urja Limited, subsidiary of Coal India Limited",
             "why": "The filing does not say enough to tell. Open it to check."
           },
-          "detail": "Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Dec 26 & cumulative for the month of Apr 26-Dec 26 (Provisional)",
+          "detail": "Incorporation of CILUP Akshay Urja Limited, subsidiary of Coal India Limited",
           "flag": null,
           "title": "General Updates",
-          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_01012027133613_SWMA_E-auction_Data.pdf"
+          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_01012027150747_CILUP_Akshay_Urja_Limited.pdf"
         },
         {
           "at": "2026-12-14T13:03:20+05:30",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:04:11+00:00",
+  "generated_at": "2027-01-01T14:33:24+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -15471,10 +15471,7 @@
     }
   ],
   "price_date": "2027-01-01",
-  "problems": [
-    "MCX: news could not be refreshed",
-    "MCX: results could not be refreshed"
-  ],
+  "problems": [],
   "rating_record": [
     {
       "above_issue": 12,
@@ -16364,6 +16361,16 @@
       ],
       "name": "Coal India",
       "news": [
+        {
+          "at": "2027-01-01T11:06:15+00:00",
+          "flag": {
+            "label": "Higher output",
+            "tone": "good"
+          },
+          "source": "The Hindu",
+          "title": "Coal India output rises 9% to 82.2 MT in December",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWI0cWRLbDNYckN4dXE0TV9Ha0YxZ29KYUM3YzcyS3Y0dGlIMHhlbE1XUTQ4emRYNy05ci1wamJOWEVjdExZMWdtVURVMUhldi1fTFlCckxDai01TFd4UTVnQ2ZiV2NxRFFJWXdfWU13S3VpNzVpdVpOQkFmeHFpVUpUYlZtYmV4V19vN2I0bzlOeHdac3RNVWNzTnZDU2o3VTR2aEhranZWNzgySUw40gG2AUFVX3lxTFBPU3gwRlJkQXhmakQ5UThTNXQ2Z09OOENNUURqeDMxTlNMUThVUjVocWVha1VzNmVTWWg3SkppYjVDVEl2YTdqUERmYjllSllWOW5jRHMtaUV2bHFMaVNvak11UncwMUl4cUFJekd0S2ljRnhCa2RVMlVaTWpaM2VBMFNyVXhTWWNpZzFRSjZ3cldSblVfcy01UFBVaUY3Vm1pSDc1RWdZNEpGN0QwMTNwU3pZU2Jn?oc=5"
+        },
         {
           "at": "2026-12-20T09:29:00+00:00",
           "flag": {

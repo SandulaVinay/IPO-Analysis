@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:41:41+00:00",
+  "generated_at": "2027-01-01T10:10:44+00:00",
   "ipos": [
     {
       "call": "UNABLE_TO_ASSESS",
@@ -1383,7 +1383,10 @@
     }
   ],
   "price_date": "2026-12-31",
-  "problems": [],
+  "problems": [
+    "SWISSMLTRY: news could not be refreshed",
+    "TATAPOWER: news could not be refreshed"
+  ],
   "rules": {
     "apply_min_gain_pct": 10.0,
     "apply_min_subscription_times": 10.0,
@@ -1998,14 +2001,24 @@
       "name": "Adani Green Energy",
       "news": [
         {
-          "at": "2027-01-01T07:21:50+00:00",
+          "at": "2027-01-01T07:23:03+00:00",
           "flag": {
             "label": "Partnership",
             "tone": "neutral"
           },
-          "source": "Moneycontrol.com",
-          "title": "TotalEnergies to invest Rs 1,550 crore more in Adani Green JV, partnership extended till 2031",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbF9Va3duLVZTeXZLN0x3dUc4MkkzOWVhbVAtMkJMa2Y3bkJTQ2l1Q1FuRGREaGI5MUNjRjlOeHoxZXhvMm5lbWJXT2ZpZFZzbHlYTVhTSGVMUk5wX3V5TEZBWlptZU40b1ZPV28ycFM4RkJpU2Y1STA4ajg2X2U4eHNZZ1d5OE9sLVlHRzJ2NFdvVjE5d3lZdFM1UDlIeGg4b3NPdUVzbW1JUmhiZ2EzalpLRElwN0VCeVJVQ2Q0aXVwRFJoaWFpV3F5YkZQeUsxQ2hNUFYzWmlNSjNMYUwxemxMTHprbjk0VUlWVWJBcFDSAfYBQVVfeXFMT1lWekFlTFloY1Z1MWdWSzVGVGxTd3ViWW1OSjl4cmJlMXM4UmduR3NTOV9GMlpPT1h2ci1GbFh4bjd2cXVvVHlFSmNEbnNSNmtRYV9HYkZoR2J6Zm54eE1Sa19YVEZPSms3RWREOW11dlo2THhKSVJoY1lMTXhmeUxQUExTYk1WSVRzVGZJX2NWaXZqSWVTRHVwUnJONEd6blJnaDlHSGE0ZHdmQ0ZzdHFjZTNkQm1tMzVEMmxwUHprRGtsT3prakd6S3FBMTN5a2dpVjg3VzlmLUNLY0h2bGZ0ZkZ2TjZPTWg4clVTMjZqaTczVmtR?oc=5"
+          "source": "ET EnergyWorld",
+          "title": "Adani Green, TotalEnergies sign pact for ₹1,550 crore investment",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQXBJSXI1dzFCTFlEcVpZMzZQcjBsQmVjejZReEZTZDV2UV9TTWpLeHZOeWhRYUNhWU5Dcl81bzhiZ0YyMnFVanEtT21RaEZzd054cXNqaGE0N1A0dDNIOTU1WURUWFlzLVJvWUFyOVpfbWtkdWhQTXU5QUxyaGk1Ymc0dF9uRVpzeWZheTJ0R1ljLUluT3djVnI0VWZQS3FfYllUbEJCUDV5bFZ5OW1FYXgtTHFOSmdPcGl4cE9JNGZDX0FWbk9BYW5R0gHPAUFVX3lxTFBpeEgwS000UFpzdFVqQkV5Q0U4RlRRb2RTVXBERzhaZDFjX282OGhQSHE1VGUxMVZHMldKRHEybjJzOEoyNWE3TmxQYkZzOF9zb1ZKTDdNU1hGdFpWY0s2UWxBNWFCUmsxLTBuYXQtV2ZRdk5tYTJXX3J5RXM2X3FnUk1zM3ktSWdFX3U2S0s2M3RUMGdLc3hpVkwybVFlby15ekxUODk2VjJrM3FWb3pwc0txN3NNT053VXp0UW0zSDdaWFpZaVI1Qmg5cjhZUQ?oc=5"
+        },
+        {
+          "at": "2027-01-01T06:19:00+00:00",
+          "flag": {
+            "label": "Partnership",
+            "tone": "neutral"
+          },
+          "source": "Reuters",
+          "title": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5"
         },
         {
           "at": "2026-12-22T16:17:17+00:00",
@@ -2075,6 +2088,25 @@
       "change_pct": 0.5,
       "exchange": "NSE",
       "filings": [
+        {
+          "at": "2027-01-01T15:18:33+05:30",
+          "brief": {
+            "facts": [],
+            "from_heading": false,
+            "label": "",
+            "read": true,
+            "rules": 1,
+            "tone": "unclear",
+            "verdict": "Unclear",
+            "weight": 1,
+            "what": "Press Release on CIL s Coal Supplies and Railway Loading Surge to Record Highs in December FY 27",
+            "why": "The filing does not say enough to tell. Open it to check."
+          },
+          "detail": "Press Release on CIL s Coal Supplies and Railway Loading Surge to Record Highs in December FY 27",
+          "flag": null,
+          "title": "Press Release",
+          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_01012027151807_Press_Release.pdf"
+        },
         {
           "at": "2027-01-01T15:08:02+05:30",
           "brief": {
@@ -2188,25 +2220,6 @@
           "flag": null,
           "title": "Closure of operations",
           "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_05122026121457_Closure.pdf"
-        },
-        {
-          "at": "2026-12-05T12:16:51+05:30",
-          "brief": {
-            "facts": [],
-            "from_heading": false,
-            "label": "Guarantee given",
-            "read": true,
-            "rules": 1,
-            "tone": "neutral",
-            "verdict": "Neither good nor bad yet",
-            "weight": 4,
-            "what": "Providing Corporate Guarantee to Ministry of Coal",
-            "why": "The company must pay if the other party cannot."
-          },
-          "detail": "Providing Corporate Guarantee to Ministry of Coal",
-          "flag": null,
-          "title": "Giving guarantees/indemnity/ becoming a surety for third party",
-          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_05122026121542_TFL.pdf"
         }
       ],
       "name": "Coal India",

@@ -1,13 +1,11 @@
-# Telegram relay and website timer
+# Telegram relay: /ongoing and /upcoming
 
 A small Cloudflare Worker that answers two commands from your Telegram chat:
 
 - `/ongoing` lists IPOs open for subscription now, with the last date to apply.
 - `/upcoming` lists IPOs opening later.
 
-It also starts a website refresh every 30 minutes from 08:30 to 23:00 India time, because GitHub runs its own schedule hours late. See "Website timer" below.
-
-The commands read the public `state/ipo_registry.json` written by the scheduled workflow. The Worker never starts the IPO scheduler, which is the job that sends messages. Replies show when the registry was last checked, so you can judge how fresh they are.
+It reads the public `state/ipo_registry.json` written by the scheduled workflow. It does not run the scheduler and does not change any data. Replies show when the registry was last checked, so you can judge how fresh they are.
 
 Only your chat ID gets replies. Other senders are ignored without a response.
 
@@ -36,15 +34,6 @@ Invoke-RestMethod -Method Post -Uri "https://api.telegram.org/bot$($env:TELEGRAM
 ```
 
 6. Send `/ongoing` to your bot. You should get the open list within a few seconds.
-
-## Website timer
-
-The timer needs a GitHub token. Until it is set, the timer does nothing.
-
-1. Create a fine-grained token on GitHub. Under "Repository access" choose "Only select repositories" and pick `IPO-Analysis`. Under "Permissions" give "Actions" read and write access, and nothing else.
-2. In Cloudflare, open Workers & Pages, `ipo-analysis`, Settings, "Variables and Secrets". Add a secret named `GITHUB_REFRESH_TOKEN` with the token as its value, and deploy.
-
-To check it, look for runs of "Website data and watchlist" in the GitHub Actions tab just after each hour and half hour. When the token expires, the timer fails in Cloudflare and the page goes back to GitHub's late schedule. Create a new token and replace the secret.
 
 ## Security notes
 

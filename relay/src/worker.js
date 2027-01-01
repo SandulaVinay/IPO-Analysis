@@ -1,7 +1,6 @@
 // Telegram webhook relay for on-demand IPO questions.
 // Only the owner's chat is answered. Replies come from the public state branch,
 // which the scheduled workflow updates. No IPO data is computed here.
-// The Worker is also the clock for the website: see startWebsiteRefresh.
 
 import { classifyIpos, formatReply, istDate } from "./listing.js";
 
@@ -9,10 +8,6 @@ export const REGISTRY_URL =
   "https://raw.githubusercontent.com/SandulaVinay/IPO-Analysis/state/state/ipo_registry.json";
 export const LAST_COMMIT_URL =
   "https://api.github.com/repos/SandulaVinay/IPO-Analysis/commits?sha=state&path=state/ipo_registry.json&per_page=1";
-
-// website.yml rebuilds the public page from NSE and BSE. It never sends messages.
-export const WEBSITE_REFRESH_URL =
-  "https://api.github.com/repos/SandulaVinay/IPO-Analysis/actions/workflows/website.yml/dispatches";
 
 const HELP_TEXT = [
   "Commands:",
@@ -80,36 +75,7 @@ export async function handleUpdate(update, env, deps = defaultDeps(env)) {
   return command;
 }
 
-/**
- * Ask GitHub to rebuild the website data. GitHub's own schedule runs hours late, Cloudflare's does not.
- * Returns the HTTP status, or null when the token has not been set in Cloudflare yet.
- */
-export async function startWebsiteRefresh(env, fetcher = fetch) {
-  if (!env.GITHUB_REFRESH_TOKEN) {
-    console.log("website refresh skipped: GITHUB_REFRESH_TOKEN is not set");
-    return null;
-  }
-  const res = await fetcher(WEBSITE_REFRESH_URL, {
-    method: "POST",
-    headers: {
-      Accept: "application/vnd.github+json",
-      Authorization: `Bearer ${env.GITHUB_REFRESH_TOKEN}`,
-      "Content-Type": "application/json",
-      "User-Agent": "ipo-analysis-relay",
-    },
-    body: JSON.stringify({ ref: "main" }),
-  });
-  // An expired token shows up as a failed run of the timer in Cloudflare.
-  if (!res.ok) throw new Error(`website refresh HTTP ${res.status}`);
-  return res.status;
-}
-
 export default {
-  // Runs on the cron times in wrangler.toml.
-  async scheduled(_event, env) {
-    await startWebsiteRefresh(env);
-  },
-
   async fetch(request, env) {
     // Plain GET is a health check; Telegram always sends POST.
     if (request.method !== "POST") return new Response("ok");

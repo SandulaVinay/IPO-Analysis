@@ -51,7 +51,7 @@ async function load(name) {
 
 let site = null;
 let loadedAt = 0;
-const expanded = { feed: false, bars: false };  // kept when newer data arrives
+const expanded = { feed: false, bars: false, filings: {} };  // kept when newer data arrives
 
 // NSE and BSE each count their own bids. BSE also publishes the total of both, for main-board issues.
 function bidsText(ipo) {
@@ -93,7 +93,13 @@ function renderTop() {
 // ---------- what's new
 // Headings that name a type of form. The filing's own words are more useful when it has any.
 const GENERIC_TITLES = /^(general )?updates?$|^general$|^others$|^press release( \/ media release)?$|^award of order|^awarding of order|^bagging\/receiving of order/i;
-const filingTitle = (filing) => (filing.detail && GENERIC_TITLES.test(filing.title) ? filing.detail : filing.title);
+const filingTitle = (filing) => filing.brief?.what || (filing.detail && GENERIC_TITLES.test(filing.title) ? filing.detail : filing.title);
+const TONES = { good: "Good", bad: "Bad", neutral: "Neutral", unclear: "Unclear" };
+// A filing below this weight is paperwork or an update that changes little. See src/website/briefs.py.
+const matters = (filing) => !filing.brief || filing.brief.weight >= 5;
+const tagText = (flag) => (flag?.label ? `${TONES[flag.tone]}: ${flag.label}` : TONES[flag?.tone] || "");
+
+const goodOrBad = (flag) => flag && { tone: flag.tone, label: tagText(flag) };
 
 function feedItems() {
   const items = [];
@@ -113,8 +119,8 @@ function feedItems() {
       push(result.filed_at, stock.name, `filed quarterly results. ${result.reason}`, result.url,
         look ? { tone: look === "up" ? "good" : "bad", label } : null);
     }
-    for (const filing of stock.filings || []) push(filing.at, stock.name, filingTitle(filing), filing.url, filing.flag);
-    for (const item of stock.news || []) push(item.at, stock.name, item.title, item.url, item.flag);
+    for (const filing of (stock.filings || []).filter(matters)) push(filing.at, stock.name, filingTitle(filing), filing.url, goodOrBad(filing.brief || filing.flag));
+    for (const item of stock.news || []) push(item.at, stock.name, item.title, item.url, goodOrBad(item.flag));
   }
   return items.sort((a, b) => b.at - a.at);
 }
@@ -185,21 +191,41 @@ const savePending = () => { store.set("pending", pending); renderPending(); rend
 // A company only on BSE is requested by its six-digit code, because some BSE symbols mean another company on NSE.
 const inList = (id) => site.watchlist.some((stock) => (/^\d{6}$/.test(id) ? stock.bse_code === id : stock.symbol === id));
 
+/** What the company's latest important filing says, how big it is, and whether it is good or bad news. */
+function briefBox(filing) {
+  const { tone: look, verdict, what, facts, why } = filing.brief;
+  return el("section", { class: `brief ${look}` },
+    el("h4", {}, verdict),
+    el("p", {}, what),
+    facts.length ? el("dl", {}, facts.map(([label, value]) => el("div", {}, el("dt", {}, label), el("dd", {}, value)))) : null,
+    el("p", {}, el("b", {}, "Why: "), why),
+    el("small", {}, `${dayFormat.format(new Date(filing.at))}, indicative${filing.brief.from_heading ? ", from the heading only because the filing could not be read" : ""}. `,
+      link(filing.url, "Read the filing")));
+}
+
+function itemList(items) {
+  return el("ul", { class: "items" }, items.map((item) => el("li", {},
+    link(item.url, item.title),
+    el("small", {}, `${dayFormat.format(new Date(item.at))}${item.source ? `, ${item.source}` : ""}`,
+      tagText(item.flag) ? el("span", { class: `tag ${item.flag.tone}` }, tagText(item.flag)) : null))));
+}
+
 function renderCards() {
   const leaving = (symbol) => symbol in pending.remove;
   const cards = site.watchlist.map((stock) => {
     const result = stock.results;
     const [label, look] = VIEWS[result?.view] || VIEWS.NO_VIEW;
-    const items = [
-      ...(stock.news || []).map((item) => ({ ...item, from: item.source })),
-      ...(stock.filings || []).map((item) => ({ ...item, title: filingTitle(item), from: "Exchange filing" })),
-    ].sort((a, b) => new Date(b.at) - new Date(a.at)).slice(0, 5);
+    const main = (stock.filings || []).find((filing) => filing.brief && matters(filing));
+    const others = (stock.filings || []).filter((filing) => filing !== main)
+      .map((filing) => ({ ...filing, title: filingTitle(filing), flag: filing.brief || filing.flag }));
+    const news = stock.news || [];
     return el("article", { class: `stock${leaving(stock.symbol) ? " leaving" : ""}` },
       el("header", {},
         el("div", {}, el("h3", {}, link(stock.url, stock.name)), el("p", {}, `${stock.symbol}, ${stock.exchange}`)),
         isNumber(stock.price)
           ? el("div", { class: "price num" }, rupees(stock.price), el("span", { class: tone(stock.change_pct) }, percent(stock.change_pct)))
           : null),
+      main ? briefBox(main) : el("p", { class: "note" }, "No important filing in the last 30 days."),
       result
         ? el("div", { class: "quarter" },
           el("strong", { class: look }, result.quarter_ended ? `${label}, ${quarterFormat.format(asDate(result.quarter_ended))}` : `${label} ${day(result.filed_at)}`),
@@ -207,12 +233,13 @@ function renderCards() {
           el("p", {}, result.reason, " ", link(result.url, "Open filing")))
         : el("p", { class: "quarter" }, "No quarterly results found yet."),
       stock.next_event ? el("p", {}, el("b", {}, `${day(stock.next_event.on)}: `), stock.next_event.purpose) : null,
-      items.length
-        ? el("ul", { class: "items" }, items.map((item) => el("li", {},
-          link(item.url, item.title),
-          el("small", {}, `${dayFormat.format(new Date(item.at))}, ${item.from}`,
-            item.flag ? el("span", { class: `tag ${item.flag.tone}` }, ` ${item.flag.label}`) : null))))
-        : el("p", { class: "note" }, "No major news or filings lately."),
+      news.length ? itemList(news) : el("p", { class: "note" }, "No press news that matters in the last 2 weeks."),
+      others.length
+        ? el("details", {
+          open: Boolean(expanded.filings[stock.symbol]),
+          ontoggle: (event) => { expanded.filings[stock.symbol] = event.target.open; },
+        }, el("summary", {}, `${plural(others.length, "other filing")} in the last 30 days`), itemList(others))
+        : null,
       el("footer", {}, el("button", {
         type: "button", class: "quiet",
         onclick: () => {
@@ -324,6 +351,13 @@ function renderRules() {
       ["Strong", `revenue up ${rule.strong_revenue_yoy_pct}% and profit up ${rule.strong_profit_yoy_pct}% or more against the same quarter last year.`],
       ["Weak", `a loss, or profit down ${Math.abs(rule.weak_profit_yoy_pct)}% or more.`],
       ["Mixed", "anything in between."],
+    ]),
+    block("Good or bad news", [
+      ["How it is decided", "fixed rules read the company's filing, or the headline for press news. They can be wrong, so open the filing before you act."],
+      ["Order size", "compared with the latest quarter's revenue. Under 10% is small. 50% or more is large."],
+      ["Neutral", "the effect depends on what happens next."],
+      ["Unclear", "the rules cannot tell."],
+      ["Not advice", "a label describes the news for the company. It does not say buy or sell."],
     ]));
   $("problems").textContent = site.problems.length ? `Not refreshed this time: ${site.problems.join("; ")}.` : "";
 }

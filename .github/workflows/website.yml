@@ -5,10 +5,10 @@ name: Website data and watchlist
 
 on:
   schedule:
-    # Backup only. The Cloudflare Worker in relay/ starts this workflow every 30 minutes, 08:30 to 23:00 IST.
+    # Backup only: refresh_timer.yml starts this workflow about every 30 minutes from 08:00 to 23:00 IST.
     # GitHub starts scheduled runs hours late on this repository and drops most of them (2 of 7 a day ran
     # on 29-31 December 2026).
-    - cron: '7,37 3-17 * * *'
+    - cron: '12 3-15/3 * * *'
   workflow_run:
     workflows: ["Automated IPO Discovery & Alert Scheduler"]
     types: [completed]
@@ -107,3 +107,21 @@ jobs:
             jq -r '.comment' <<<"$reply" | gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body-file -
             gh issue close "$number" --repo "$GITHUB_REPOSITORY"
           done
+
+  timer:
+    # Every refresh checks that the next one is coming, so a broken chain mends itself.
+    needs: website
+    if: always() && needs.website.result != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Start the refresh timer if it has stopped
+        run: |
+          active=$(gh run list --workflow refresh_timer.yml --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
+          echo "Timer runs in progress: $active"
+          [ "$active" -gt 0 ] || gh workflow run refresh_timer.yml --ref main

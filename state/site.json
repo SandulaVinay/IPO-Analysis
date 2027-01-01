@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:38:24+00:00",
+  "generated_at": "2027-01-01T12:07:38+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -16138,7 +16138,7 @@
       "name": "Adani Green Energy",
       "news": [
         {
-          "at": "2027-01-01T07:23:03+00:00",
+          "at": "2027-01-01T10:57:50+00:00",
           "flag": {
             "label": "Partnership",
             "tone": "neutral"
@@ -16226,6 +16226,25 @@
       "exchange": "NSE",
       "filings": [
         {
+          "at": "2027-01-01T17:23:46+05:30",
+          "brief": {
+            "facts": [],
+            "from_heading": false,
+            "label": "",
+            "read": true,
+            "rules": 1,
+            "tone": "unclear",
+            "verdict": "Unclear",
+            "weight": 1,
+            "what": "Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Dec 26 & cumulative for the month of Apr 26-Dec 26 (Provisional) - Revised",
+            "why": "The filing does not say enough to tell. Open it to check."
+          },
+          "detail": "Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Dec 26 & cumulative for the month of Apr 26-Dec 26 (Provisional) - Revised",
+          "flag": null,
+          "title": "General Updates",
+          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_01012027172312_Revised_SWMA.pdf"
+        },
+        {
           "at": "2027-01-01T15:18:33+05:30",
           "brief": {
             "facts": [],
@@ -16243,25 +16262,6 @@
           "flag": null,
           "title": "Press Release",
           "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_01012027151807_Press_Release.pdf"
-        },
-        {
-          "at": "2027-01-01T15:08:02+05:30",
-          "brief": {
-            "facts": [],
-            "from_heading": false,
-            "label": "",
-            "read": true,
-            "rules": 1,
-            "tone": "unclear",
-            "verdict": "Unclear",
-            "weight": 1,
-            "what": "Incorporation of CILUP Akshay Urja Limited, subsidiary of Coal India Limited",
-            "why": "The filing does not say enough to tell. Open it to check."
-          },
-          "detail": "Incorporation of CILUP Akshay Urja Limited, subsidiary of Coal India Limited",
-          "flag": null,
-          "title": "General Updates",
-          "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_01012027150747_CILUP_Akshay_Urja_Limited.pdf"
         },
         {
           "at": "2026-12-14T13:03:20+05:30",
@@ -16361,16 +16361,6 @@
       ],
       "name": "Coal India",
       "news": [
-        {
-          "at": "2027-01-01T11:06:15+00:00",
-          "flag": {
-            "label": "Higher output",
-            "tone": "good"
-          },
-          "source": "The Hindu",
-          "title": "Coal India output rises 9% to 82.2 MT in December",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWI0cWRLbDNYckN4dXE0TV9Ha0YxZ29KYUM3YzcyS3Y0dGlIMHhlbE1XUTQ4emRYNy05ci1wamJOWEVjdExZMWdtVURVMUhldi1fTFlCckxDai01TFd4UTVnQ2ZiV2NxRFFJWXdfWU13S3VpNzVpdVpOQkFmeHFpVUpUYlZtYmV4V19vN2I0bzlOeHdac3RNVWNzTnZDU2o3VTR2aEhranZWNzgySUw40gG2AUFVX3lxTFBPU3gwRlJkQXhmakQ5UThTNXQ2Z09OOENNUURqeDMxTlNMUThVUjVocWVha1VzNmVTWWg3SkppYjVDVEl2YTdqUERmYjllSllWOW5jRHMtaUV2bHFMaVNvak11UncwMUl4cUFJekd0S2ljRnhCa2RVMlVaTWpaM2VBMFNyVXhTWWNpZzFRSjZ3cldSblVfcy01UFBVaUY3Vm1pSDc1RWdZNEpGN0QwMTNwU3pZU2Jn?oc=5"
-        },
         {
           "at": "2026-12-20T09:29:00+00:00",
           "flag": {

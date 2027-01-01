@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:02:29+00:00",
+  "generated_at": "2027-01-01T15:31:32+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -15471,11 +15471,7 @@
     }
   ],
   "price_date": "2027-01-01",
-  "problems": [
-    "MCX: filings could not be refreshed",
-    "MCX: results could not be refreshed",
-    "RNITAI: results could not be refreshed"
-  ],
+  "problems": [],
   "rating_record": [
     {
       "above_issue": 12,

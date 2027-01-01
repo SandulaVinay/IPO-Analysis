@@ -1,7 +1,8 @@
 """Build state/site.json, the only data file the public website reads.
 
-Every call here is a fixed rule applied the same way to every company. IPO calls reuse
-src/analysis/ipo_status.py, so the website and the Telegram digest cannot disagree on the rule.
+Every call here is a fixed rule applied the same way to every company. An IPO's `call` is the Telegram digest's
+own rule (src/analysis/ipo_status.py), from the grey market and the bids alone. Its `rating` adds the prospectus
+(src/website/rating.py) and is what the page shows.
 """
 
 import re
@@ -28,6 +29,8 @@ from src.website.briefs import (
     is_official_order,
     pick_news,
 )
+from src.website.ipo_facts import add_ratings, rating_record, update_facts
+from src.website.rating import AVOID_BELOW, GOOD_FROM, NAMES, WEIGHTS
 from src.website.sources import (
     NSE_SITE,
     NseClient,
@@ -576,7 +579,9 @@ def build_site(
     nse_issues: Iterable[Dict[str, Any]] = (),
     problems: Optional[List[str]] = None,
     now: Optional[datetime] = None,
+    ipo_facts: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
+    """Everything the page shows. `ipo_facts` holds what was read from each prospectus, and is brought up to date."""
     now = now or datetime.now(timezone.utc)
     problems, bse, ipos = list(problems or []), bse or BseData(), list(ipos)
     today = now.astimezone(IST).date()
@@ -587,6 +592,15 @@ def build_site(
         ))
     ]
     records.sort(key=lambda item: (item["closes"], item["name"]), reverse=True)
+    if ipo_facts is not None:
+        numbers = {name_key(issue["company_name"]): issue["ipo_no"] for issue in bse.issues.values()}
+        updated = update_facts(
+            records, ipo_facts, client=client, today=today.isoformat(), problems=problems,
+            ipo_numbers={record["symbol"]: numbers[key] for record in records if (key := name_key(record["name"])) in numbers},
+        )
+        ipo_facts.clear()
+        ipo_facts.update(updated)
+    add_ratings(records, ipo_facts or {})
     old = {item.get("symbol"): item for item in previous.get("watchlist", []) if isinstance(item, dict)}
     with ThreadPoolExecutor(max_workers=3) as pool:
         cards = list(pool.map(
@@ -602,8 +616,12 @@ def build_site(
         "price_date": price_date.isoformat() if price_date else None,
         "ipos": records,
         "track_record": track_record(records),
+        "rating_record": rating_record(records),
         "watchlist": cards,
         "rules": {
+            "good_from": GOOD_FROM,
+            "avoid_below": AVOID_BELOW,
+            "weights": [[NAMES[key], weight] for key, weight in WEIGHTS.items()],
             "apply_min_gain_pct": APPLY_MIN_GAIN_PCT,
             "apply_min_subscription_times": APPLY_MIN_SUBSCRIPTION_TIMES,
             "strong_revenue_yoy_pct": STRONG_REVENUE_YOY,

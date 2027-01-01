@@ -3,7 +3,7 @@
 
 const REPO = "SandulaVinay/IPO-Analysis";
 const BASE = document.querySelector('meta[name="data-base"]').content;
-const CALLS = { APPLY: "Apply", AVOID: "Avoid", NEUTRAL: "Neutral", WAIT: "Wait", UNABLE_TO_ASSESS: "No call yet" };
+const CALLS = { APPLY: "Apply", AVOID: "Avoid", NEUTRAL: "Neutral", WAIT: "Wait", NO_RATING: "No rating" };
 const VIEWS = { STRONG: ["Strong quarter", "up"], WEAK: ["Weak quarter", "down"], MIXED: ["Mixed quarter", ""], NO_VIEW: ["Results filed", ""] };
 const $ = (id) => document.getElementById(id);
 
@@ -31,6 +31,7 @@ const asDate = (value) => new Date(/^\d{4}-\d{2}-\d{2}$/.test(value) ? `${value}
 const format = (options) => new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", ...options });
 const dayFormat = format({ day: "numeric", month: "short" });
 const quarterFormat = format({ month: "short", year: "numeric" });
+const monthFormat = format({ month: "short", year: "2-digit" });
 const stampFormat = format({ day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 const day = (value) => (value ? dayFormat.format(asDate(value)) : "–");
 const plural = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;
@@ -51,7 +52,7 @@ async function load(name) {
 
 let site = null;
 let loadedAt = 0;
-const expanded = { feed: false, bars: false, filings: {} };  // kept when newer data arrives
+const expanded = { feed: false, bars: false, ipos: false, filings: {}, factors: {} };  // kept when newer data arrives
 
 // NSE and BSE each count their own bids. BSE also publishes the total of both, for main-board issues.
 function bidsText(ipo) {
@@ -61,33 +62,135 @@ function bidsText(ipo) {
 }
 
 // ---------- top band
+const UNRATED = { score: null, view: "NO_RATING", reason: "The rating is being worked out.", factors: [] };
+const ratingOf = (ipo) => ipo.rating || UNRATED;
+
 function renderTop() {
-  const open = site.ipos.filter((ipo) => ipo.phase === "open").sort((a, b) => a.closes.localeCompare(b.closes));
-  const upcoming = site.ipos.filter((ipo) => ipo.phase === "upcoming").sort((a, b) => a.opens.localeCompare(b.opens));
-  const count = (call) => open.filter((ipo) => ipo.call === call).length;
-  const calls = [["APPLY", "Apply"], ["AVOID", "Avoid"]].filter(([key]) => count(key)).map(([key, word]) => `${count(key)} ${word}`);
+  const open = site.ipos.filter((ipo) => ipo.phase === "open");
+  const upcoming = site.ipos.filter((ipo) => ipo.phase === "upcoming");
+  const count = (view) => open.filter((ipo) => ratingOf(ipo).view === view).length;
+  const calls = ["APPLY", "WAIT", "AVOID"].filter(count).map((view) => `${count(view)} ${CALLS[view]}`);
   $("headline").textContent = open.length
-    ? `${plural(open.length, "IPO")} open now${calls.length ? `: ${calls.join(", ")}` : ", no clear call yet"}`
+    ? `${plural(open.length, "IPO")} open now${calls.length ? `: ${calls.join(", ")}` : ""}`
     : upcoming.length ? `No IPO is open. ${plural(upcoming.length, "IPO")} coming up` : "No IPO is open right now";
   const prices = site.price_date ? ` Share prices are the ${day(site.price_date)} close.` : "";
   $("updated").textContent = `Checked ${stampFormat.format(new Date(site.generated_at))}, India time.${prices}`;
+}
 
-  const fact = (label, value) => el("div", {}, el("dt", {}, label), el("dd", {}, value));
-  $("open").replaceChildren(...[...open, ...upcoming].map((ipo) => el("article", { class: "ipo" },
-    el("span", { class: `call ${ipo.call}` }, CALLS[ipo.call] || "No call yet"),
-    el("h3", {}, link(ipo.url, shortName(ipo.name))),
-    el("p", {}, ipo.reason),
+// ---------- latest IPOs
+const MARKS = { true: ["✓", "Good: "], false: ["✕", "Weak: "], null: ["•", ""] };
+const compact = (value) => `${value < 0 ? "−" : ""}${Math.abs(value).toLocaleString("en-IN", { maximumFractionDigits: Math.abs(value) < 100 ? 1 : 0 })}`;
+const yearName = (item) => (item.months === 12 ? `FY${String(item.year).slice(2)}`
+  : `${item.months} months to ${monthFormat.format(new Date(Date.UTC(item.year, item.month - 1, 15)))}`);
+
+/** Columns for one measure, each with its value. Losses hang below the line. */
+function columnChart(title, years, key) {
+  const shown = years.filter((item) => isNumber(item[key]));
+  if (shown.length < 2) return null;
+  const HEIGHT = 110, LABEL = 20;
+  const values = shown.map((item) => item[key]);
+  const top = Math.max(0, ...values), low = Math.min(0, ...values);
+  const scale = HEIGHT / (top - low || 1);
+  const below = low < 0 ? LABEL : 0;  // room for the values of losses
+  const base = below + -low * scale;
+  const columns = shown.map((item) => {
+    const value = item[key], size = Math.max(2, Math.abs(value) * scale);
+    const bar = el("i", { class: `${value < 0 ? "loss" : ""}${item.months < 12 ? " part" : ""}` });
+    bar.style.cssText = `height:${size}px;bottom:${value < 0 ? base - size : base}px`;
+    const label = el("b", {}, compact(value));
+    label.style.bottom = `${value < 0 ? base - size - LABEL : base + size + 1}px`;
+    return el("div", { title: `${yearName(item)}: ${crore(value)}` }, el("div", { class: "slot" }, bar, label), el("span", {}, yearName(item)));
+  });
+  const plot = el("div", { class: "columns" }, columns);
+  plot.style.setProperty("--base", `${base}px`);
+  plot.style.setProperty("--tall", `${HEIGHT + LABEL + below}px`);
+  return el("figure", { class: "chart" }, el("figcaption", {}, title, el("small", {}, " ₹ crore")), plot);
+}
+
+/** A few labelled bars that compare this company with something. */
+function compareBars({ title, unit, rows }) {
+  const text = (value) => (unit === "crore" ? crore(value) : unit === "%" ? `${compact(value)}%` : `${compact(value)} ${unit}`);
+  const most = Math.max(...rows.map(([, value]) => Math.abs(value))) || 1;
+  return el("figure", { class: "chart" }, el("figcaption", {}, title),
+    el("div", { class: "compare" }, rows.map(([label, value, own]) => {
+      const bar = el("i", { class: value < 0 ? "loss" : own ? "" : "other" });
+      bar.style.width = `${Math.abs(value) / most * 100}%`;
+      return el("div", {}, el("span", {}, label), el("div", {}, bar), el("b", { class: "num" }, text(value)));
+    })));
+}
+
+function financeCharts(ipo) {
+  const years = ipo.years || [];
+  const charts = [["Revenue", "revenue_cr"], ["Profit", "profit_cr"], ["Cash from the business", "cash_cr"]]
+    .map(([title, key]) => columnChart(title, years, key)).filter(Boolean);
+  if (!charts.length) return null;
+  const last = years.filter((item) => item.months === 12).pop();
+  return [el("div", { class: "charts" }, charts), el("p", { class: "note" }, `FY${String(last.year).slice(2)} is the year to March ${last.year}.`)];
+}
+
+function factorRow(ipo, factor) {
+  const key = `${ipo.symbol} ${factor.key}`;
+  const scored = isNumber(factor.score);
+  const fill = el("i", { class: factor.score >= 7 ? "high" : factor.score <= 4 ? "low" : "" });
+  fill.style.width = `${(factor.score || 0) * 10}%`;
+  return el("details", {
+    class: "factor", open: Boolean(expanded.factors[key]),
+    ontoggle: (event) => { expanded.factors[key] = event.target.open; },
+  },
+  el("summary", {},
+    el("span", { class: "factor-name" }, factor.name),
+    el("span", { class: "meter", "aria-hidden": "true" }, scored ? fill : null),
+    el("span", { class: "factor-score num" }, scored ? `${factor.score}/10` : "No score"),
+    el("span", { class: "factor-reason" }, factor.reason)),
+  el("div", { class: "factor-body" },
+    factor.key === "finance" ? financeCharts(ipo) : null,
+    factor.bars ? compareBars(factor.bars) : null,
+    factor.points.length ? el("ul", { class: "points" }, factor.points.map((point) => {
+      const [mark, word] = MARKS[point.good] || MARKS.null;
+      return el("li", { class: point.good === true ? "good" : point.good === false ? "bad" : "" },
+        el("span", word ? { role: "img", "aria-label": word } : { "aria-hidden": "true" }, mark), el("div", {}, point.text));
+    })) : null,
+    factor.page && ipo.prospectus
+      ? el("p", { class: "note" }, "From ", link(ipo.prospectus, "the prospectus"), `, PDF page ${factor.page}.`) : null));
+}
+
+function ipoStatus(ipo) {
+  const when = { open: `Open until ${day(ipo.closes)}`, upcoming: `Opens ${day(ipo.opens)}`, closed: `Closed ${day(ipo.closes)}, not listed yet` }[ipo.phase]
+    || `Listed ${day(ipo.listed_on)}`;
+  return `${when}. ${ipo.kind}, ${ipo.exchange}`;
+}
+
+function ipoCard(ipo) {
+  const rating = ratingOf(ipo);
+  const fact = (label, value, look) => el("div", {}, el("dt", {}, label), el("dd", { class: look || null }, value));
+  const band = isNumber(ipo.price_low) && ipo.price_low !== ipo.price_high ? `${rupees(ipo.price_low, 0)}–${ipo.price_high.toLocaleString("en-IN")}` : rupees(ipo.price_high, 0);
+  return el("article", { class: "ipo" },
+    el("header", {},
+      el("div", {}, el("h3", {}, link(ipo.url, shortName(ipo.name))), el("p", {}, ipoStatus(ipo))),
+      el("div", { class: "score" }, isNumber(rating.score) ? [el("b", {}, rating.score.toFixed(1)), el("span", {}, "out of 10"), el("span", {}, "Indicative")] : el("span", {}, "Not rated"))),
+    el("div", { class: "verdict" }, el("span", { class: `call ${rating.view}` }, CALLS[rating.view]), el("p", {}, rating.reason)),
+    rating.summary ? el("p", {}, rating.summary) : null,
+    ipo.about ? el("p", { class: "about" }, `In its own words: “${ipo.about}.”`) : null,
     el("dl", { class: "facts" },
-      ipo.phase === "open" ? fact("Closes", day(ipo.closes)) : fact("Opens", day(ipo.opens)),
-      fact("Price band", `${rupees(ipo.price_low, 0)}–${isNumber(ipo.price_high) ? ipo.price_high.toLocaleString("en-IN") : ""}`),
-      fact("Expected gain", isNumber(ipo.expected_gain_pct) ? percent(ipo.expected_gain_pct) : "Not known"),
-      fact("Bids", bidsText(ipo)),
+      fact("Price band", band),
       fact("Issue size", crore(ipo.size_cr)),
-      fact("Type", ipo.kind === "SME" ? `SME, ${ipo.exchange}` : ipo.kind)),
-  )));
-  if (!open.length && !upcoming.length) {
-    $("open").replaceChildren(el("p", { class: "empty" }, "NSE and BSE list no open or upcoming IPOs. Recent ones are further down."));
-  }
+      fact("Bids", bidsText(ipo)),
+      isNumber(ipo.vs_issue_pct)
+        ? fact("Price now", `${rupees(ipo.price_now)}, ${percent(ipo.vs_issue_pct)}`, tone(ipo.vs_issue_pct))
+        : fact("Expected listing gain", isNumber(ipo.expected_gain_pct) ? percent(ipo.expected_gain_pct) : "Not known")),
+    rating.factors.length ? el("div", { class: "factors" }, rating.factors.map((factor) => factorRow(ipo, factor))) : null);
+}
+
+function renderIpos(all = expanded.ipos) {
+  const order = { open: 0, upcoming: 1, closed: 2, listed: 3 };
+  const date = (ipo) => (ipo.phase === "listed" ? ipo.listed_on || ipo.closes : ipo.phase === "upcoming" ? ipo.opens : ipo.closes);
+  const sorted = [...site.ipos].sort((a, b) => order[a.phase] - order[b.phase]
+    || (a.phase === "open" || a.phase === "upcoming" ? date(a).localeCompare(date(b)) : date(b).localeCompare(date(a))));
+  const waiting = sorted.filter((ipo) => ipo.phase !== "listed").length;
+  const shown = all ? sorted : sorted.slice(0, Math.max(6, waiting));
+  $("ipo-cards").replaceChildren(...(shown.length ? shown.map(ipoCard) : [el("p", {}, "No IPO in the last 60 days.")]));
+  $("ipos-more").hidden = all || sorted.length <= shown.length;
+  $("ipos-more").textContent = `Show all ${sorted.length} from the last 60 days`;
 }
 
 // ---------- what's new
@@ -106,8 +209,9 @@ function feedItems() {
   const push = (at, who, text, url, flag) => at && items.push({ at: asDate(at), who, text, url, flag });
   for (const ipo of site.ipos) {
     if (ipo.phase === "open") {
-      push(ipo.opens, shortName(ipo.name), `IPO is open until ${day(ipo.closes)}. ${CALLS[ipo.call]}.`, ipo.url,
-        ipo.call === "APPLY" ? { tone: "good", label: "Apply" } : ipo.call === "AVOID" ? { tone: "bad", label: "Avoid" } : null);
+      const { view, score } = ratingOf(ipo);
+      push(ipo.opens, shortName(ipo.name), `IPO is open until ${day(ipo.closes)}.${isNumber(score) ? ` Rated ${score} out of 10.` : ""}`, ipo.url,
+        view === "APPLY" ? { tone: "good", label: "Apply" } : view === "AVOID" ? { tone: "bad", label: "Avoid" } : null);
     } else if (ipo.phase === "listed" && ipo.listed_on) {
       push(ipo.listed_on, shortName(ipo.name), `listed. Now ${rupees(ipo.price_now)}, ${percent(ipo.vs_issue_pct)} against the issue price.`, ipo.url);
     }
@@ -164,30 +268,50 @@ function renderBars(all = expanded.bars) {
     fill.style.cssText = `left:${value < 0 ? zero - width : zero}%;width:${width}%;background:var(--${value < 0 ? "down" : "up"}-bar)`;
     const track = el("div", { class: "track", "aria-hidden": "true" }, fill);
     track.style.setProperty("--zero", `${zero}%`);
-    return el("div", { class: "bar", title: ipo.reason },
+    const { view, score, reason } = ratingOf(ipo);
+    return el("div", { class: "bar", title: reason },
       el("div", { class: "name" }, link(ipo.url, shortName(ipo.name)),
         el("small", {}, `${rupees(ipo.price_now)} now, issued at ${rupees(ipo.price_high)}`)),
       track,
       el("div", { class: `pct num ${tone(value)}` }, percent(value)),
-      el("span", { class: `call ${ipo.call}` }, ipo.call === "UNABLE_TO_ASSESS" ? "No call" : CALLS[ipo.call]));
+      el("span", { class: `call ${view}` }, isNumber(score) ? `${score.toFixed(1)} ${CALLS[view]}` : CALLS[view]));
   }));
   $("bars-more").hidden = all || listed.length <= shown.length;
   $("bars-more").textContent = `Show all ${listed.length}`;
 
-  const lines = [["APPLY", "Apply"], ["NEUTRAL", "Neutral"], ["AVOID", "Avoid"]]
-    .filter(([key]) => site.track_record[key])
-    .map(([key, word]) => {
-      const row = site.track_record[key];
-      return `${word}: ${row.above_issue} of ${row.count} are above issue price, ${percent(row.average_pct)} on average.`;
-    });
+  const lines = (site.rating_record || []).map((row) => `Rated ${row.band}: ${row.above_issue} of ${row.count} are above the issue price, ${percent(row.average_pct)} on average.`);
+  const [best, ...others] = site.rating_record || [];
+  const bestIsBehind = best && others.some((row) => row.average_pct > best.average_pct);
   $("track").textContent = listed.length
-    ? `The word on the right is the call when bidding closed. ${lines.join(" ")}`
+    ? `The rating and suggestion are on the right. ${lines.join(" ")} A rating describes the company, not the share price.${bestIsBehind ? " So far a high rating has not meant a higher price after listing." : ""}`
     : "No recent IPO has listed yet.";
 }
 
 // ---------- watchlist
+/** When something worth reading last happened: an important filing, results or a news story. */
+function lastUpdate(stock) {
+  const times = [...(stock.filings || []).filter(matters), ...(stock.news || [])].map((item) => item.at);
+  return [...times, stock.results?.filed_at].filter(Boolean).map((at) => +asDate(at)).reduce((a, b) => Math.max(a, b), 0);
+}
+
+function toggleRemove(stock) {
+  if (stock.symbol in pending.remove) delete pending.remove[stock.symbol]; else pending.remove[stock.symbol] = stock.name;
+  pending.sentAt = null;
+  savePending();
+}
+
+/** The Remove button opens this: every stock on the list, A to Z. Press one to remove it, press again to keep it. */
+function renderChips() {
+  $("chips").replaceChildren(...[...site.watchlist].sort((a, b) => a.symbol.localeCompare(b.symbol)).map((stock) => {
+    const leaving = stock.symbol in pending.remove;
+    return el("li", {}, el("button", {
+      type: "button", class: leaving ? "leaving" : null, "aria-pressed": String(leaving), title: stock.name, onclick: () => toggleRemove(stock),
+    }, `${leaving ? "↺" : "✕"} ${stock.symbol}`));
+  }));
+}
+
 const pending = store.get("pending", { add: {}, remove: {}, sentAt: null });
-const savePending = () => { store.set("pending", pending); renderPending(); renderCards(); };
+const savePending = () => { store.set("pending", pending); renderPending(); renderChips(); renderCards(); };
 // A company only on BSE is requested by its six-digit code, because some BSE symbols mean another company on NSE.
 const inList = (id) => site.watchlist.some((stock) => (/^\d{6}$/.test(id) ? stock.bse_code === id : stock.symbol === id));
 
@@ -212,7 +336,8 @@ function itemList(items) {
 
 function renderCards() {
   const leaving = (symbol) => symbol in pending.remove;
-  const cards = site.watchlist.map((stock) => {
+  const newest = [...site.watchlist].sort((a, b) => lastUpdate(b) - lastUpdate(a));
+  const cards = newest.map((stock) => {
     const result = stock.results;
     const [label, look] = VIEWS[result?.view] || VIEWS.NO_VIEW;
     const main = (stock.filings || []).find((filing) => filing.brief && matters(filing));
@@ -221,7 +346,7 @@ function renderCards() {
     const news = stock.news || [];
     return el("article", { class: `stock${leaving(stock.symbol) ? " leaving" : ""}` },
       el("header", {},
-        el("div", {}, el("h3", {}, link(stock.url, stock.name)), el("p", {}, `${stock.symbol}, ${stock.exchange}`)),
+        el("div", {}, el("h3", {}, link(stock.url, stock.name)), el("p", {}, `${stock.symbol}, ${stock.exchange}${lastUpdate(stock) ? `. Updated ${dayFormat.format(lastUpdate(stock))}` : ""}`)),
         isNumber(stock.price)
           ? el("div", { class: "price num" }, rupees(stock.price), el("span", { class: tone(stock.change_pct) }, percent(stock.change_pct)))
           : null),
@@ -241,13 +366,8 @@ function renderCards() {
         }, el("summary", {}, `${plural(others.length, "other filing")} in the last 30 days`), itemList(others))
         : null,
       el("footer", {}, el("button", {
-        type: "button", class: "quiet",
-        onclick: () => {
-          if (leaving(stock.symbol)) delete pending.remove[stock.symbol]; else pending.remove[stock.symbol] = stock.name;
-          pending.sentAt = null;
-          savePending();
-        },
-      }, leaving(stock.symbol) ? `Keep ${stock.symbol}` : `Remove ${stock.symbol}`)));
+        type: "button", class: "quiet", onclick: () => toggleRemove(stock),
+      }, leaving(stock.symbol) ? `Keep ${stock.symbol}` : `✕ Remove ${stock.symbol}`)));
   });
   $("cards").replaceChildren(...(cards.length ? cards : [el("p", {}, "Your watchlist is empty. Search above to add a company.")]));
 }
@@ -305,7 +425,7 @@ function showMatches(query) {
   }
   list.replaceChildren(...matches.map(([symbol, name, code], index) => el("li", {
     role: "option", "aria-selected": String(index === active), onmousedown: (event) => { event.preventDefault(); choose(index); },
-  }, name, el("span", {}, inList(code || symbol) ? "On your list" : code ? `${symbol}, BSE` : symbol))));
+  }, name, el("span", {}, code ? `${symbol}, BSE` : symbol), el("b", {}, inList(code || symbol) ? "On your list" : "+ Add"))));
 }
 
 function choose(index) {
@@ -322,6 +442,13 @@ function choose(index) {
 }
 
 $("search").addEventListener("input", search);
+$("remove-button").addEventListener("click", () => {
+  const show = $("chips").hidden;
+  $("chips").hidden = !show;
+  $("remove-button").setAttribute("aria-expanded", String(show));
+});
+$("add-button").addEventListener("mousedown", (event) => event.preventDefault());  // keeps the matches open
+$("add-button").addEventListener("click", () => { if (matches.length) choose(active); else $("search").focus(); });
 $("search").addEventListener("blur", () => showMatches(""));
 $("search").addEventListener("keydown", (event) => {
   if (event.key === "Escape") showMatches("");
@@ -334,6 +461,7 @@ $("search").addEventListener("keydown", (event) => {
   }
 });
 $("feed-more").addEventListener("click", () => { expanded.feed = true; renderFeed(); });
+$("ipos-more").addEventListener("click", () => { expanded.ipos = true; renderIpos(); });
 $("bars-more").addEventListener("click", () => { expanded.bars = true; renderBars(); });
 
 // ---------- rules
@@ -341,11 +469,17 @@ function renderRules() {
   const rule = site.rules;
   const block = (title, lines) => el("div", {}, el("h3", {}, title), el("ul", {}, lines.map(([word, text]) => el("li", {}, el("b", {}, `${word}: `), text))));
   $("rules-text").replaceChildren(
-    block("IPO calls", [
-      ["Apply", `expected listing gain of ${rule.apply_min_gain_pct}% or more, and bids for at least ${rule.apply_min_subscription_times}x the shares on NSE (or on BSE, if it lists only there).`],
-      ["Avoid", "the grey market prices it below the issue price."],
-      ["Neutral", "anything in between."],
-      ["No call yet", "no usable grey-market price."],
+    block("IPO suggestion", [
+      ["Apply", `rated ${rule.good_from} or more, and the grey market points to a gain of ${rule.apply_min_gain_pct}% or more, and bids reach ${rule.apply_min_subscription_times}x. All three are needed.`],
+      ["Wait", "rated well, but bidding has not shown yet if a listing gain is likely. Look again on the last day."],
+      ["Neutral", "only some of these are true."],
+      ["Avoid", `rated under ${rule.avoid_below}, or the grey market points to a loss.`],
+      ["No rating", "the prospectus figures could not be read safely. Nothing is guessed."],
+    ]),
+    block("IPO rating out of 10", [
+      ["Weights", `${(rule.weights || []).map(([name, weight]) => `${name} ${weight}%`).join(", ")}. A line without data is left out.`],
+      ["Older IPOs", "rated now, from the same prospectus and the final bids. The rating was not shown while they were open."],
+      ["Telegram", "still uses its own simpler rule: grey-market gain and bids only. So the two can differ."],
     ]),
     block("Quarterly results", [
       ["Strong", `revenue up ${rule.strong_revenue_yoy_pct}% and profit up ${rule.strong_profit_yoy_pct}% or more against the same quarter last year.`],
@@ -368,9 +502,11 @@ async function refresh() {
   if (site?.generated_at === latest.generated_at) return;
   site = latest;
   renderTop();
+  renderIpos();
   renderFeed();
   renderBars();
   renderPending();
+  renderChips();
   renderCards();
   renderRules();
 }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>IPO and stock watch</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Open and recent Indian IPOs with a rule-based call and its reason, plus results, filings and news for a stock watchlist.">
+<meta name="description" content="Recent Indian IPOs rated out of 10 with the reason for every point, plus results, filings and news for a stock watchlist.">
 <meta name="data-base" content="https://raw.githubusercontent.com/SandulaVinay/IPO-Analysis/state/state/">
 <meta name="theme-color" content="#4fb3e8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310223a'/%3E%3Cpath d='M7 22l6-7 5 4 7-10' fill='none' stroke='%23ff7a1a' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -16,43 +16,54 @@
 <body>
 <header class="band top">
   <nav aria-label="Sections">
-    <a href="#open">Open IPOs</a><a href="#new">What’s new</a><a href="#recent">Recent IPOs</a><a href="#watchlist">Watchlist</a>
+    <a href="#ipos">Latest IPOs</a><a href="#watchlist">Watchlist</a><a href="#new">What’s new</a><a href="#recent">After listing</a><a href="#rules">How it works</a>
   </nav>
   <h1 id="headline">Loading the latest data…</h1>
   <p id="updated" class="updated"></p>
-  <section id="open" aria-label="Open and upcoming IPOs"></section>
 </header>
 
 <main>
-  <section class="band" id="new">
+  <section class="band tint" id="ipos">
+    <h2>Latest IPOs, rated out of 10</h2>
+    <p class="lead">Each score comes from the company’s own prospectus by fixed rules. Press Finance, Price or any other line to see the figures behind its points. Indicative, not advice.</p>
+    <div id="ipo-cards" class="ipo-cards"></div>
+    <button type="button" id="ipos-more" class="quiet" hidden>Show all</button>
+  </section>
+
+  <section class="band" id="watchlist">
+    <h2>Your watchlist</h2>
+    <p class="lead">The company with the newest update comes first. These companies also trigger your Telegram results alerts.</p>
+    <div class="add">
+      <label for="search">Add or remove a stock</label>
+      <div class="add-row">
+        <input id="search" type="search" placeholder="Name, symbol or BSE code" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="matches">
+        <button type="button" id="add-button">+ Add</button>
+        <button type="button" id="remove-button" class="quiet" aria-expanded="false" aria-controls="chips">− Remove</button>
+      </div>
+      <ul id="matches" role="listbox" hidden></ul>
+    </div>
+    <ul id="chips" class="chips" aria-label="Press a stock to remove it" hidden></ul>
+    <div id="pending" class="pending" role="status" hidden></div>
+    <div id="cards" class="cards"></div>
+  </section>
+
+  <section class="band tint" id="new">
     <h2 id="new-title">What’s new</h2>
     <ul id="feed" class="feed"></ul>
     <button type="button" id="feed-more" class="quiet" hidden>Show all</button>
   </section>
 
-  <section class="band tint" id="recent">
-    <h2>Recent IPOs: price now against issue price</h2>
+  <section class="band" id="recent">
+    <h2>After listing: price now against issue price</h2>
     <p id="track" class="lead"></p>
     <div id="bars"></div>
     <button type="button" id="bars-more" class="quiet" hidden>Show all</button>
   </section>
 
-  <section class="band" id="watchlist">
-    <h2>Your watchlist</h2>
-    <p class="lead">The latest important filing for each company, and whether it is good or bad news for it. Then results and the few news stories that matter. They are also the companies that trigger your Telegram results alerts.</p>
-    <div class="add">
-      <label for="search">Add a company</label>
-      <input id="search" type="search" placeholder="Search by name, symbol or BSE code" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="matches">
-      <ul id="matches" role="listbox" hidden></ul>
-    </div>
-    <div id="pending" class="pending" role="status" hidden></div>
-    <div id="cards" class="cards"></div>
-  </section>
-
   <section class="band tint" id="rules">
     <h2>How the calls are made</h2>
     <div id="rules-text" class="rules"></div>
-    <p class="note">These are fixed rules applied the same way to every company. They are indicative, not checked against audited financials, and not personal financial advice. Grey-market prices are unofficial and can be wrong. Read the prospectus and decide for yourself, or ask a SEBI-registered adviser.</p>
+    <p class="note">These are fixed rules applied the same way to every company. A program reads the figures from the prospectus and no person has checked them, so they are indicative and can be wrong. This is not personal financial advice. Grey-market prices are unofficial. Read the prospectus and decide for yourself, or ask a SEBI-registered adviser.</p>
     <p class="note" id="problems"></p>
   </section>
 </main>

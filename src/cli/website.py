@@ -66,7 +66,9 @@ async def build() -> None:
         )
         if price_date and bse.price_date and bse.price_date != price_date:
             problems.append(f"BSE prices are the {bse.price_date:%d %b} close")
+        kept = store._read("ipo_facts.json", {"schema_version": 1, "ipos": {}}).get("ipos", {})
         site = build_site(
+            ipo_facts=kept,
             ipos=ipos,
             watchlist=store.load_watchlist(),
             client=client,
@@ -80,10 +82,12 @@ async def build() -> None:
             problems=problems,
         )
     store._write("site.json", site)
+    store._write("ipo_facts.json", {"schema_version": 1, "ipos": kept})
     if companies:
         previous = store._read("symbols.json", {"schema_version": 1, "companies": []}).get("companies", [])
         store._write("symbols.json", {"schema_version": 1, "companies": symbol_list(companies, bse_by_isin, previous)})
-    print(f"Website data: {len(site['ipos'])} IPOs, {len(site['watchlist'])} companies, {len(site['problems'])} problems.")
+    rated = sum(1 for ipo in site["ipos"] if ipo["rating"]["score"] is not None)
+    print(f"Website data: {len(site['ipos'])} IPOs ({rated} rated), {len(site['watchlist'])} companies, {len(site['problems'])} problems.")
 
 
 def watchlist(requests_path: str, replies_path: str) -> None:

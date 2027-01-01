@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:09:12+00:00",
+  "generated_at": "2027-01-01T11:38:24+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -1175,7 +1175,7 @@
       "phase": "listed",
       "price_high": 142.0,
       "price_low": 134.0,
-      "price_now": 149.73,
+      "price_now": 152.64,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SUPREET.zip",
       "rating": {
         "factors": [
@@ -1407,7 +1407,7 @@
       "subscription_on": "NSE",
       "symbol": "SUPREET",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=SUPREET",
-      "vs_issue_pct": 5.4,
+      "vs_issue_pct": 7.5,
       "years": [
         {
           "cash_cr": 8.64,
@@ -1454,7 +1454,7 @@
       "phase": "listed",
       "price_high": 98.0,
       "price_low": 93.0,
-      "price_now": 94.99,
+      "price_now": 94.19,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SDE.zip",
       "rating": {
         "factors": [
@@ -1682,7 +1682,7 @@
       "subscription_on": "NSE",
       "symbol": "SDE",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=SDE",
-      "vs_issue_pct": -3.1,
+      "vs_issue_pct": -3.9,
       "years": [
         {
           "cash_cr": -10.59,
@@ -2011,7 +2011,7 @@
       "phase": "listed",
       "price_high": 136.0,
       "price_low": 129.0,
-      "price_now": 127.41,
+      "price_now": 125.74,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_KBUILD.zip",
       "rating": {
         "factors": [
@@ -2237,7 +2237,7 @@
       "subscription_on": "NSE",
       "symbol": "KBUILD",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=KBUILD",
-      "vs_issue_pct": -6.3,
+      "vs_issue_pct": -7.5,
       "years": [
         {
           "cash_cr": -9.73,
@@ -2562,7 +2562,7 @@
       "phase": "listed",
       "price_high": 108.0,
       "price_low": 102.0,
-      "price_now": 77.2,
+      "price_now": 73.35,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ECOFUEL.zip",
       "rating": {
         "factors": [
@@ -2771,7 +2771,7 @@
       "subscription_on": "NSE",
       "symbol": "ECOFUEL",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=ECOFUEL",
-      "vs_issue_pct": -28.5,
+      "vs_issue_pct": -32.1,
       "years": [
         {
           "cash_cr": null,
@@ -2818,7 +2818,7 @@
       "phase": "listed",
       "price_high": 145.0,
       "price_low": 144.0,
-      "price_now": 145.8,
+      "price_now": 144.08,
       "prospectus": null,
       "rating": {
         "factors": [
@@ -2910,7 +2910,7 @@
       "subscription_on": "NSE",
       "symbol": "NDRINVIT",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=NDRINVIT",
-      "vs_issue_pct": 0.6,
+      "vs_issue_pct": -0.6,
       "years": []
     },
     {
@@ -3193,7 +3193,7 @@
       "phase": "listed",
       "price_high": 539.0,
       "price_low": 512.0,
-      "price_now": 821.95,
+      "price_now": 865.95,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ANJALILAB.zip",
       "rating": {
         "factors": [
@@ -3438,7 +3438,7 @@
       "subscription_on": "NSE",
       "symbol": "ANJALILAB",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=ANJALILAB",
-      "vs_issue_pct": 52.5,
+      "vs_issue_pct": 60.7,
       "years": [
         {
           "cash_cr": 108.15,
@@ -3485,7 +3485,7 @@
       "phase": "listed",
       "price_high": 153.0,
       "price_low": 145.0,
-      "price_now": 190.45,
+      "price_now": 220.0,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_UJINPHARMA.zip",
       "rating": {
         "factors": [
@@ -3722,7 +3722,7 @@
       "subscription_on": "NSE",
       "symbol": "UJINPHARMA",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=UJINPHARMA",
-      "vs_issue_pct": 24.5,
+      "vs_issue_pct": 43.8,
       "years": [
         {
           "cash_cr": -42.89,
@@ -3769,7 +3769,7 @@
       "phase": "listed",
       "price_high": 268.0,
       "price_low": 255.0,
-      "price_now": 234.95,
+      "price_now": 243.79,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_HOTELPOLO.zip",
       "rating": {
         "factors": [
@@ -4001,7 +4001,7 @@
       "subscription_on": "NSE",
       "symbol": "HOTELPOLO",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=HOTELPOLO",
-      "vs_issue_pct": -12.3,
+      "vs_issue_pct": -9.0,
       "years": [
         {
           "cash_cr": 30.73,
@@ -4048,7 +4048,7 @@
       "phase": "listed",
       "price_high": 120.0,
       "price_low": 114.0,
-      "price_now": 89.3,
+      "price_now": 84.85,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_HARITIND.zip",
       "rating": {
         "factors": [
@@ -4288,7 +4288,7 @@
       "subscription_on": "NSE",
       "symbol": "HARITIND",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=HARITIND",
-      "vs_issue_pct": -25.6,
+      "vs_issue_pct": -29.3,
       "years": [
         {
           "cash_cr": 8.27,
@@ -4335,7 +4335,7 @@
       "phase": "listed",
       "price_high": 425.0,
       "price_low": 404.0,
-      "price_now": 511.25,
+      "price_now": 517.55,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_CARLINDIA.zip",
       "rating": {
         "factors": [
@@ -4580,7 +4580,7 @@
       "subscription_on": "NSE",
       "symbol": "CARLINDIA",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=CARLINDIA",
-      "vs_issue_pct": 20.3,
+      "vs_issue_pct": 21.8,
       "years": [
         {
           "cash_cr": 167.05,
@@ -4627,7 +4627,7 @@
       "phase": "listed",
       "price_high": 819.0,
       "price_low": 774.0,
-      "price_now": 856.95,
+      "price_now": 872.85,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_APPLCONTNR.zip",
       "rating": {
         "factors": [
@@ -4864,7 +4864,7 @@
       "subscription_on": "NSE",
       "symbol": "APPLCONTNR",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=APPLCONTNR",
-      "vs_issue_pct": 4.6,
+      "vs_issue_pct": 6.6,
       "years": [
         {
           "cash_cr": 26.73,
@@ -4911,7 +4911,7 @@
       "phase": "listed",
       "price_high": 110.0,
       "price_low": 104.0,
-      "price_now": 106.93,
+      "price_now": 108.13,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SVATANTRA.zip",
       "rating": {
         "factors": [
@@ -5144,7 +5144,7 @@
       "subscription_on": "NSE",
       "symbol": "SVATANTRA",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=SVATANTRA",
-      "vs_issue_pct": -2.8,
+      "vs_issue_pct": -1.7,
       "years": [
         {
           "cash_cr": null,
@@ -5191,7 +5191,7 @@
       "phase": "listed",
       "price_high": 72.0,
       "price_low": 68.0,
-      "price_now": 67.01,
+      "price_now": 67.18,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.zip",
       "rating": {
         "factors": [
@@ -5436,7 +5436,7 @@
       "subscription_on": "NSE",
       "symbol": "SILLVERTON",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=SILLVERTON",
-      "vs_issue_pct": -6.9,
+      "vs_issue_pct": -6.7,
       "years": [
         {
           "cash_cr": -24.06,
@@ -5989,7 +5989,7 @@
       "phase": "listed",
       "price_high": 194.0,
       "price_low": 184.0,
-      "price_now": 125.8,
+      "price_now": 119.55,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
       "rating": {
         "factors": [
@@ -6221,7 +6221,7 @@
       "subscription_on": "NSE",
       "symbol": "DASRA",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=DASRA",
-      "vs_issue_pct": -35.2,
+      "vs_issue_pct": -38.4,
       "years": [
         {
           "cash_cr": null,
@@ -6268,7 +6268,7 @@
       "phase": "listed",
       "price_high": 118.0,
       "price_low": 112.0,
-      "price_now": 111.6,
+      "price_now": 117.15,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ADD.zip",
       "rating": {
         "factors": [
@@ -6487,7 +6487,7 @@
       "subscription_on": "NSE",
       "symbol": "ADD",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=ADD",
-      "vs_issue_pct": -5.4,
+      "vs_issue_pct": -0.7,
       "years": [
         {
           "cash_cr": -9.23,
@@ -6534,7 +6534,7 @@
       "phase": "listed",
       "price_high": 13.0,
       "price_low": 12.0,
-      "price_now": 16.91,
+      "price_now": 16.9,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_PRISMOYO.zip",
       "rating": {
         "factors": [
@@ -6733,7 +6733,7 @@
       "subscription_on": "NSE",
       "symbol": "PRISMOYO",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=PRISMOYO",
-      "vs_issue_pct": 30.1,
+      "vs_issue_pct": 30.0,
       "years": [
         {
           "cash_cr": 598.23,
@@ -7050,7 +7050,7 @@
       "phase": "listed",
       "price_high": 127.0,
       "price_low": 120.0,
-      "price_now": 172.9,
+      "price_now": 173.52,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ATOMBERG.zip",
       "rating": {
         "factors": [
@@ -7218,7 +7218,7 @@
       "subscription_on": "NSE",
       "symbol": "ATOMBERG",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=ATOMBERG",
-      "vs_issue_pct": 36.1,
+      "vs_issue_pct": 36.6,
       "years": [
         {
           "cash_cr": -78.2,
@@ -7265,7 +7265,7 @@
       "phase": "listed",
       "price_high": 179.0,
       "price_low": 170.0,
-      "price_now": 220.86,
+      "price_now": 221.48,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_FIBE.zip",
       "rating": {
         "factors": [
@@ -7502,7 +7502,7 @@
       "subscription_on": "NSE",
       "symbol": "FIBE",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=FIBE",
-      "vs_issue_pct": 23.4,
+      "vs_issue_pct": 23.7,
       "years": [
         {
           "cash_cr": -946.68,
@@ -7549,7 +7549,7 @@
       "phase": "listed",
       "price_high": 422.0,
       "price_low": 400.0,
-      "price_now": 550.8,
+      "price_now": 561.5,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_LALBABA.zip",
       "rating": {
         "factors": [
@@ -7745,7 +7745,7 @@
       "subscription_on": "NSE",
       "symbol": "LALBABA",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=LALBABA",
-      "vs_issue_pct": 30.5,
+      "vs_issue_pct": 33.1,
       "years": [
         {
           "cash_cr": 6.21,
@@ -7792,7 +7792,7 @@
       "phase": "listed",
       "price_high": 351.0,
       "price_low": 333.0,
-      "price_now": 295.85,
+      "price_now": 295.15,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_VERITASFIN.zip",
       "rating": {
         "factors": [
@@ -8021,7 +8021,7 @@
       "subscription_on": "NSE",
       "symbol": "VERITASFIN",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=VERITASFIN",
-      "vs_issue_pct": -15.7,
+      "vs_issue_pct": -15.9,
       "years": [
         {
           "cash_cr": -1938.84,
@@ -8331,7 +8331,7 @@
       "phase": "listed",
       "price_high": 130.0,
       "price_low": 123.0,
-      "price_now": 148.37,
+      "price_now": 146.94,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_INCRDFIN.zip",
       "rating": {
         "factors": [
@@ -8488,7 +8488,7 @@
       "subscription_on": "NSE",
       "symbol": "INCRDFIN",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=INCRDFIN",
-      "vs_issue_pct": 14.1,
+      "vs_issue_pct": 13.0,
       "years": []
     },
     {
@@ -8505,7 +8505,7 @@
       "phase": "listed",
       "price_high": 106.0,
       "price_low": 101.0,
-      "price_now": 102.0,
+      "price_now": 101.95,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ACOL.zip",
       "rating": {
         "factors": [
@@ -8998,7 +8998,7 @@
       "phase": "listed",
       "price_high": 222.0,
       "price_low": 211.0,
-      "price_now": 267.16,
+      "price_now": 260.7,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip",
       "rating": {
         "factors": [
@@ -9239,7 +9239,7 @@
       "subscription_on": "NSE",
       "symbol": "MILEGEARS",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=MILEGEARS",
-      "vs_issue_pct": 20.3,
+      "vs_issue_pct": 17.4,
       "years": [
         {
           "cash_cr": 79.98,
@@ -9286,7 +9286,7 @@
       "phase": "listed",
       "price_high": 240.0,
       "price_low": 225.0,
-      "price_now": 232.87,
+      "price_now": 241.18,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MEHTAHITEC.zip",
       "rating": {
         "factors": [
@@ -9514,7 +9514,7 @@
       "subscription_on": "NSE",
       "symbol": "MEHTAHITEC",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=MEHTAHITEC",
-      "vs_issue_pct": -3.0,
+      "vs_issue_pct": 0.5,
       "years": [
         {
           "cash_cr": 10.36,
@@ -9561,7 +9561,7 @@
       "phase": "listed",
       "price_high": 81.0,
       "price_low": 81.0,
-      "price_now": 39.5,
+      "price_now": 35.55,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/PROSPECTUS_YOGIRAJ.zip",
       "rating": {
         "factors": [
@@ -9790,7 +9790,7 @@
       "subscription_on": "NSE",
       "symbol": "YOGIRAJ",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=YOGIRAJ",
-      "vs_issue_pct": -51.2,
+      "vs_issue_pct": -56.1,
       "years": [
         {
           "cash_cr": -8.9,
@@ -9837,7 +9837,7 @@
       "phase": "listed",
       "price_high": 70.0,
       "price_low": 66.0,
-      "price_now": 83.45,
+      "price_now": 82.1,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SFABTECH.zip",
       "rating": {
         "factors": [
@@ -10006,7 +10006,7 @@
       "subscription_on": "NSE",
       "symbol": "SFABTECH",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=SFABTECH",
-      "vs_issue_pct": 19.2,
+      "vs_issue_pct": 17.3,
       "years": []
     },
     {
@@ -10023,7 +10023,7 @@
       "phase": "listed",
       "price_high": 152.0,
       "price_low": 142.0,
-      "price_now": 164.55,
+      "price_now": 167.75,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_GUJVICTORY.zip",
       "rating": {
         "factors": [
@@ -10232,7 +10232,7 @@
       "subscription_on": "NSE",
       "symbol": "GUJVICTORY",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=GUJVICTORY",
-      "vs_issue_pct": 8.3,
+      "vs_issue_pct": 10.4,
       "years": [
         {
           "cash_cr": 19.36,
@@ -10519,7 +10519,7 @@
       "phase": "listed",
       "price_high": 175.0,
       "price_low": 166.0,
-      "price_now": 141.35,
+      "price_now": 142.39,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_TRAVELPLUS.zip",
       "rating": {
         "factors": [
@@ -10746,7 +10746,7 @@
       "subscription_on": "NSE",
       "symbol": "TRAVELPLUS",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=TRAVELPLUS",
-      "vs_issue_pct": -19.2,
+      "vs_issue_pct": -18.6,
       "years": [
         {
           "cash_cr": -55.09,
@@ -10793,7 +10793,7 @@
       "phase": "listed",
       "price_high": 642.0,
       "price_low": 611.0,
-      "price_now": 788.2,
+      "price_now": 783.15,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_TMCINDIA.zip",
       "rating": {
         "factors": [
@@ -11007,7 +11007,7 @@
       "subscription_on": "NSE",
       "symbol": "TMCINDIA",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=TMCINDIA",
-      "vs_issue_pct": 22.8,
+      "vs_issue_pct": 22.0,
       "years": [
         {
           "cash_cr": 11.29,
@@ -11051,10 +11051,10 @@
       "listed_on": "2026-12-11",
       "name": "Shree Balajee Tapes and Packaging Limited",
       "opens": "2026-12-04",
-      "phase": "listed",
+      "phase": "closed",
       "price_high": 114.0,
       "price_low": 114.0,
-      "price_now": 135.0,
+      "price_now": null,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/PROSPECTUS_SBTAPES.zip",
       "rating": {
         "factors": [
@@ -11289,8 +11289,8 @@
       "subscription_both": null,
       "subscription_on": "NSE",
       "symbol": "SBTAPES",
-      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SBTAPES",
-      "vs_issue_pct": 18.4,
+      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "vs_issue_pct": null,
       "years": [
         {
           "cash_cr": -0.39,
@@ -11337,7 +11337,7 @@
       "phase": "listed",
       "price_high": 473.0,
       "price_low": 450.0,
-      "price_now": 567.35,
+      "price_now": 602.75,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_INTEGRIS.zip",
       "rating": {
         "factors": [
@@ -11536,7 +11536,7 @@
       "subscription_on": "NSE",
       "symbol": "INTEGRIS",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=INTEGRIS",
-      "vs_issue_pct": 19.9,
+      "vs_issue_pct": 27.4,
       "years": [
         {
           "cash_cr": 97.25,
@@ -11825,7 +11825,7 @@
       "phase": "listed",
       "price_high": 657.0,
       "price_low": 625.0,
-      "price_now": 1084.35,
+      "price_now": 1103.2,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ENCUBE.zip",
       "rating": {
         "factors": [
@@ -12044,7 +12044,7 @@
       "subscription_on": "NSE",
       "symbol": "ENCUBE",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=ENCUBE",
-      "vs_issue_pct": 65.0,
+      "vs_issue_pct": 67.9,
       "years": [
         {
           "cash_cr": null,
@@ -12091,7 +12091,7 @@
       "phase": "listed",
       "price_high": 111.0,
       "price_low": 105.0,
-      "price_now": 110.02,
+      "price_now": 106.04,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SWARA.zip",
       "rating": {
         "factors": [
@@ -12304,7 +12304,7 @@
       "subscription_on": "NSE",
       "symbol": "SWARA",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=SWARA",
-      "vs_issue_pct": -0.9,
+      "vs_issue_pct": -4.5,
       "years": [
         {
           "cash_cr": 57.27,
@@ -12351,7 +12351,7 @@
       "phase": "listed",
       "price_high": 65.0,
       "price_low": 60.0,
-      "price_now": 100.54,
+      "price_now": 102.38,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MONOMARK.zip",
       "rating": {
         "factors": [
@@ -12543,7 +12543,7 @@
       "subscription_on": "NSE",
       "symbol": "MONOMARK",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=MONOMARK",
-      "vs_issue_pct": 54.7,
+      "vs_issue_pct": 57.5,
       "years": [
         {
           "cash_cr": 15.23,
@@ -12590,7 +12590,7 @@
       "phase": "listed",
       "price_high": 172.0,
       "price_low": 163.0,
-      "price_now": 129.6,
+      "price_now": 133.63,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MATANGI.zip",
       "rating": {
         "factors": [
@@ -12814,7 +12814,7 @@
       "subscription_on": "NSE",
       "symbol": "MATANGI",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=MATANGI",
-      "vs_issue_pct": -24.7,
+      "vs_issue_pct": -22.3,
       "years": [
         {
           "cash_cr": null,
@@ -12861,7 +12861,7 @@
       "phase": "listed",
       "price_high": 180.0,
       "price_low": 175.0,
-      "price_now": 202.5,
+      "price_now": 202.7,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_AJPACK.zip",
       "rating": {
         "factors": [
@@ -13093,7 +13093,7 @@
       "subscription_on": "NSE",
       "symbol": "AJPACK",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=AJPACK",
-      "vs_issue_pct": 12.5,
+      "vs_issue_pct": 12.6,
       "years": [
         {
           "cash_cr": 16.17,
@@ -13140,7 +13140,7 @@
       "phase": "listed",
       "price_high": 99.0,
       "price_low": 99.0,
-      "price_now": 73.05,
+      "price_now": 71.0,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/PROSPECTUS_AIRPRO.zip",
       "rating": {
         "factors": [
@@ -13388,7 +13388,7 @@
       "subscription_on": "NSE",
       "symbol": "AIRPRO",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=AIRPRO",
-      "vs_issue_pct": -26.2,
+      "vs_issue_pct": -28.3,
       "years": [
         {
           "cash_cr": 0.29,
@@ -13435,7 +13435,7 @@
       "phase": "listed",
       "price_high": 191.0,
       "price_low": 181.0,
-      "price_now": 140.53,
+      "price_now": 143.74,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_FOODLINK.zip",
       "rating": {
         "factors": [
@@ -13653,7 +13653,7 @@
       "subscription_on": "NSE",
       "symbol": "FOODLINK",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=FOODLINK",
-      "vs_issue_pct": -26.4,
+      "vs_issue_pct": -24.7,
       "years": [
         {
           "cash_cr": null,
@@ -13700,7 +13700,7 @@
       "phase": "listed",
       "price_high": 142.0,
       "price_low": 130.0,
-      "price_now": 50.15,
+      "price_now": 52.65,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SHREESIDHI.zip",
       "rating": {
         "factors": [
@@ -13932,7 +13932,7 @@
       "subscription_on": "NSE",
       "symbol": "SHREESIDHI",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=SHREESIDHI",
-      "vs_issue_pct": -64.7,
+      "vs_issue_pct": -62.9,
       "years": [
         {
           "cash_cr": -17.79,
@@ -13979,7 +13979,7 @@
       "phase": "listed",
       "price_high": 245.0,
       "price_low": 232.0,
-      "price_now": 221.6,
+      "price_now": 225.0,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_WATRANA.zip",
       "rating": {
         "factors": [
@@ -14203,7 +14203,7 @@
       "subscription_on": "NSE",
       "symbol": "WATRANA",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=WATRANA",
-      "vs_issue_pct": -9.6,
+      "vs_issue_pct": -8.2,
       "years": [
         {
           "cash_cr": 32.25,
@@ -14250,7 +14250,7 @@
       "phase": "listed",
       "price_high": 136.0,
       "price_low": 129.0,
-      "price_now": 128.35,
+      "price_now": 131.21,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MAHACOAL.zip",
       "rating": {
         "factors": [
@@ -14482,7 +14482,7 @@
       "subscription_on": "NSE",
       "symbol": "MAHACOAL",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=MAHACOAL",
-      "vs_issue_pct": -5.6,
+      "vs_issue_pct": -3.5,
       "years": [
         {
           "cash_cr": 6325.58,
@@ -14529,7 +14529,7 @@
       "phase": "listed",
       "price_high": 272.0,
       "price_low": 259.0,
-      "price_now": 192.92,
+      "price_now": 201.33,
       "prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_CRYSTALCP.zip",
       "rating": {
         "factors": [
@@ -14764,7 +14764,7 @@
       "subscription_on": "NSE",
       "symbol": "CRYSTALCP",
       "url": "https://www.nseindia.com/get-quotes/equity?symbol=CRYSTALCP",
-      "vs_issue_pct": -29.1,
+      "vs_issue_pct": -26.0,
       "years": [
         {
           "cash_cr": 337.79,
@@ -15470,26 +15470,24 @@
       ]
     }
   ],
-  "price_date": "2026-12-31",
-  "problems": [
-    "BSE prices are the 01 Jan close"
-  ],
+  "price_date": "2027-01-01",
+  "problems": [],
   "rating_record": [
     {
       "above_issue": 12,
-      "average_pct": -4.0,
+      "average_pct": -3.8,
       "band": "7 or more",
-      "count": 30
+      "count": 29
     },
     {
       "above_issue": 10,
-      "average_pct": 5.3,
+      "average_pct": 6.5,
       "band": "5 to 6.9",
       "count": 17
     },
     {
       "above_issue": 1,
-      "average_pct": -20.5,
+      "average_pct": -19.6,
       "band": "under 5",
       "count": 5
     }
@@ -15537,24 +15535,24 @@
   "track_record": {
     "APPLY": {
       "above_issue": 5,
-      "average_pct": 40.9,
+      "average_pct": 44.0,
       "count": 5
     },
     "NEUTRAL": {
       "above_issue": 9,
-      "average_pct": 1.6,
+      "average_pct": 2.6,
       "count": 17
     },
     "UNABLE_TO_ASSESS": {
-      "above_issue": 12,
-      "average_pct": -9.9,
-      "count": 33
+      "above_issue": 11,
+      "average_pct": -10.4,
+      "count": 32
     }
   },
   "watchlist": [
     {
       "bse_code": null,
-      "change_pct": 0.8,
+      "change_pct": -0.0,
       "exchange": "NSE",
       "filings": [
         {
@@ -15696,7 +15694,7 @@
         }
       ],
       "next_event": null,
-      "price": 1231.0,
+      "price": 1230.7,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-30T21:32:55+05:30",
@@ -15714,7 +15712,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 3.6,
+      "change_pct": -0.5,
       "exchange": "NSE",
       "filings": [
         {
@@ -15842,7 +15840,7 @@
         "on": "2027-01-12",
         "purpose": "Financial Results/Dividend"
       },
-      "price": 2518.9,
+      "price": 2506.0,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-08T22:07:33+05:30",
@@ -15920,13 +15918,13 @@
     },
     {
       "bse_code": null,
-      "change_pct": 0.4,
+      "change_pct": 0.9,
       "exchange": "NSE",
       "filings": [],
       "name": "Clean Science and Technology",
       "news": [],
       "next_event": null,
-      "price": 607.1,
+      "price": 612.4,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-31T16:56:16+05:30",
@@ -15944,7 +15942,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 2.1,
+      "change_pct": 2.8,
       "exchange": "NSE",
       "filings": [
         {
@@ -15973,7 +15971,7 @@
       "name": "Godavari Biorefineries",
       "news": [],
       "next_event": null,
-      "price": 163.33,
+      "price": 167.85,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-04T19:48:26+05:30",
@@ -15991,7 +15989,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 2.5,
+      "change_pct": 0.2,
       "exchange": "NSE",
       "filings": [
         {
@@ -16171,7 +16169,7 @@
         }
       ],
       "next_event": null,
-      "price": 1061.4,
+      "price": 1063.0,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-21T17:12:44+05:30",
@@ -16189,7 +16187,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": -2.0,
+      "change_pct": 7.0,
       "exchange": "NSE",
       "filings": [],
       "name": "Balu Forge Industries",
@@ -16206,7 +16204,7 @@
         }
       ],
       "next_event": null,
-      "price": 432.15,
+      "price": 462.6,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-14T23:48:16+05:30",
@@ -16224,7 +16222,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 0.5,
+      "change_pct": 0.8,
       "exchange": "NSE",
       "filings": [
         {
@@ -16364,14 +16362,14 @@
       "name": "Coal India",
       "news": [
         {
-          "at": "2027-01-01T10:52:05+00:00",
+          "at": "2027-01-01T11:06:15+00:00",
           "flag": {
             "label": "Higher output",
             "tone": "good"
           },
-          "source": "NDTV Profit",
-          "title": "Coal India Dec Business Update: Supplies Hit Record 76.6 MT, Production Rises 9%",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVJndXJRSk90LXF5T0N2ajVkNmdoeVU3U29Tcmg0azFlcUFKZWJQdFFLa0VMdlY4d2dxb25kUS1xaWxySFFDaHRWMDNsZHVKNHFBc2Q3Tm5MSHBhcU1tRmxNcDhEX0ZKaFh0TFZFeUk5am40a1JBMG9YT0c0QUswUllPVkJ5WmpBckQ5eG81SEktQ2FsSGRIeU1UX29PYjNaMFZSTWZiQjBEX2NuQTF2Z1VDZnNXOU9uY1cwd0l6TdIBxwFBVV95cUxOclBGX3M4T25fTFlDM0lobEdjMjRLR0ZOZkxOemJ1Yktvc21lVEdncUZXSFF6ak5QUlAybHVCNmdKckcyWjR4dENrVzZHM3d0WWk4a0NjdmpVNU9GY28tUUJWZEQ1M0xTNG1Jc2ZzRURLN05vNGVJcms5QXBkMXU3Y1k1Wms3OTJtRlJnQmZMdEtKM0xfdGllTmNEazZpZGxqM3plcDRUc21KQ3I2bzRKamRhX1N6YW5LNGduTlgxMmdDcldIY2tr?oc=5"
+          "source": "The Hindu",
+          "title": "Coal India output rises 9% to 82.2 MT in December",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWI0cWRLbDNYckN4dXE0TV9Ha0YxZ29KYUM3YzcyS3Y0dGlIMHhlbE1XUTQ4emRYNy05ci1wamJOWEVjdExZMWdtVURVMUhldi1fTFlCckxDai01TFd4UTVnQ2ZiV2NxRFFJWXdfWU13S3VpNzVpdVpOQkFmeHFpVUpUYlZtYmV4V19vN2I0bzlOeHdac3RNVWNzTnZDU2o3VTR2aEhranZWNzgySUw40gG2AUFVX3lxTFBPU3gwRlJkQXhmakQ5UThTNXQ2Z09OOENNUURqeDMxTlNMUThVUjVocWVha1VzNmVTWWg3SkppYjVDVEl2YTdqUERmYjllSllWOW5jRHMtaUV2bHFMaVNvak11UncwMUl4cUFJekd0S2ljRnhCa2RVMlVaTWpaM2VBMFNyVXhTWWNpZzFRSjZ3cldSblVfcy01UFBVaUY3Vm1pSDc1RWdZNEpGN0QwMTNwU3pZU2Jn?oc=5"
         },
         {
           "at": "2026-12-20T09:29:00+00:00",
@@ -16385,7 +16383,7 @@
         }
       ],
       "next_event": null,
-      "price": 387.0,
+      "price": 390.0,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-29T18:23:19+05:30",
@@ -16403,13 +16401,13 @@
     },
     {
       "bse_code": null,
-      "change_pct": -1.7,
+      "change_pct": 2.2,
       "exchange": "NSE",
       "filings": [],
       "name": "Easy Trip Planners",
       "news": [],
       "next_event": null,
-      "price": 5.34,
+      "price": 5.46,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-14T22:21:08+05:30",
@@ -16427,13 +16425,13 @@
     },
     {
       "bse_code": null,
-      "change_pct": 5.1,
+      "change_pct": -1.8,
       "exchange": "NSE",
       "filings": [],
       "name": "Electrosteel Castings",
       "news": [],
       "next_event": null,
-      "price": 54.32,
+      "price": 53.34,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-13T17:37:51+05:30",
@@ -16451,7 +16449,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": 1.1,
+      "change_pct": 1.4,
       "exchange": "NSE",
       "filings": [
         {
@@ -16480,7 +16478,7 @@
       "name": "Intellect Design Arena",
       "news": [],
       "next_event": null,
-      "price": 477.8,
+      "price": 484.6,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-30T16:32:12+05:30",
@@ -16522,7 +16520,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": -0.4,
+      "change_pct": -0.2,
       "exchange": "NSE",
       "filings": [
         {
@@ -16559,7 +16557,7 @@
         }
       ],
       "next_event": null,
-      "price": 27.14,
+      "price": 27.08,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-12T19:52:31+05:30",
@@ -16577,7 +16575,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": -0.6,
+      "change_pct": -1.3,
       "exchange": "NSE",
       "filings": [
         {
@@ -16617,7 +16615,7 @@
         }
       ],
       "next_event": null,
-      "price": 517.95,
+      "price": 511.2,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-27T20:35:10+05:30",
@@ -16659,7 +16657,7 @@
     },
     {
       "bse_code": null,
-      "change_pct": -1.5,
+      "change_pct": 1.2,
       "exchange": "NSE",
       "filings": [
         {
@@ -16722,7 +16720,7 @@
         }
       ],
       "next_event": null,
-      "price": 321.0,
+      "price": 324.75,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-11-11T19:03:41+05:30",
@@ -16740,13 +16738,13 @@
     },
     {
       "bse_code": null,
-      "change_pct": 2.1,
+      "change_pct": 1.3,
       "exchange": "NSE",
       "filings": [],
       "name": "Trent",
       "news": [],
       "next_event": null,
-      "price": 3378.0,
+      "price": 3423.0,
       "results": {
         "basis": "consolidated",
         "filed_at": "2026-10-29T19:45:09+05:30",

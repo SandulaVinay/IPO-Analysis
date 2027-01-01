@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:06:02+00:00",
+  "generated_at": "2027-01-01T13:35:15+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -15472,7 +15472,7 @@
   ],
   "price_date": "2027-01-01",
   "problems": [
-    "TCS: news could not be refreshed"
+    "SWISSMLTRY: results could not be refreshed"
   ],
   "rating_record": [
     {
@@ -16140,7 +16140,7 @@
       "name": "Adani Green Energy",
       "news": [
         {
-          "at": "2027-01-01T07:23:03+00:00",
+          "at": "2027-01-01T10:57:50+00:00",
           "flag": {
             "label": "Partnership",
             "tone": "neutral"

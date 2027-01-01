@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:07:38+00:00",
+  "generated_at": "2027-01-01T12:36:48+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -15471,7 +15471,9 @@
     }
   ],
   "price_date": "2027-01-01",
-  "problems": [],
+  "problems": [
+    "MCX: news could not be refreshed"
+  ],
   "rating_record": [
     {
       "above_issue": 12,
@@ -16158,7 +16160,7 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5"
         },
         {
-          "at": "2026-12-22T16:17:17+00:00",
+          "at": "2026-12-22T08:00:00+00:00",
           "flag": {
             "label": "Expansion plan",
             "tone": "neutral"

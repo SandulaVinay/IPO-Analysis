@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:35:02+00:00",
+  "generated_at": "2027-01-02T02:42:27+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -2556,7 +2556,7 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-29",
+      "listed_on": null,
       "name": "Eco Fuel Systems (India) Limited",
       "opens": "2026-12-21",
       "phase": "listed",
@@ -4042,7 +4042,7 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-24",
+      "listed_on": null,
       "name": "Harit Industries Limited",
       "opens": "2026-12-17",
       "phase": "listed",
@@ -5983,7 +5983,7 @@
       "expected_gain_pct": 18.0,
       "gmp": 35.0,
       "kind": "SME",
-      "listed_on": "2026-12-22",
+      "listed_on": null,
       "name": "Dasra Healthcare Limited",
       "opens": "2026-12-15",
       "phase": "listed",
@@ -6262,7 +6262,7 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-22",
+      "listed_on": null,
       "name": "Alps Digital Devices Limited",
       "opens": "2026-12-15",
       "phase": "listed",
@@ -8499,7 +8499,7 @@
       "expected_gain_pct": 1.9,
       "gmp": 2.0,
       "kind": "SME",
-      "listed_on": "2026-12-16",
+      "listed_on": null,
       "name": "Aditya Creative Ornaments Limited",
       "opens": "2026-12-09",
       "phase": "listed",
@@ -9555,7 +9555,7 @@
       "expected_gain_pct": 14.8,
       "gmp": 12.0,
       "kind": "SME",
-      "listed_on": "2026-12-14",
+      "listed_on": null,
       "name": "Yogiraj Powertech Limited",
       "opens": "2026-12-07",
       "phase": "listed",
@@ -9831,7 +9831,7 @@
       "expected_gain_pct": 4.3,
       "gmp": 3.0,
       "kind": "SME",
-      "listed_on": "2026-12-14",
+      "listed_on": null,
       "name": "Shreyas Fabtech Limited",
       "opens": "2026-12-07",
       "phase": "listed",
@@ -11048,7 +11048,7 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-11",
+      "listed_on": null,
       "name": "Shree Balajee Tapes and Packaging Limited",
       "opens": "2026-12-04",
       "phase": "closed",
@@ -12855,7 +12855,7 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-08",
+      "listed_on": null,
       "name": "A J Packaging Limited",
       "opens": "2026-12-01",
       "phase": "listed",
@@ -13134,7 +13134,7 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-04",
+      "listed_on": null,
       "name": "Airpro Technology India Limited",
       "opens": "2026-11-27",
       "phase": "listed",
@@ -13694,7 +13694,7 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-12-02",
+      "listed_on": null,
       "name": "Shree Siddhivinayak Greentech Industries Limited",
       "opens": "2026-11-25",
       "phase": "listed",
@@ -13973,7 +13973,7 @@
       "expected_gain_pct": null,
       "gmp": null,
       "kind": "SME",
-      "listed_on": "2026-11-27",
+      "listed_on": null,
       "name": "Watrana Rentals Limited",
       "opens": "2026-11-19",
       "phase": "listed",
@@ -16138,24 +16138,14 @@
       "name": "Adani Green Energy",
       "news": [
         {
-          "at": "2027-01-01T17:38:22+00:00",
+          "at": "2027-01-01T18:45:11+00:00",
           "flag": {
             "label": "Partnership",
             "tone": "neutral"
           },
-          "source": "ET EnergyWorld",
-          "title": "Adani Green, TotalEnergies sign pact for ₹1,550 crore investment",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQXBJSXI1dzFCTFlEcVpZMzZQcjBsQmVjejZReEZTZDV2UV9TTWpLeHZOeWhRYUNhWU5Dcl81bzhiZ0YyMnFVanEtT21RaEZzd054cXNqaGE0N1A0dDNIOTU1WURUWFlzLVJvWUFyOVpfbWtkdWhQTXU5QUxyaGk1Ymc0dF9uRVpzeWZheTJ0R1ljLUluT3djVnI0VWZQS3FfYllUbEJCUDV5bFZ5OW1FYXgtTHFOSmdPcGl4cE9JNGZDX0FWbk9BYW5R0gHPAUFVX3lxTFBpeEgwS000UFpzdFVqQkV5Q0U4RlRRb2RTVXBERzhaZDFjX282OGhQSHE1VGUxMVZHMldKRHEybjJzOEoyNWE3TmxQYkZzOF9zb1ZKTDdNU1hGdFpWY0s2UWxBNWFCUmsxLTBuYXQtV2ZRdk5tYTJXX3J5RXM2X3FnUk1zM3ktSWdFX3U2S0s2M3RUMGdLc3hpVkwybVFlby15ekxUODk2VjJrM3FWb3pwc0txN3NNT053VXp0UW0zSDdaWFpZaVI1Qmg5cjhZUQ?oc=5"
-        },
-        {
-          "at": "2027-01-01T06:19:00+00:00",
-          "flag": {
-            "label": "Partnership",
-            "tone": "neutral"
-          },
-          "source": "Reuters",
-          "title": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5"
+          "source": "The Economic Times",
+          "title": "TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMVc1ZUpRbUFWZVdDQ3Itb1YtMUl5R1dtWmtLakNrVVB3UzZ1Z3BISGpHek53VWRocXNzNWtqSHN0RDFMalVsUVd5UUs3MkZHQ2NUUGZzVzFrRzVNQjJsTlh0NW8wdVpVTlJfX3V6S1RRbFFFV1htVm1wbEQ3QkgycWdaQ0lKU1RNYWNWd2ViUHJHY3hjNkZKakVUY0o1Y05sbXBrbUY3N0JnRklyTzJjOU9tTlpZUnIyWnRrMWgzbHJ4NkZSVEQ1ZW4tOUhXVVlrdy1GbWJlb0tMOW9zZFhhczdB0gHnAUFVX3lxTE5VUzduakFodUE3bWFsNk9yWWw1dXJzSngzRERfSlhiMWNvc3I4TW1fWVlCZExMc1JDRlFmY09RWXZiMHRxcGtvdXZDM2FKdXM3aEJwZkZ1QzlzRC1EYy13RVZTQWI1WDNOSFdVSTFDM1RhTXZfdkxCQTgwQlFTQ3NDaGpsblB5V09CSlZPaDRfcng1QkJPNlhOYUlibVFMaUx6U1JGdnRld2NKNFg4aWpNdDRYaV9sSlFaNW1fOHpyNEs3bjlQN21yUFJzZzRpSnBPelBZQVVHSlotVXJxUGU5Z3FpWGwycw?oc=5"
         },
         {
           "at": "2026-12-22T08:00:00+00:00",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:12:33+00:00",
+  "generated_at": "2027-01-02T10:30:38+00:00",
   "ipos": [
     {
       "about": "We are a specialized technology-solutions provider with a focus on designing, developing, and deploying integrated security and surveillance systems, biometric authentication platforms, and artificial intelligence-driven software products",
@@ -12120,33 +12120,16 @@
   ],
   "price_date": "2027-01-01",
   "problems": [
-    "ADANIGREEN: news could not be refreshed",
-    "BALUFORGE: news could not be refreshed",
     "BSE IPO list could not be refreshed",
     "BSE company list could not be refreshed",
     "BSE listing dates could not be refreshed",
     "BSE past IPOs could not be refreshed",
-    "CLEAN: news could not be refreshed",
-    "COALINDIA: news could not be refreshed",
-    "EASEMYTRIP: news could not be refreshed",
-    "ELECTCAST: news could not be refreshed",
-    "GODAVARIB: news could not be refreshed",
-    "INTELLECT: news could not be refreshed",
     "MCX: filings could not be refreshed",
-    "MCX: news could not be refreshed",
     "MCX: results could not be refreshed",
-    "OLAELEC: news could not be refreshed",
-    "PGEL: news could not be refreshed",
-    "RELIANCE: news could not be refreshed",
     "RNITAI: filings could not be refreshed",
-    "RNITAI: news could not be refreshed",
     "RNITAI: results could not be refreshed",
     "SWISSMLTRY: filings could not be refreshed",
-    "SWISSMLTRY: news could not be refreshed",
-    "SWISSMLTRY: results could not be refreshed",
-    "TATAPOWER: news could not be refreshed",
-    "TCS: news could not be refreshed",
-    "TRENT: news could not be refreshed"
+    "SWISSMLTRY: results could not be refreshed"
   ],
   "rating_record": [
     {
@@ -13364,16 +13347,6 @@
       ],
       "name": "Tata Power Company",
       "news": [
-        {
-          "at": "2026-12-30T19:55:00+00:00",
-          "flag": {
-            "label": "Expansion plan",
-            "tone": "neutral"
-          },
-          "source": "ET EnergyWorld",
-          "title": "Tata Power eyes over 3.8 GW of data centre opportunities in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjJvcDFMam85Y1QtclN3eFE3eU9NWTF6ZmtDbjJaZ3B4SGRDRW9oRTJxNVdzQmxJUGVseUN5Xy1tQU01QmxMbjR1TnpYVXBEQUJCRkVjMjJKX3o3VzhnTDdMU2xvbG1ReERnbExQS1lfMF9WSDJPTnlzR09sWTJJcThGRHQ4bXlyWlo4X2pPa1lBcG8xUWFtbS03SElWLTJHTy1fbm9hLVo4S3RyYnZMaWdrV0t0YWlQZVVZd0tEX0llM3ZLTXJNX9IBzgFBVV95cUxPaVBDS2lISGFtcDJvWm45aGdSeVpodGliXzNZTFhJNHZfbGlCVURsNFNNNkZuMGpfeDJOOHVXclNDNm5SMnNyZ19HSzJHSUttVnNTMVlPYXFXajFYTkpQYThweHVoX1o2U0VXLS1yRHpjekxmU01SaUFVRHVZeXhJOXJDYVlfbUItYlF5OWpRaXRtbHJQMEhnM1E1RlpvaXY4SmZ3QXNYS0dJX3pLUW93eXhZOG9ZMVB3SC1SVTYwXzYzaHY5bkE4SFRMbW1KUQ?oc=5"
-        },
         {
           "at": "2026-12-26T02:55:00+00:00",
           "flag": {
